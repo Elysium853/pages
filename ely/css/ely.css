@@ -1080,6 +1080,49 @@ button {
   font-size: 0.92rem;
   color: var(--text-secondary);
 }
+.friend-crush {
+  background:
+    radial-gradient(circle at 12% 20%, rgba(224, 69, 123, 0.18), transparent 46%),
+    radial-gradient(circle at 88% 80%, rgba(240, 190, 103, 0.12), transparent 46%),
+    var(--bg-glass);
+  border-color: rgba(224, 69, 123, 0.5);
+}
+.friend-handle {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: rgba(240, 190, 103, 0.12);
+  border: 1px solid var(--border-gold);
+  color: var(--gold-bright);
+  vertical-align: middle;
+}
+.friend-links {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.friend-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 13px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold-bright);
+  background: rgba(240, 190, 103, 0.1);
+  border: 1px solid var(--border-gold);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.friend-link:hover {
+  background: rgba(240, 190, 103, 0.2);
+  transform: translateY(-1px);
+}
 
 /* ==========================================================================
    Interests
