@@ -99,6 +99,14 @@
      ------------------------------------------------------------------------ */
   const workbenchItems = [
     {
+      title: 'The Apocrypha of Expulsion — Cosmic Horror Saga',
+      text: '15 albums and 219 tracks of Filipino-diaspora cosmic horror, complete and sealed.',
+    },
+    {
+      title: 'Sunfire — Personal Discord Bot',
+      text: 'A Go command center for career tracking, media, AI, and server operations.',
+    },
+    {
       title: 'Maxi Lounge — Discord Administrator',
       text: 'Works faithfully and free for Maxinista24 at the heart of the Maxi server.',
     },
@@ -109,14 +117,6 @@
     {
       title: 'Elysium-Music — 24/7 Streamer',
       text: 'One voice channel, a local MP3 library, and music that never stops.',
-    },
-    {
-      title: 'The Hollow — Cosmic Horror Saga',
-      text: 'An ancient hunger, a bloodline that remembers, told across whole albums.',
-    },
-    {
-      title: 'Drop Trackers — Live Alerts',
-      text: 'A custom tracker that watches the drop channels so nobody has to sit and refresh.',
     },
   ];
 
