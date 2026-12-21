@@ -1207,6 +1207,12 @@ button {
   max-width: 46ch;
   color: var(--text-secondary);
 }
+.links-note {
+  margin: 22px auto 0;
+  max-width: 52ch;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
 .social-links {
   list-style: none;
   margin: 0;
