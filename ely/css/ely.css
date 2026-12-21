@@ -1011,13 +1011,32 @@ button {
   gap: 7px;
 }
 .interest-tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-size: 0.76rem;
   font-weight: 600;
+  line-height: 1.4;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
   background: rgba(199, 166, 255, 0.09);
   border: 1px solid var(--border-subtle);
   color: var(--text-secondary);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.interest-tags li a {
+  color: inherit;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+.interest-tags li:hover,
+.interest-tags li:focus-within {
+  border-color: var(--border-gold);
+  background: rgba(240, 190, 103, 0.1);
+}
+.interest-tags li:hover a,
+.interest-tags li:focus-within a {
+  color: var(--gold-bright);
 }
 
 /* ==========================================================================
