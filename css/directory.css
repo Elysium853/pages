@@ -1,0 +1,227 @@
+:root {
+  --bg: #0c0d14;
+  --surface: #141622;
+  --surface-hover: #1b1e2f;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-accent: rgba(240, 190, 103, 0.42);
+  --text: #f5f5fa;
+  --text-soft: #b6b9cc;
+  --text-muted: #7f849d;
+  --gold: #f0be67;
+  --gold-bright: #ffe6a8;
+  --green: #4ade80;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(139, 92, 246, 0.12), transparent 40%),
+    radial-gradient(circle at 82% 20%, rgba(217, 43, 117, 0.1), transparent 42%),
+    var(--bg);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.dir-shell {
+  width: min(100% - 2.25rem, 1040px);
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: clamp(56px, 8vw, 96px) 0 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dir-header {
+  margin-bottom: clamp(36px, 5vw, 52px);
+}
+
+.dir-eyebrow {
+  margin: 0 0 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.dir-title {
+  margin: 0 0 10px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.08;
+  color: var(--text);
+}
+
+.dir-subtitle {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--text-soft);
+}
+
+.dir-subtitle code {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--gold-bright);
+  font-size: 0.9em;
+}
+
+.site-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 22px;
+  flex: 1;
+  align-content: start;
+}
+
+.site-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+  transition: transform 0.24s ease, border-color 0.24s ease, background 0.24s ease;
+}
+
+.site-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-accent);
+  background: var(--surface-hover);
+}
+
+.site-thumb {
+  position: relative;
+  height: 176px;
+  overflow: hidden;
+  background: #10091c;
+}
+
+.site-banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.site-card:hover .site-banner {
+  transform: scale(1.04);
+}
+
+.site-badge {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+}
+
+.site-body {
+  padding: 18px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.site-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.site-slug {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  color: var(--gold-bright);
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(240, 190, 103, 0.12);
+  border: 1px solid rgba(240, 190, 103, 0.3);
+}
+
+.site-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.site-status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px rgba(74, 222, 128, 0.8);
+}
+
+.site-name {
+  margin: 0 0 8px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.7rem;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.site-desc {
+  margin: 0 0 18px;
+  font-size: 0.92rem;
+  color: var(--text-soft);
+  flex: 1;
+}
+
+.site-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gold-bright);
+}
+
+.dir-footer {
+  margin-top: 56px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.dir-footer a {
+  color: var(--text-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dir-footer a:hover {
+  color: var(--gold-bright);
+}

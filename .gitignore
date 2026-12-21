@@ -1,0 +1,19 @@
+# Private notes, source drafts, credentials, and unpublished assets
+.private/
+
+# Local-only agent instructions and roadmap (not published to GitHub Pages)
+AGENTS.md
+ROADMAP.md
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Temporary & backup artifacts
+*.tmp
+*.bak
+*.log

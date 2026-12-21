@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxi — All In, Each Other, U</title>
+  <meta name="description" content="Welcome to Maxi — founded and anchored by Maxinista24. A warm, all-or-nothing lounge of Southern charm, strategy, poker nights, giveaways, and kindness first.">
+  <meta name="theme-color" content="#140b20">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elysium853.github.io/pages/maxi/">
+  <meta property="og:title" content="Maxi — All In, Each Other, U">
+  <meta property="og:description" content="Meet Maxinista24 and step inside the Maxi Lounge — rose-gold casino nights, real strategy, zero judgment, and lavender-sweater warmth.">
+  <meta property="og:image" content="https://elysium853.github.io/pages/maxi/assets/og_banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Maxi — All In, Each Other, U">
+  <meta name="twitter:description" content="Meet Maxinista24 and step inside the Maxi Lounge — rose-gold casino nights, real strategy, zero judgment, and lavender-sweater warmth.">
+  <meta name="twitter:image" content="https://elysium853.github.io/pages/maxi/assets/og_banner.jpg">
+
+  <link rel="canonical" href="https://elysium853.github.io/pages/maxi/">
+  <link rel="icon" type="image/png" href="./assets/server_icon.png">
+  <link rel="apple-touch-icon" href="./assets/server_icon.png">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/maxi.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Maxi Home">
+        <img src="./assets/server_icon.png" alt="" class="brand-crest" width="38" height="38">
+        <span class="brand-wordmark">MAXI</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#meet-maxi">Meet Max</a></li>
+        <li><a href="#personality">Personality</a></li>
+        <li><a href="#lounge">The Lounge</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#closing" class="nav-pill">Say Hey</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="./assets/server_banner.webp" alt="" class="hero-banner-img" fetchpriority="high">
+        <div class="hero-vignette"></div>
+        <div class="hero-sparkle-layer" id="hero-sparkles"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="star" aria-hidden="true">✦</span>
+            <span>ALL IN, EACH OTHER, U</span>
+            <span class="star" aria-hidden="true">✦</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            <span class="title-gold">Maxi</span>
+            <span class="title-sub">Hosted by Maxinista24</span>
+          </h1>
+
+          <p class="hero-lead">
+            Hey yall — welcome to the velvet corner of the internet where Southern warmth meets late-night spins, friendly poker tables, live bonus drops, and a whole lot of heart. Come hang out, share a win, or just catch your breath, honey.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#meet-maxi" class="btn btn-gold">
+              <span>Meet Max</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#gallery" class="btn btn-glass">
+              <span>Explore Gallery</span>
+            </a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Maxi highlights">
+            <div class="stat-chip">
+              <dt>Vibe</dt>
+              <dd>All In, Never Halfway</dd>
+            </div>
+            <div class="stat-chip">
+              <dt>Energy</dt>
+              <dd>Rose Gold &amp; Lavender</dd>
+            </div>
+            <div class="stat-chip">
+              <dt>Community Rule #1</dt>
+              <dd>Kindness First</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="medallion-stage">
+            <div class="medallion-halo" aria-hidden="true"></div>
+            <img
+              src="./assets/server_icon.gif"
+              alt="Animated crimson and gold MAXI medallion with blooming rose"
+              class="medallion-art"
+              width="240"
+              height="240"
+            >
+          </div>
+
+          <!-- Interactive Daily Reminder from Max -->
+          <aside class="reminder-card" aria-label="Interactive reminder from Max">
+            <div class="reminder-top">
+              <span class="reminder-tag">✦ Note from Max</span>
+              <button type="button" class="reminder-shuffle" id="reminder-next" aria-label="Draw another reminder from Max">
+                Draw another ↻
+              </button>
+            </div>
+            <div class="reminder-body">
+              <img
+                id="reminder-img"
+                src="./assets/stickers/be_kind.png"
+                alt="Illustrated sticker of Max making a heart with her hands labeled Be Kind"
+                class="reminder-sticker"
+                width="104"
+                height="104"
+              >
+              <div class="reminder-text">
+                <h2 class="reminder-title" id="reminder-title">Be Kind</h2>
+                <p class="reminder-quote" id="reminder-quote">“Love one another. Power comes in love. You never know what someone is going through. Be kind.”</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <a href="#meet-maxi" class="scroll-cue" aria-label="Scroll down to Meet Max">
+        <span>Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- MEET MAXI SECTION -->
+    <section class="section meet-section" id="meet-maxi" aria-labelledby="meet-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">✦ The Heart Behind the Medallion</p>
+          <h2 id="meet-heading" class="section-title">Meet Max</h2>
+          <p class="section-subtitle">
+            Warm, blunt, generous to a fault, and completely allergic to doing anything halfway.
+          </p>
+        </div>
+
+        <div class="meet-grid">
+          <!-- Left Portrait Stack -->
+          <div class="portrait-column reveal">
+            <div class="portrait-frame">
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <img
+                src="./assets/stickers/i_believe_in_you.png"
+                alt="Illustrated portrait of Max in a lavender sweater and tortoiseshell glasses labeled I Believe in You"
+                class="portrait-main"
+                width="360"
+                height="360"
+                loading="lazy"
+              >
+              <div class="portrait-avatar-badge">
+                <img
+                  src="./assets/maxinista24_avatar.png"
+                  alt="Maxinista24 Discord avatar"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                >
+                <div>
+                  <strong>Maxinista24🧚💐</strong>
+                  <span>QUEEN! · Community Founder</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="identity-chips" aria-label="Character tags">
+              <span class="chip chip-gold">👑 QUEEN!</span>
+              <span class="chip chip-lavender">💐 Southern Charm</span>
+              <span class="chip chip-rose">🌹 All-or-Nothing</span>
+              <span class="chip chip-aqua">📚 History Nerd</span>
+              <span class="chip chip-lavender">💜 Kindness First</span>
+            </div>
+          </div>
+
+          <!-- Right Story Column -->
+          <div class="story-column reveal">
+            <blockquote class="story-pullquote">
+              “Idea behind it is a community of non-farmers, all in it together — sharing strategy, celebrating wins, or just venting really.”
+            </blockquote>
+
+            <div class="story-prose">
+              <p>
+                Max started <strong>Maxi</strong> to support the bots and games her crew loved — and almost by accident, her energy turned it into a real home server. Between dropping live bonus codes, hosting giveaways, cheering on friends at the poker table, and guiding newcomers through swaps without ego, she became the unmistakable heartbeat of the lounge.
+              </p>
+              <p>
+                She wears her Southern roots lightly and proudly: she’ll call you <em>honey</em>, greet the room with <em>yall</em>, crack a quick self-deprecating joke, and turn around two seconds later to remind you to drink water and breathe. Spiritually grounded and fiercely anti-judgmental, she loves digging into history and believes what really matters down here is simple — kindness, forgiveness, and how we treat each other.
+              </p>
+              <p>
+                Ask her how she approaches anything she cares about and she’ll tell you straight: she’s an overachiever and a perfectionist who doesn’t do balance very well — <em>it’s all in or nothing, no half-measures</em>. And yes, she jokes she likes playing Oprah a little too much… which brings us to the most famous graphic in Maxi history.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Famous Rules Spotlight -->
+        <div class="rules-spotlight reveal">
+          <div class="rules-poster-wrap">
+            <button
+              type="button"
+              class="rules-poster-btn"
+              data-lightbox-src="./assets/announcements_rules_graphic.webp"
+              data-lightbox-title="Maxi Community Rules — The Famous Rule #3"
+              data-lightbox-caption="Posted by Max herself as a friendly reminder in #announcements — laughing at her own generous heart."
+              aria-label="Open Community Rules poster in full screen"
+            >
+              <img
+                src="./assets/announcements_rules_graphic.webp"
+                alt="Humorous Maxi Community Rules poster: Rule 1 Do not loan any members any money. Rule 2 See Rule 1. Rule 3 Max, Please scroll up."
+                class="rules-poster-img"
+                width="420"
+                height="630"
+                loading="lazy"
+              >
+              <span class="zoom-hint">Click to view poster ⤢</span>
+            </button>
+          </div>
+
+          <div class="rules-copy">
+            <p class="eyebrow">✦ House Culture &amp; Etiquette</p>
+            <h3 class="rules-heading">The Real Rules of the Maxi Family</h3>
+            <p class="rules-intro">
+              Behind the laughs and Rule #3 teasing sits a genuinely protective house code designed to keep Maxi drama-free, fair, and welcoming.
+            </p>
+            <ul class="rules-list">
+              <li>
+                <span class="rule-num">01</span>
+                <div>
+                  <strong>Be respectful, argue ideas — not people</strong>
+                  <p>No hate, harassment, or drama. Jokes are welcome, cruelty isn’t.</p>
+                </div>
+              </li>
+              <li>
+                <span class="rule-num">02</span>
+                <div>
+                  <strong>No begging &amp; no pocket watching</strong>
+                  <p>Generosity flows naturally here — never beg in chat or DMs, and respect everyone’s privacy.</p>
+                </div>
+              </li>
+              <li>
+                <span class="rule-num">03</span>
+                <div>
+                  <strong>Keep it clean &amp; keep it real</strong>
+                  <p>No scams, shady trades, spam, or doxxing — and post in the right channel so chaos stays where it belongs.</p>
+                </div>
+              </li>
+              <li>
+                <span class="rule-num">04</span>
+                <div>
+                  <strong>Share the love at the tables</strong>
+                  <p>Celebrate each other’s wins, tip your poker host, and remember: <em>Thank you for being part of our family!</em></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONALITY & VOICE SECTION -->
+    <section class="section personality-section" id="personality" aria-labelledby="personality-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">✦ Distinctively Maxinista24</p>
+          <h2 id="personality-heading" class="section-title">Personality &amp; Spark</h2>
+          <p class="section-subtitle">
+            Half velvet-lounge captain, half lavender-sweater hype woman — equal parts grit, wit, and genuine care.
+          </p>
+        </div>
+
+        <!-- Bento Personality Grid -->
+        <div class="trait-bento">
+          <article class="trait-card trait-featured reveal">
+            <div class="trait-media">
+              <img src="./assets/stickers/get_maxxed.png" alt="Get Maxxed crimson and gold MAXI sticker" width="128" height="128" loading="lazy">
+            </div>
+            <div class="trait-content">
+              <span class="trait-kicker">Core Drive</span>
+              <h3>All In, Never Halfway</h3>
+              <p>
+                Self-described perfectionist and overachiever. Whether she’s curating channels, tracking stream drops, or backing a friend’s project, she pours 100% into it — <em>“all or nothing, no half ass lol.”</em>
+              </p>
+            </div>
+          </article>
+
+          <article class="trait-card trait-featured reveal">
+            <div class="trait-media">
+              <img src="./assets/stickers/be_kind.png" alt="Max Be Kind lavender sticker" width="126" height="126" loading="lazy">
+            </div>
+            <div class="trait-content">
+              <span class="trait-kicker">Heart</span>
+              <h3>“Oprah” Generosity</h3>
+              <p>
+                Loves giving back, running giveaways, and lifting people up — while keeping smart VIP &amp; community boundaries so real contributors thrive.
+              </p>
+            </div>
+          </article>
+
+          <article class="trait-card reveal">
+            <div class="trait-media">
+              <img src="./assets/stickers/breathe.png" alt="Max Breathe lavender sticker" width="116" height="116" loading="lazy">
+            </div>
+            <div class="trait-content">
+              <span class="trait-kicker">Worldview</span>
+              <h3>Grace Over Judgment</h3>
+              <p>
+                Spiritually open-minded, deeply curious about history, and allergic to self-righteousness. Her creed is simple: treat people with kindness and leave judging to God.
+              </p>
+            </div>
+          </article>
+
+          <article class="trait-card reveal">
+            <div class="trait-media">
+              <img src="./assets/stickers/well_done.png" alt="Max Well Done thumbs-up sticker" width="116" height="116" loading="lazy">
+            </div>
+            <div class="trait-content">
+              <span class="trait-kicker">Community Spirit</span>
+              <h3>Loudest Cheerleader in the Room</h3>
+              <p>
+                First to yell <em>“Congrats that’s awesome!!!”</em> or <em>“So deserved”</em> when someone hits a win, and first to notice your new profile picture.
+              </p>
+            </div>
+          </article>
+
+          <article class="trait-card trait-wide reveal">
+            <div class="trait-media trait-media-dual">
+              <img src="./assets/stickers/drink_water.png" alt="Max Drink Water lavender sticker" width="116" height="116" loading="lazy">
+              <img src="./assets/emojis/KEKslot.gif" alt="Animated KEKslot emote" class="trait-mini-emote" width="48" height="48" loading="lazy">
+            </div>
+            <div class="trait-content">
+              <span class="trait-kicker">After-Hours Rhythm</span>
+              <h3>Late-Night Code Hunter &amp; Lounge Captain</h3>
+              <p>
+                Most alive in the quiet hours (1–4 AM EST) as well as morning check-ins and afternoon drop rushes — sharing Stake &amp; Shuffle codes, hosting X-Poker nights, and reminding everyone to grab a glass of water between spins.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive "How Max Talks" Voice Showcase -->
+        <div class="voice-showcase reveal" aria-labelledby="voice-heading">
+          <div class="voice-info">
+            <p class="eyebrow">✦ Authentic Voice Cadence</p>
+            <h3 id="voice-heading" class="voice-title">How Max Talks</h3>
+            <p class="voice-desc">
+              She writes in lively, rapid-fire bursts rather than stiff walls of text — proper sentence case with phone-keyboard curly apostrophes, gentle <code>…</code> pauses, warm <em>honey</em> &amp; <em>yall</em> energy, and a single perfectly timed <code>😬</code> or <code>😉</code>.
+            </p>
+
+            <div class="voice-tabs" role="tablist" aria-label="Max's conversational registers">
+              <button type="button" class="voice-tab is-active" role="tab" aria-selected="true" data-register="queen">Server Queen</button>
+              <button type="button" class="voice-tab" role="tab" aria-selected="false" data-register="hype">Hype &amp; Wins</button>
+              <button type="button" class="voice-tab" role="tab" aria-selected="false" data-register="boundary">Warm Boundary</button>
+              <button type="button" class="voice-tab" role="tab" aria-selected="false" data-register="banter">Playful Banter</button>
+            </div>
+          </div>
+
+          <div class="discord-mock" role="tabpanel" aria-live="polite">
+            <div class="discord-mock-bar">
+              <span class="channel-hash">#</span>
+              <span id="voice-channel">💬┃general-chat</span>
+              <span class="live-dot" aria-hidden="true"></span>
+            </div>
+            <div class="discord-mock-body">
+              <img src="./assets/maxinista24_avatar.png" alt="Maxinista24 avatar" class="mock-avatar" width="44" height="44" loading="lazy">
+              <div class="mock-thread">
+                <div class="mock-meta">
+                  <span class="mock-name">Maxinista24🧚💐</span>
+                  <span class="mock-role">QUEEN!</span>
+                  <span class="mock-time" id="voice-time">Today at 2:14 AM</span>
+                </div>
+                <div class="mock-messages" id="voice-messages">
+                  <!-- Populated by JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSIDE THE LOUNGE SECTION -->
+    <section class="section lounge-section" id="lounge" aria-labelledby="lounge-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">✦ The Maxi Ecosystem</p>
+          <h2 id="lounge-heading" class="section-title">Inside the Lounge</h2>
+          <p class="section-subtitle">
+            Built around real strategy, community games, live drops, and bots that keep the room buzzing day and night.
+          </p>
+        </div>
+
+        <div class="lounge-grid">
+          <article class="lounge-card reveal">
+            <div class="lounge-icon" aria-hidden="true">💬</div>
+            <h3>[Maxinista 24] Hub</h3>
+            <p>
+              The heart of the server: <code>#general-chat</code>, strategy talk, sports slips, win celebrations, giveaways, direct Howl &amp; dwallet swaps, and the BOOST dashboard.
+            </p>
+          </article>
+
+          <article class="lounge-card reveal">
+            <div class="lounge-icon" aria-hidden="true">📩</div>
+            <h3>[Codes] Live Drops</h3>
+            <p>
+              Real-time code feeds covering Stake.us, Stake.com, Shuffle.us, Shuffle.com, B2 links, free SC links, bonus drops, and low-wager hunts.
+            </p>
+          </article>
+
+          <article class="lounge-card reveal">
+            <div class="lounge-icon" aria-hidden="true">🃏</div>
+            <h3>[Maxi VIP] &amp; Poker</h3>
+            <p>
+              Contributor-backed VIP giveaways and lively X-Poker tournaments — with Top-Ten community contributors spotlighted every month.
+            </p>
+          </article>
+
+          <article class="lounge-card reveal">
+            <div class="lounge-icon" aria-hidden="true">🕹️</div>
+            <h3>【 GAMES 】 Arcade</h3>
+            <p>
+              Golf Showdowns, Bowling Showdowns, Super Bingo, Rumble Royale arenas, and live trophy newsfeeds powered by Bonus Play (BOOST).
+            </p>
+          </article>
+        </div>
+
+        <div class="bot-strip reveal" aria-label="Community bots powering Maxi">
+          <span class="bot-strip-label">Powered by</span>
+          <div class="bot-pills">
+            <span class="bot-pill">⚡ BOOST (Bonus Play)</span>
+            <span class="bot-pill">👛 dwallet</span>
+            <span class="bot-pill">🐺 Howl Swaps</span>
+            <span class="bot-pill">🏆 Scoreboarder</span>
+            <span class="bot-pill">⚔️ Rumble Royale</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISUAL GALLERY SECTION -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">✦ Artwork, Stickers &amp; Emotes</p>
+          <h2 id="gallery-heading" class="section-title">The Maxi Gallery</h2>
+          <p class="section-subtitle">
+            Every signature graphic from the Maxi lounge — click any piece to inspect it up close.
+          </p>
+        </div>
+
+        <div class="gallery-filters reveal" role="group" aria-label="Filter gallery items">
+          <button type="button" class="filter-btn is-active" data-filter="all">All Artwork</button>
+          <button type="button" class="filter-btn" data-filter="branding">Server Branding</button>
+          <button type="button" class="filter-btn" data-filter="stickers">Maxi Stickers</button>
+          <button type="button" class="filter-btn" data-filter="emojis">Custom Emotes</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Branding -->
+          <figure class="gallery-card gallery-wide" data-category="branding">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/server_banner.webp"
+              data-lightbox-title="Maxi Official Server Banner"
+              data-lightbox-caption="“ALL IN, EACH OTHER, U” — twilight poolroom arches, rose-gold MAXI slot machine, and sparkling payout cascade.">
+              <img src="./assets/server_banner.webp" alt="Maxi official server banner reading ALL IN, EACH OTHER, U with a pink and gold MAXI slot machine in twilight poolrooms" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Branding</span>
+                <strong>ALL IN, EACH OTHER, U</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card" data-category="branding">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/server_icon.gif"
+              data-lightbox-title="Animated MAXI Crest"
+              data-lightbox-caption="Crimson-magenta and burnished gold medallion featuring the blooming rose I and sparkling animation.">
+              <img src="./assets/server_icon.gif" alt="Animated MAXI crimson and gold rose medallion" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Branding</span>
+                <strong>Animated MAXI Crest</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card" data-category="branding">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/maxinista24_avatar.png"
+              data-lightbox-title="Maxinista24 Portrait"
+              data-lightbox-caption="Max's signature Discord avatar with tortoiseshell glasses and lavender heart accents.">
+              <img src="./assets/maxinista24_avatar.png" alt="Maxinista24 illustrated avatar" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Branding</span>
+                <strong>Maxinista24 Avatar</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card" data-category="branding">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/announcements_rules_graphic.webp"
+              data-lightbox-title="Community Rules Poster (Rule #3)"
+              data-lightbox-caption="Rule 1: Do not loan any members any money. Rule 2: See Rule 1. Rule 3: Max, Please scroll up.">
+              <img src="./assets/announcements_rules_graphic.webp" alt="Humorous Maxi Community Rules poster featuring Rule 3: Max, Please scroll up" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Branding</span>
+                <strong>The Famous Rule #3</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Custom Stickers -->
+          <figure class="gallery-card" data-category="stickers">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/stickers/be_kind.png"
+              data-lightbox-title="Sticker: Be Kind"
+              data-lightbox-caption="“Love one another. Power comes in love. You never know what someone is going through. Be kind.”">
+              <img src="./assets/stickers/be_kind.png" alt="Be Kind sticker of Max making a heart with her hands" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Sticker</span>
+                <strong>Be Kind</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card" data-category="stickers">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/stickers/i_believe_in_you.png"
+              data-lightbox-title="Sticker: I Believe in You."
+              data-lightbox-caption="“No matter how down you are, how impossible it may seem. Always remember, that I believe in you.”">
+              <img src="./assets/stickers/i_believe_in_you.png" alt="I Believe in You sticker of Max smiling warmly" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Sticker</span>
+                <strong>I Believe in You.</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card" data-category="stickers">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/stickers/breathe.png"
+              data-lightbox-title="Sticker: Breathe"
+              data-lightbox-caption="“Take a moment. Deep breath. Never forget to breathe. It’s going to be okay.”">
+              <img src="./assets/stickers/breathe.png" alt="Breathe sticker of Max with eyes closed and hands over heart" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Sticker</span>
+                <strong>Breathe</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card" data-category="stickers">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/stickers/drink_water.png"
+              data-lightbox-title="Sticker: Drink Water"
+              data-lightbox-caption="“You know you haven’t done it. So get yourself a glass.”">
+              <img src="./assets/stickers/drink_water.png" alt="Drink Water sticker of Max holding a lavender water bottle" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Sticker</span>
+                <strong>Drink Water</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card" data-category="stickers">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/stickers/well_done.png"
+              data-lightbox-title="Sticker: Well done!"
+              data-lightbox-caption="“Sometimes it’s good to hear it. You did a good job and you should feel proud.”">
+              <img src="./assets/stickers/well_done.png" alt="Well Done sticker of Max giving two thumbs up" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Sticker</span>
+                <strong>Well done!</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card" data-category="stickers">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/stickers/get_maxxed.png"
+              data-lightbox-title="Sticker: get maxxed"
+              data-lightbox-caption="Animated MAXI brand sticker for celebrating big wins and hype moments.">
+              <img src="./assets/stickers/get_maxxed.png" alt="get maxxed MAXI medallion sticker" class="fit-contain" loading="lazy">
+              <figcaption>
+                <span class="gallery-tag">Sticker</span>
+                <strong>get maxxed 🔥</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Custom Emotes -->
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/MAXIparrothat.gif"
+              data-lightbox-title=":MAXIparrothat:"
+              data-lightbox-caption="Signature animated Maxi server emote.">
+              <img src="./assets/emojis/MAXIparrothat.gif" alt="MAXIparrothat custom animated emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>MAXIparrothat</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/MAXIbufotakes.png"
+              data-lightbox-title=":MAXIbufotakes:"
+              data-lightbox-caption="Signature Maxi server emote.">
+              <img src="./assets/emojis/MAXIbufotakes.png" alt="MAXIbufotakes custom emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>MAXIbufotakes</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/MAXIpumpkincat.gif"
+              data-lightbox-title=":MAXIpumpkincat:"
+              data-lightbox-caption="Signature animated Maxi server emote.">
+              <img src="./assets/emojis/MAXIpumpkincat.gif" alt="MAXIpumpkincat custom animated emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>MAXIpumpkincat</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/MAXIfrogflag.png"
+              data-lightbox-title=":MAXIfrogflag:"
+              data-lightbox-caption="Signature Maxi server emote.">
+              <img src="./assets/emojis/MAXIfrogflag.png" alt="MAXIfrogflag custom emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>MAXIfrogflag</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/MAXIpokeballalmost.gif"
+              data-lightbox-title=":MAXIpokeballalmost:"
+              data-lightbox-caption="Signature animated Maxi server emote — one of Max's own favorites.">
+              <img src="./assets/emojis/MAXIpokeballalmost.gif" alt="MAXIpokeballalmost custom animated emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>MAXIpokeballalmost</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/MAXIblankies.gif"
+              data-lightbox-title=":MAXIblankies:"
+              data-lightbox-caption="Cozy animated Maxi server emote.">
+              <img src="./assets/emojis/MAXIblankies.gif" alt="MAXIblankies custom animated emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>MAXIblankies</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/KEKslot.gif"
+              data-lightbox-title=":KEKslot:"
+              data-lightbox-caption="Animated slot-spin reaction emote from the Maxi lounge.">
+              <img src="./assets/emojis/KEKslot.gif" alt="KEKslot animated emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>KEKslot</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/heartkekw.png"
+              data-lightbox-title=":heartkekw:"
+              data-lightbox-caption="Warm laughs from the Maxi emote collection.">
+              <img src="./assets/emojis/heartkekw.png" alt="heartkekw custom emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>heartkekw</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/Kittycool.gif"
+              data-lightbox-title=":Kittycool:"
+              data-lightbox-caption="Animated cool cat emote — Furry Feline Fanatics approved.">
+              <img src="./assets/emojis/Kittycool.gif" alt="Kittycool animated emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>Kittycool</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/CuteManifesting.gif"
+              data-lightbox-title=":CuteManifesting:"
+              data-lightbox-caption="Manifesting big wins and good vibes.">
+              <img src="./assets/emojis/CuteManifesting.gif" alt="CuteManifesting animated emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>CuteManifesting</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/PepeKing.png"
+              data-lightbox-title=":PepeKing:"
+              data-lightbox-caption="Royalty emote from Maxi.">
+              <img src="./assets/emojis/PepeKing.png" alt="PepeKing custom emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>PepeKing</strong></figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card gallery-emote" data-category="emojis">
+            <button type="button" class="gallery-trigger"
+              data-lightbox-src="./assets/emojis/ModAlert.png"
+              data-lightbox-title=":ModAlert:"
+              data-lightbox-caption="Staff alert emote for keeping chaos in the right channel.">
+              <img src="./assets/emojis/ModAlert.png" alt="ModAlert custom emoji" class="fit-emote" loading="lazy">
+              <figcaption><span class="gallery-tag">Emote</span><strong>ModAlert</strong></figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING SECTION IN MAX'S VOICE -->
+    <section class="section closing-section" id="closing" aria-labelledby="closing-heading">
+      <div class="container">
+        <div class="closing-card reveal">
+          <div class="closing-aura" aria-hidden="true"></div>
+          <img
+            src="./assets/stickers/be_kind.png"
+            alt="Illustrated sticker of Max making a heart with her hands labeled Be Kind"
+            class="closing-sticker"
+            width="160"
+            height="160"
+            loading="lazy"
+          >
+          <p class="eyebrow">✦ All In, Each Other, U</p>
+          <h2 id="closing-heading" class="closing-title">Thank yall so much for stopping by…</h2>
+          <p class="closing-message">
+            Seriously, tysm for taking a minute to look around. Whether you’re here to chase a win, swap a strategy, laugh at a late-night GIF, or just catch a breather — you’re always welcome to pop in and out whenever you want, ok? Keep an attitude of gratitude, treat people with kindness, and don’t forget to drink some water, honey.
+          </p>
+          <p class="closing-signature">— Max 🧚💐</p>
+          <a href="#top" class="btn btn-gold">
+            <span>Back to Top</span>
+            <span aria-hidden="true">↑</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/server_icon.png" alt="" width="28" height="28" loading="lazy">
+        <span><strong>MAXI</strong> · All In, Each Other, U</span>
+      </div>
+      <p class="footer-note">Crafted with rose-gold &amp; lavender for the Maxi family · <a href="../" style="color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px;">All Sites</a></p>
+    </div>
+  </footer>
+
+  <!-- Accessible Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">✕</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption class="lightbox-meta">
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-caption"></p>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">›</button>
+    </div>
+  </div>
+
+  <script src="./js/maxi.js" defer></script>
+</body>
+</html>
