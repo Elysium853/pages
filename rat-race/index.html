@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>The Rat Race — An Interactive, Absurdist Comic Book</title>
+  <meta name="description" content="The Rat Race — an interactive, absurdist 1990s-style comic book in fourteen panels. One man, one ashtray, one salad, and absolutely zero control.">
+  <meta name="theme-color" content="#0a1216">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elysium853.github.io/pages/rat-race/">
+  <meta property="og:title" content="The Rat Race — An Interactive, Absurdist Comic Book">
+  <meta property="og:description" content="Fourteen panels. One man. Zero control. Turn the pages of a surreal 90s comic book.">
+  <meta property="og:image" content="https://elysium853.github.io/pages/rat-race/assets/og_banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Rat Race — An Interactive, Absurdist Comic Book">
+  <meta name="twitter:description" content="Fourteen panels. One man. Zero control. Turn the pages of a surreal 90s comic book.">
+  <meta name="twitter:image" content="https://elysium853.github.io/pages/rat-race/assets/og_banner.jpg">
+
+  <link rel="canonical" href="https://elysium853.github.io/pages/rat-race/">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/favicon.png">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/rat-race.css">
+</head>
+<body data-mode="intro">
+  <a class="skip-link" href="#comic">Skip to the comic</a>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <button type="button" class="brand" id="brand-btn" aria-label="Back to the cover">
+      <span class="brand-dot" aria-hidden="true">✦</span>
+      <span class="brand-word">The Rat Race</span>
+    </button>
+
+    <div class="topbar-actions">
+      <button type="button" class="tool-btn" id="sound-btn" aria-pressed="false" aria-label="Toggle page-turn sound effects">
+        <span class="tool-icon" aria-hidden="true" id="sound-icon">🔇</span>
+        <span class="tool-label" id="sound-label">Sound: Off</span>
+      </button>
+      <button type="button" class="tool-btn" id="restart-btn" aria-label="Restart from the beginning">
+        <span class="tool-icon" aria-hidden="true">↺</span>
+        <span class="tool-label">Restart</span>
+      </button>
+      <button type="button" class="tool-btn" id="fullscreen-btn" aria-pressed="false" aria-label="Enter fullscreen reading mode">
+        <span class="tool-icon" aria-hidden="true">⛶</span>
+        <span class="tool-label" id="fullscreen-label">Fullscreen</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- OPENING SCREEN -->
+    <section class="intro" id="intro" aria-labelledby="intro-title">
+      <div class="intro-halftone" aria-hidden="true"></div>
+
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <p class="intro-kicker"><span aria-hidden="true">★</span> An Interactive Absurdist Comic Book <span aria-hidden="true">★</span></p>
+
+          <h1 class="intro-title" id="intro-title">
+            <span class="title-the">The</span>
+            <span class="title-main" data-text="RAT RACE">Rat Race</span>
+          </h1>
+
+          <p class="intro-tagline">
+            Fourteen panels. One man. A spinning wheel of tiny rats in ties. Absolutely zero control.
+          </p>
+
+          <div class="intro-actions">
+            <button type="button" class="btn-primary" id="start-btn">
+              <span class="btn-primary-text">Open the Comic</span>
+              <span class="btn-primary-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <ul class="intro-hints" aria-label="Reading controls">
+            <li><kbd>←</kbd> <kbd>→</kbd> or swipe to turn pages</li>
+            <li>Sound optional</li>
+            <li>14 panels · about 2 minutes</li>
+          </ul>
+        </div>
+
+        <div class="intro-visual">
+          <div class="cover-frame">
+            <div class="cover-stamp" aria-hidden="true">№ 14<br>PANELS</div>
+            <img
+              src="./assets/panels/cover.webp"
+              alt="Comic cover: a haggard man in a tan blazer grips his head before a spiraling maze of office cubicles, a giant hamster wheel, and a line of rats in red ties climbing a stairway of paper into a teal and amber sky."
+              class="cover-img"
+              width="1000"
+              height="1777"
+              fetchpriority="high"
+              draggable="false"
+            >
+          </div>
+        </div>
+      </div>
+
+      <footer class="intro-footer">
+        <p>Hosted on GitHub Pages · <a href="../">← All Sites</a></p>
+      </footer>
+    </section>
+
+    <!-- COMIC READER -->
+    <section class="comic" id="comic" aria-label="The Rat Race comic reader" hidden>
+      <div class="stage" id="stage" tabindex="-1" data-dir="none">
+        <article class="page" data-index="0" aria-roledescription="comic panel" aria-label="Panel 1 of 14">
+          <img class="page-art" src="./assets/panels/p01.webp" alt="The man sits on a floating floral couch in a cluttered 1990s living room while papers, remotes, and a cat drift weightlessly around him and the television glows with static." width="1000" height="1777" loading="eager" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 60%">
+            <p class="dialogue">Life's getting out of control... I think.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="1" aria-roledescription="comic panel" aria-label="Panel 2 of 14">
+          <img class="page-art" src="./assets/panels/p02.webp" alt="He leans forward with an open hand while a deadpan friend sits behind a teetering tower of VHS tapes topped with a glass ashtray and a question mark of smoke." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-bl" style="--w: 56%">
+            <p class="dialogue">I don't know if you agree, would you hand me that ashtray?</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="2" aria-roledescription="comic panel" aria-label="Panel 3 of 14">
+          <img class="page-art" src="./assets/panels/p03.webp" alt="He gestures wildly as the walls of his room peel away into a giant rat race of hamster wheels, tiny suited rats, office cubicles, and melting clocks." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 66%">
+            <p class="dialogue">You know, it's like, it's like a—what it is, I know you heard the word a thousand times, it's a rat race.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="3" aria-roledescription="comic panel" aria-label="Panel 4 of 14">
+          <img class="page-art" src="./assets/panels/p04.webp" alt="He hangs upside down, twisted into an acrobatic pretzel over flames and dangling chains while red-eyed demons watch from the shadows." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-bl" style="--w: 54%">
+            <p class="dialogue">You know, I went through the contortions of hell.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="4" aria-roledescription="comic panel" aria-label="Panel 5 of 14">
+          <img class="page-art" src="./assets/panels/p05.webp" alt="He shakes violently at a kitchen table, drawn with vibrating motion trails, while a glass of amber liquid ripples and a fishbowl sloshes." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 52%">
+            <p class="dialogue">I have alcoholic seizures.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="5" aria-roledescription="comic panel" aria-label="Panel 6 of 14">
+          <img class="page-art" src="./assets/panels/p06.webp" alt="He lies propped up in a tilted hospital bed in an endless corridor of doors while a vending machine on a wobbling arm holds out a snack." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 58%">
+            <p class="dialogue">Wind up in the hospital and everything else.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="6" aria-roledescription="comic panel" aria-label="Panel 7 of 14">
+          <img class="page-art" src="./assets/panels/p07.webp" alt="He trembles with his lower body transformed into a giant autumn leaf, leaves scattering around him as a worried nurse watches and a thermostat glows icy blue." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 58%">
+            <p class="dialogue">Now I'm sick, and I'm shaking like a leaf.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="7" aria-roledescription="comic panel" aria-label="Panel 8 of 14">
+          <img class="page-art" src="./assets/panels/p08.webp" alt="A gray Silly Putty figure with wide eyes oozes out of the back of a police paddy wagon between two officers while the man looms over the scene under a full moon." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tr" style="--w: 56%">
+            <p class="dialogue">He was like Silly Putty, and they threw him in the car and beat him—in the paddy wagon and beat him to death.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="8" aria-roledescription="comic panel" aria-label="Panel 9 of 14">
+          <img class="page-art" src="./assets/panels/p09.webp" alt="Furious at the wheel of a dented sedan, he watches the knocked-off front wheel rocket into outer space past a ringed planet while a small round creature sits on the road." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 64%">
+            <p class="dialogue">I hit one of those and I knocked the front wheel off into outer space, and I kind of got angry myself and I said...</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="9" aria-roledescription="comic panel" aria-label="Panel 10 of 14">
+          <img class="page-art" src="./assets/panels/p10.webp" alt="He throws his arms open in front of a towering heap of absurd cartoon guns, bubble guns, toy ray guns, and a cannon with a flower, against a crimson burst." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-br bubble--shout" style="--w: 50%">
+            <p class="dialogue">"Have a lot of guns."</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="10" aria-roledescription="comic panel" aria-label="Panel 11 of 14">
+          <img class="page-art" src="./assets/panels/p11.webp" alt="He holds a small bowl of fresh green salad up like a trophy, eyes closed in a serene smile, bathed in a warm sunbeam with floating lettuce leaves." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 42%">
+            <p class="dialogue">I like salad.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="11" aria-roledescription="comic panel" aria-label="Panel 12 of 14">
+          <img class="page-art" src="./assets/panels/p12.webp" alt="He leans back patting his belly with a satisfied grin beside an empty salad bowl and fork under a warm hanging lamp." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 50%">
+            <p class="dialogue">I just ate a nice salad.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="12" aria-roledescription="comic panel" aria-label="Panel 13 of 14">
+          <img class="page-art" src="./assets/panels/p13.webp" alt="He joyfully presents a huge baked potato crowned with cream cheese and chives beneath a glowing golden halo and radiant sunburst." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 50%">
+            <p class="dialogue">Baked potato with some cream cheese and chives.</p>
+          </div>
+        </article>
+
+        <article class="page" data-index="13" aria-roledescription="comic panel" aria-label="Panel 14 of 14">
+          <img class="page-art" src="./assets/panels/p14.webp" alt="He leans sideways with a sly raised eyebrow, holding up a forkful of lettuce, while a suspicious friend gives a side-eye from behind him." width="1000" height="1777" loading="lazy" decoding="async" draggable="false">
+          <div class="bubble bub-tl" style="--w: 56%">
+            <p class="dialogue">You know, I just—I like to eat a salad, why do you have something in mind.</p>
+          </div>
+        </article>
+      </div>
+
+      <nav class="controls" aria-label="Comic page navigation">
+        <button type="button" class="nav-btn" id="prev-btn" aria-label="Previous panel">
+          <span aria-hidden="true">◀</span> <span class="nav-word">Prev</span>
+        </button>
+
+        <div class="counter-wrap">
+          <div class="counter" id="page-counter" aria-hidden="true">1 / 14</div>
+          <div class="progress" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+
+        <button type="button" class="nav-btn" id="next-btn" aria-label="Next panel">
+          <span class="nav-word">Next</span> <span aria-hidden="true">▶</span>
+        </button>
+      </nav>
+
+      <p class="keyboard-hint" aria-hidden="true">Use <kbd>←</kbd> <kbd>→</kbd> keys or swipe · Sound optional in the top bar</p>
+    </section>
+  </main>
+
+  <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./js/rat-race.js" defer></script>
+</body>
+</html>

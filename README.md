@@ -12,6 +12,7 @@ The repository root (`index.html`) serves a clean **Sites Directory** listing ev
 | :--- | :--- | :--- |
 | **Maxi** | `maxi/` | https://elysium853.github.io/pages/maxi/ |
 | **Elysium** | `ely/` | https://elysium853.github.io/pages/ely/ |
+| **The Rat Race** | `rat-race/` | https://elysium853.github.io/pages/rat-race/ |
 
 ---
 
@@ -39,6 +40,15 @@ pages/
 │   │   └── ely.css
 │   └── js/
 │       └── ely.js
+├── rat-race/               # Self-contained The Rat Race comic reader (/pages/rat-race/)
+│   ├── index.html
+│   ├── assets/
+│   │   ├── panels/
+│   │   └── og_banner.jpg
+│   ├── css/
+│   │   └── rat-race.css
+│   └── js/
+│       └── rat-race.js
 └── README.md
 ```
 
@@ -72,3 +82,4 @@ python -m http.server 8080
 - Sites Directory: `http://localhost:8080/`
 - Maxi: `http://localhost:8080/maxi/`
 - Elysium: `http://localhost:8080/ely/`
+- The Rat Race: `http://localhost:8080/rat-race/`
