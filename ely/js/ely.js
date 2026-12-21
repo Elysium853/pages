@@ -99,8 +99,12 @@
      ------------------------------------------------------------------------ */
   const workbenchItems = [
     {
-      title: '𝐓𝖍𝖊 𝕰𝖓𝖉 — Apocalypse RP',
-      text: 'A live world that answers to grit, faith, and bare-verb commands.',
+      title: 'Maxi Lounge — Discord Administrator',
+      text: 'Works faithfully and free for Maxinista24 at the heart of the Maxi server.',
+    },
+    {
+      title: 'Scarlett Velvet — Maxi Hostess Bot',
+      text: 'A custom Go bot with memory, polls, and a velvet-lounge voice.',
     },
     {
       title: 'Elysium-Music — 24/7 Streamer',
@@ -111,12 +115,8 @@
       text: 'An ancient hunger, a bloodline that remembers, told across whole albums.',
     },
     {
-      title: 'Scarlett Velvet — Maxi Hostess Bot',
-      text: 'A custom Go bot with memory, polls, and a velvet-lounge voice.',
-    },
-    {
-      title: 'Chorus of the Aether — Cross-Server Bridge',
-      text: 'One channel mirrored across guilds so conversation crosses the veil.',
+      title: 'Drop Trackers — Live Alerts',
+      text: 'A custom tracker that watches the drop channels so nobody has to sit and refresh.',
     },
   ];
 

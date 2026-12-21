@@ -776,7 +776,8 @@ button {
 }
 .project-card {
   display: flex;
-  gap: 18px;
+  flex-direction: column;
+  gap: 16px;
   padding: 24px;
   border-radius: var(--radius-md);
   background: var(--bg-glass);
@@ -788,10 +789,7 @@ button {
   transform: translateY(-3px);
   border-color: var(--border-violet);
 }
-.project-featured {
-  grid-column: 1 / -1;
-  flex-direction: row;
-  align-items: center;
+.project-card:first-child {
   background:
     radial-gradient(circle at 12% 20%, rgba(240, 190, 103, 0.12), transparent 42%),
     var(--bg-glass);
@@ -799,9 +797,9 @@ button {
 }
 .project-icon-wrap {
   flex: 0 0 auto;
-  width: 88px;
-  height: 88px;
-  border-radius: 24px;
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
   overflow: hidden;
   border: 1.5px solid var(--border-gold);
   box-shadow: 0 0 26px rgba(240, 190, 103, 0.25);
@@ -887,6 +885,70 @@ button {
 }
 .text-link:hover {
   color: var(--gold);
+}
+
+/* ==========================================================================
+   Friends
+   ========================================================================== */
+
+.friends-section {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(224, 69, 123, 0.08), transparent 42%),
+    radial-gradient(circle at 82% 76%, rgba(139, 92, 246, 0.1), transparent 44%);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.friend-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.friend-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+.friend-card {
+  flex: 1 1 280px;
+  min-width: 0;
+  padding: 24px;
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.24s ease, border-color 0.24s ease;
+}
+.friend-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-gold);
+}
+.friend-featured {
+  flex: 0 0 auto;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(224, 69, 123, 0.14), transparent 46%),
+    var(--bg-glass);
+  border-color: rgba(224, 69, 123, 0.4);
+}
+.friend-role {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.friend-name {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+.friend-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
 }
 
 /* ==========================================================================
@@ -1199,6 +1261,9 @@ button {
   .project-grid > .project-card:last-child {
     grid-column: 1 / -1;
   }
+  .friend-card {
+    flex-basis: 240px;
+  }
   .hero-copy {
     display: flex;
     flex-direction: column;
@@ -1219,10 +1284,6 @@ button {
   }
   .about-grid {
     grid-template-columns: 1fr;
-  }
-  .project-featured {
-    flex-direction: column;
-    text-align: left;
   }
 }
 
