@@ -1080,23 +1080,41 @@ button {
   font-size: 0.92rem;
   color: var(--text-secondary);
 }
-.friend-crush {
+.friend-highlight {
   background:
     radial-gradient(circle at 12% 20%, rgba(224, 69, 123, 0.18), transparent 46%),
     radial-gradient(circle at 88% 80%, rgba(240, 190, 103, 0.12), transparent 46%),
     var(--bg-glass);
   border-color: rgba(224, 69, 123, 0.5);
 }
-.friend-handle {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.72rem;
-  font-weight: 600;
-  padding: 2px 8px;
-  border-radius: var(--radius-pill);
-  background: rgba(240, 190, 103, 0.12);
-  border: 1px solid var(--border-gold);
-  color: var(--gold-bright);
-  vertical-align: middle;
+.friend-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.friend-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: 0 0 auto;
+  border: 2px solid var(--border-gold);
+  box-shadow: 0 0 18px rgba(240, 190, 103, 0.25);
+}
+.friend-row .friend-avatar {
+  width: 52px;
+  height: 52px;
+}
+.friend-title-block {
+  min-width: 0;
+}
+.friend-title-block .friend-role {
+  display: block;
+  margin-bottom: 2px;
+}
+.friend-title-block .friend-name {
+  margin: 0;
 }
 .friend-links {
   list-style: none;
