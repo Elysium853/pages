@@ -1156,8 +1156,11 @@ button {
 
 .interest-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
+}
+.interest-card-wide {
+  grid-column: 1 / -1;
 }
 .interest-card {
   padding: 26px 24px;
@@ -1228,6 +1231,24 @@ button {
 .interest-tags li:hover a,
 .interest-tags li:focus-within a {
   color: var(--gold-bright);
+}
+.interest-foot {
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.86rem;
+}
+.interest-foot a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--gold-bright);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.interest-foot a:hover {
+  color: var(--gold);
 }
 
 /* ==========================================================================
@@ -1496,6 +1517,9 @@ button {
     width: min(230px, 54vw);
   }
   .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .interest-grid {
     grid-template-columns: 1fr;
   }
 }
