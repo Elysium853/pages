@@ -11,6 +11,7 @@ The repository root (`index.html`) serves a clean **Sites Directory** listing ev
 | Site | Path | Live URL |
 | :--- | :--- | :--- |
 | **Maxi** | `maxi/` | https://elysium853.github.io/pages/maxi/ |
+| **Elysium** | `ely/` | https://elysium853.github.io/pages/ely/ |
 
 ---
 
@@ -31,6 +32,13 @@ pages/
 │   │   └── maxi.css
 │   └── js/
 │       └── maxi.js
+├── ely/                    # Self-contained Elysium website (/pages/ely/)
+│   ├── index.html
+│   ├── assets/
+│   ├── css/
+│   │   └── ely.css
+│   └── js/
+│       └── ely.js
 └── README.md
 ```
 
@@ -63,3 +71,4 @@ python -m http.server 8080
 
 - Sites Directory: `http://localhost:8080/`
 - Maxi: `http://localhost:8080/maxi/`
+- Elysium: `http://localhost:8080/ely/`
