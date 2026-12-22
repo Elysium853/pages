@@ -13,6 +13,7 @@ The repository root (`index.html`) serves a clean **Sites Directory** listing ev
 | **Maxi** | `maxi/` | https://elysium853.github.io/pages/maxi/ |
 | **Elysium** | `ely/` | https://elysium853.github.io/pages/ely/ |
 | **The Rat Race** | `rat-race/` | https://elysium853.github.io/pages/rat-race/ |
+| **Full Tilt** | `full-tilt/` | https://elysium853.github.io/pages/full-tilt/ |
 
 ---
 
@@ -49,6 +50,15 @@ pages/
 │   │   └── rat-race.css
 │   └── js/
 │       └── rat-race.js
+├── full-tilt/              # Self-contained Full Tilt community showcase (/pages/full-tilt/)
+│   ├── index.html
+│   ├── assets/
+│   │   ├── emojis/
+│   │   └── og_banner.jpg
+│   ├── css/
+│   │   └── full-tilt.css
+│   └── js/
+│       └── full-tilt.js
 └── README.md
 ```
 
@@ -83,3 +93,4 @@ python -m http.server 8080
 - Maxi: `http://localhost:8080/maxi/`
 - Elysium: `http://localhost:8080/ely/`
 - The Rat Race: `http://localhost:8080/rat-race/`
+- Full Tilt: `http://localhost:8080/full-tilt/`
