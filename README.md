@@ -14,7 +14,6 @@ The repository root (`index.html`) serves a clean **Sites Directory** listing ev
 | **Elysium** | `ely/` | https://elysium853.github.io/pages/ely/ |
 | **The Rat Race** | `rat-race/` | https://elysium853.github.io/pages/rat-race/ |
 | **Full Tilt** | `full-tilt/` | https://elysium853.github.io/pages/full-tilt/ |
-| **Subukan Mo Lang** | `subukan-mo-lang/` | https://elysium853.github.io/pages/subukan-mo-lang/ |
 
 ---
 
@@ -60,15 +59,6 @@ pages/
 │   │   └── full-tilt.css
 │   └── js/
 │       └── full-tilt.js
-├── subukan-mo-lang/        # Self-contained Subukan Mo Lang showcase (/pages/subukan-mo-lang/)
-│   ├── index.html
-│   ├── assets/
-│   │   ├── emojis/
-│   │   └── og_banner.jpg
-│   ├── css/
-│   │   └── subukan-mo-lang.css
-│   └── js/
-│       └── subukan-mo-lang.js
 └── README.md
 ```
 
@@ -104,4 +94,3 @@ python -m http.server 8080
 - Elysium: `http://localhost:8080/ely/`
 - The Rat Race: `http://localhost:8080/rat-race/`
 - Full Tilt: `http://localhost:8080/full-tilt/`
-- Subukan Mo Lang: `http://localhost:8080/subukan-mo-lang/`

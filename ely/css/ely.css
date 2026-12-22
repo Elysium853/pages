@@ -1080,13 +1080,6 @@ button {
   font-size: 0.92rem;
   color: var(--text-secondary);
 }
-.friend-highlight {
-  background:
-    radial-gradient(circle at 12% 20%, rgba(224, 69, 123, 0.18), transparent 46%),
-    radial-gradient(circle at 88% 80%, rgba(240, 190, 103, 0.12), transparent 46%),
-    var(--bg-glass);
-  border-color: rgba(224, 69, 123, 0.5);
-}
 .friend-head {
   display: flex;
   align-items: center;
@@ -1134,14 +1127,6 @@ button {
 }
 .friend-title-block .friend-name {
   margin: 0;
-}
-.friend-links {
-  list-style: none;
-  margin: 16px 0 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
 }
 .friend-link {
   display: inline-flex;
