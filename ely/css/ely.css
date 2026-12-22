@@ -1106,6 +1106,25 @@ button {
   width: 52px;
   height: 52px;
 }
+.friend-alias {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  margin-left: 4px;
+  vertical-align: middle;
+}
+.friend-suits {
+  margin: 0 0 10px;
+  color: var(--rose-soft);
+  letter-spacing: 0.3em;
+  font-size: 0.95rem;
+}
+.friend-actions {
+  margin-top: 14px;
+}
 .friend-title-block {
   min-width: 0;
 }
