@@ -237,7 +237,7 @@
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
   /* ------------------------------------------------------------------------
-     6. Background Music
+     6. Background Music Playlist
      ------------------------------------------------------------------------ */
   const bgMusic = document.getElementById('bg-music');
   const musicToggle = document.getElementById('music-toggle');
@@ -245,25 +245,88 @@
   if (bgMusic && musicToggle) {
     const PREF_KEY = 'ely-bg-music';
     const VOLUME = 0.9;
+    const TRACKS = [
+      { title: "Dalisay's Hands", src: './assets/audio/dalisays-hands.mp3' },
+      { title: 'Glamour', src: './assets/audio/glamour.mp3' },
+      { title: 'Borrowed Skin', src: './assets/audio/borrowed-skin.mp3' },
+      { title: 'Mother', src: './assets/audio/mother.mp3' },
+      { title: 'The Cradle Empty', src: './assets/audio/the-cradle-empty.mp3' },
+      { title: 'The Venom of God', src: './assets/audio/the-venom-of-god.mp3' },
+      { title: 'The Old Men with Chicken Bones', src: './assets/audio/the-old-men-with-chicken-bones.mp3' },
+      { title: 'Samael', src: './assets/audio/samael.mp3' },
+      { title: 'The Empresses of Hunger', src: './assets/audio/the-empresses-of-hunger.mp3' },
+      { title: 'The Prayer of Tala', src: './assets/audio/the-prayer-of-tala.mp3' },
+      { title: 'The Word Descends', src: './assets/audio/the-word-descends.mp3' },
+      { title: 'Sa Dilim ng Gabi (All Seven)', src: './assets/audio/sa-dilim-ng-gabi-all-seven.mp3' },
+      { title: 'Luring the Fifth', src: './assets/audio/luring-the-fifth.mp3' }
+    ];
+    const musicLabel = musicToggle.querySelector('.music-label');
+    let queue = [];
+    let queueIndex = -1;
     let gestureArmed = false;
+    let intendedPlaying = false;
+    let errorStreak = 0;
 
     bgMusic.muted = false;
     bgMusic.volume = VOLUME;
-    bgMusic.loop = true;
+    bgMusic.removeAttribute('loop');
 
-    const syncMusicUi = (playing) => {
-      musicToggle.classList.toggle('is-playing', playing);
-      musicToggle.classList.remove('is-blocked');
-      const musicLabel = musicToggle.querySelector('.music-label');
-      if (musicLabel && musicLabel.textContent !== 'Luring the Fifth') {
-        musicLabel.textContent = 'Luring the Fifth';
+    const currentTrack = () =>
+      queueIndex >= 0 && queueIndex < queue.length ? TRACKS[queue[queueIndex]] : null;
+
+    const syncMusicUi = (playing, blocked) => {
+      const track = currentTrack();
+      musicToggle.classList.toggle('is-playing', Boolean(playing));
+      musicToggle.classList.toggle('is-blocked', Boolean(blocked) && !playing);
+      if (musicLabel) {
+        if (blocked && !playing) {
+          musicLabel.textContent = 'Tap to play';
+        } else if (track) {
+          musicLabel.textContent = track.title;
+        } else {
+          musicLabel.textContent = 'Play music';
+        }
       }
-      musicToggle.setAttribute('aria-pressed', String(playing));
-      const label = playing ? 'Pause background music' : 'Play background music';
-      musicToggle.setAttribute('aria-label', label);
-      musicToggle.title = playing
-        ? 'Luring the Fifth — pause background music'
-        : 'Luring the Fifth — play background music';
+      musicToggle.setAttribute('aria-pressed', String(Boolean(playing)));
+      if (playing && track) {
+        musicToggle.setAttribute('aria-label', 'Pause background music');
+        musicToggle.title = `${track.title} — pause background music`;
+      } else if (blocked) {
+        musicToggle.setAttribute('aria-label', 'Play background music');
+        musicToggle.title = 'Tap to play background music';
+      } else if (track) {
+        musicToggle.setAttribute('aria-label', 'Play background music');
+        musicToggle.title = `${track.title} — play background music`;
+      } else {
+        musicToggle.setAttribute('aria-label', 'Play background music');
+        musicToggle.title = 'The Apocrypha of Expulsion — play background music';
+      }
+    };
+
+    const shuffle = (items) => {
+      const arr = items.slice();
+      for (let i = arr.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = tmp;
+      }
+      return arr;
+    };
+
+    const buildQueue = (avoidFirst) => {
+      const order = TRACKS.map((_, idx) => idx);
+      const shuffled = shuffle(order);
+      if (shuffled.length > 1 && shuffled[0] === avoidFirst) {
+        const swapIndex = shuffled.findIndex((value, idx) => idx > 0 && value !== avoidFirst);
+        if (swapIndex > 0) {
+          const tmp = shuffled[0];
+          shuffled[0] = shuffled[swapIndex];
+          shuffled[swapIndex] = tmp;
+        }
+      }
+      queue = shuffled;
+      queueIndex = 0;
     };
 
     const disarmGesture = () => {
@@ -274,30 +337,6 @@
       document.removeEventListener('touchstart', startOnGesture, true);
     };
 
-    const tryPlay = () => {
-      bgMusic.muted = false;
-      const attempt = bgMusic.play();
-      if (attempt && typeof attempt.then === 'function') {
-        return attempt
-          .then(() => {
-            syncMusicUi(true);
-            disarmGesture();
-            return true;
-          })
-          .catch(() => {
-            syncMusicUi(false);
-            return false;
-          });
-      }
-      syncMusicUi(!bgMusic.paused);
-      return Promise.resolve(!bgMusic.paused);
-    };
-
-    function startOnGesture(evt) {
-      if (evt && evt.target && musicToggle.contains(evt.target)) return;
-      tryPlay();
-    }
-
     const armGesture = () => {
       if (gestureArmed) return;
       gestureArmed = true;
@@ -306,24 +345,121 @@
       document.addEventListener('touchstart', startOnGesture, true);
     };
 
+    const attemptPlay = () => {
+      bgMusic.muted = false;
+      bgMusic.volume = VOLUME;
+      let attempt;
+      try {
+        attempt = bgMusic.play();
+      } catch (err) {
+        attempt = null;
+      }
+      if (attempt && typeof attempt.then === 'function') {
+        return attempt
+          .then(() => {
+            errorStreak = 0;
+            syncMusicUi(true, false);
+            disarmGesture();
+            return true;
+          })
+          .catch((err) => {
+            if (!intendedPlaying || (err && err.name === 'AbortError')) {
+              syncMusicUi(false, false);
+              return false;
+            }
+            syncMusicUi(false, true);
+            armGesture();
+            return false;
+          });
+      }
+      const playing = !bgMusic.paused;
+      syncMusicUi(playing, !playing);
+      if (playing) {
+        errorStreak = 0;
+        disarmGesture();
+      } else {
+        armGesture();
+      }
+      return Promise.resolve(playing);
+    };
+
+    const loadCurrentTrack = () => {
+      const track = currentTrack();
+      if (!track) return;
+      bgMusic.src = track.src;
+      bgMusic.load();
+      syncMusicUi(false, false);
+    };
+
+    const startPlayback = () => {
+      intendedPlaying = true;
+      if (!queue.length) {
+        buildQueue(-1);
+        loadCurrentTrack();
+      }
+      return attemptPlay();
+    };
+
+    const advanceTrack = () => {
+      if (!queue.length) {
+        buildQueue(-1);
+      } else if (queueIndex + 1 < queue.length) {
+        queueIndex += 1;
+      } else {
+        const lastTrack = queue[queue.length - 1];
+        buildQueue(lastTrack);
+      }
+      loadCurrentTrack();
+      if (!intendedPlaying) return Promise.resolve(false);
+      return attemptPlay();
+    };
+
+    function startOnGesture(evt) {
+      if (evt && evt.target && musicToggle.contains(evt.target)) return;
+      startPlayback();
+    }
+
     musicToggle.addEventListener('click', () => {
       if (bgMusic.paused) {
-        tryPlay().then((started) => {
+        startPlayback().then((started) => {
           if (started) {
             try { window.localStorage.setItem(PREF_KEY, 'on'); } catch (e) {}
           }
         });
       } else {
+        intendedPlaying = false;
         bgMusic.pause();
-        syncMusicUi(false);
+        syncMusicUi(false, false);
         try { window.localStorage.setItem(PREF_KEY, 'off'); } catch (e) {}
       }
     });
 
-    bgMusic.addEventListener('play', () => syncMusicUi(true));
-    bgMusic.addEventListener('pause', () => syncMusicUi(false));
+    bgMusic.addEventListener('play', () => {
+      intendedPlaying = true;
+      syncMusicUi(true, false);
+    });
+    bgMusic.addEventListener('pause', () => {
+      syncMusicUi(false, false);
+    });
+    bgMusic.addEventListener('ended', () => {
+      advanceTrack();
+    });
+    bgMusic.addEventListener('playing', () => {
+      errorStreak = 0;
+    });
+    bgMusic.addEventListener('error', () => {
+      if (!intendedPlaying || !bgMusic.getAttribute('src')) return;
+      errorStreak += 1;
+      if (errorStreak >= TRACKS.length) {
+        intendedPlaying = false;
+        syncMusicUi(false, false);
+        return;
+      }
+      advanceTrack();
+    });
 
     window.addEventListener('pagehide', () => {
+      intendedPlaying = false;
       try { bgMusic.pause(); } catch (e) {}
     });
 
@@ -331,17 +467,9 @@
     try { savedPref = window.localStorage.getItem(PREF_KEY); } catch (e) {}
 
     if (savedPref !== 'off') {
-      tryPlay().then((started) => {
-        if (!started) {
-          musicToggle.classList.add('is-blocked');
-          const blockedLabel = document.querySelector('.music-label');
-          if (blockedLabel) blockedLabel.textContent = 'Tap to play';
-          musicToggle.title = 'Luring the Fifth — tap to play background music';
-          armGesture();
-        }
-      });
+      startPlayback();
     } else {
-      syncMusicUi(false);
+      syncMusicUi(false, false);
     }
   }
 
