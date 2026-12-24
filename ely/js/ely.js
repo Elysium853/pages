@@ -236,4 +236,104 @@
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
+  /* ------------------------------------------------------------------------
+     6. Background Music
+     ------------------------------------------------------------------------ */
+  const bgMusic = document.getElementById('bg-music');
+  const musicToggle = document.getElementById('music-toggle');
+
+  if (bgMusic && musicToggle) {
+    const PREF_KEY = 'ely-bg-music';
+    const VOLUME = 0.55;
+    let gestureArmed = false;
+
+    bgMusic.volume = VOLUME;
+    bgMusic.loop = true;
+
+    const syncMusicUi = (playing) => {
+      musicToggle.classList.toggle('is-playing', playing);
+      musicToggle.classList.remove('is-blocked');
+      musicToggle.setAttribute('aria-pressed', String(playing));
+      const label = playing ? 'Pause background music' : 'Play background music';
+      musicToggle.setAttribute('aria-label', label);
+      musicToggle.title = playing
+        ? 'Luring the Fifth — pause background music'
+        : 'Luring the Fifth — play background music';
+    };
+
+    const disarmGesture = () => {
+      if (!gestureArmed) return;
+      gestureArmed = false;
+      document.removeEventListener('pointerdown', startOnGesture, true);
+      document.removeEventListener('keydown', startOnGesture, true);
+      document.removeEventListener('touchstart', startOnGesture, true);
+    };
+
+    const tryPlay = () => {
+      const attempt = bgMusic.play();
+      if (attempt && typeof attempt.then === 'function') {
+        return attempt
+          .then(() => {
+            syncMusicUi(true);
+            disarmGesture();
+            return true;
+          })
+          .catch(() => {
+            syncMusicUi(false);
+            return false;
+          });
+      }
+      syncMusicUi(!bgMusic.paused);
+      return Promise.resolve(!bgMusic.paused);
+    };
+
+    function startOnGesture(evt) {
+      if (evt && evt.target && musicToggle.contains(evt.target)) return;
+      tryPlay();
+    }
+
+    const armGesture = () => {
+      if (gestureArmed) return;
+      gestureArmed = true;
+      document.addEventListener('pointerdown', startOnGesture, true);
+      document.addEventListener('keydown', startOnGesture, true);
+      document.addEventListener('touchstart', startOnGesture, true);
+    };
+
+    musicToggle.addEventListener('click', () => {
+      if (bgMusic.paused) {
+        tryPlay().then((started) => {
+          if (started) {
+            try { window.localStorage.setItem(PREF_KEY, 'on'); } catch (e) {}
+          }
+        });
+      } else {
+        bgMusic.pause();
+        syncMusicUi(false);
+        try { window.localStorage.setItem(PREF_KEY, 'off'); } catch (e) {}
+      }
+    });
+
+    bgMusic.addEventListener('play', () => syncMusicUi(true));
+    bgMusic.addEventListener('pause', () => syncMusicUi(false));
+
+    window.addEventListener('pagehide', () => {
+      try { bgMusic.pause(); } catch (e) {}
+    });
+
+    let savedPref = null;
+    try { savedPref = window.localStorage.getItem(PREF_KEY); } catch (e) {}
+
+    if (savedPref !== 'off') {
+      tryPlay().then((started) => {
+        if (!started) {
+          musicToggle.classList.add('is-blocked');
+          armGesture();
+        }
+      });
+    } else {
+      syncMusicUi(false);
+    }
+  }
+
 })();
