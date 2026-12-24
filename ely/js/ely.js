@@ -244,15 +244,20 @@
 
   if (bgMusic && musicToggle) {
     const PREF_KEY = 'ely-bg-music';
-    const VOLUME = 0.55;
+    const VOLUME = 0.9;
     let gestureArmed = false;
 
+    bgMusic.muted = false;
     bgMusic.volume = VOLUME;
     bgMusic.loop = true;
 
     const syncMusicUi = (playing) => {
       musicToggle.classList.toggle('is-playing', playing);
       musicToggle.classList.remove('is-blocked');
+      const musicLabel = musicToggle.querySelector('.music-label');
+      if (musicLabel && musicLabel.textContent !== 'Luring the Fifth') {
+        musicLabel.textContent = 'Luring the Fifth';
+      }
       musicToggle.setAttribute('aria-pressed', String(playing));
       const label = playing ? 'Pause background music' : 'Play background music';
       musicToggle.setAttribute('aria-label', label);
@@ -270,6 +275,7 @@
     };
 
     const tryPlay = () => {
+      bgMusic.muted = false;
       const attempt = bgMusic.play();
       if (attempt && typeof attempt.then === 'function') {
         return attempt
@@ -328,6 +334,9 @@
       tryPlay().then((started) => {
         if (!started) {
           musicToggle.classList.add('is-blocked');
+          const blockedLabel = document.querySelector('.music-label');
+          if (blockedLabel) blockedLabel.textContent = 'Tap to play';
+          musicToggle.title = 'Luring the Fifth — tap to play background music';
           armGesture();
         }
       });
