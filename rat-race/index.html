@@ -42,6 +42,10 @@
     </button>
 
     <div class="topbar-actions">
+      <button type="button" class="tool-btn" id="music-btn" aria-pressed="false" aria-label="Play background music: The Rat Race" title="The Rat Race — play background music">
+        <span class="tool-icon" aria-hidden="true" id="music-icon">♪</span>
+        <span class="tool-label" id="music-label">Music: Off</span>
+      </button>
       <button type="button" class="tool-btn" id="sound-btn" aria-pressed="false" aria-label="Toggle page-turn sound effects">
         <span class="tool-icon" aria-hidden="true" id="sound-icon">🔇</span>
         <span class="tool-label" id="sound-label">Sound: Off</span>
@@ -232,6 +236,9 @@
   </main>
 
   <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Background Music -->
+  <audio id="bg-music" preload="auto" loop></audio>
 
   <script src="./js/rat-race.js" defer></script>
 </body>

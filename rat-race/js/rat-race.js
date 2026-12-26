@@ -393,6 +393,160 @@
   document.addEventListener('webkitfullscreenchange', syncFullscreenUI);
 
   /* ------------------------------------------------------------------------
+     Background music — "The Rat Race"
+     ------------------------------------------------------------------------ */
+  const bgMusic = document.getElementById('bg-music');
+  const musicBtn = document.getElementById('music-btn');
+  const musicLabelEl = document.getElementById('music-label');
+  const musicIcon = document.getElementById('music-icon');
+
+  if (bgMusic && musicBtn) {
+    const MUSIC_PREF_KEY = 'rat-race-bg-music';
+    const MUSIC_VOLUME = 0.9;
+    const MUSIC_TRACK = { title: 'The Rat Race', src: './assets/audio/the-rat-race.mp3' };
+    let musicGestureArmed = false;
+    let musicIntended = false;
+
+    bgMusic.muted = false;
+    bgMusic.volume = MUSIC_VOLUME;
+    bgMusic.loop = true;
+
+    const syncMusicUi = (playing, blocked) => {
+      musicBtn.classList.toggle('is-playing', Boolean(playing));
+      musicBtn.classList.toggle('is-blocked', Boolean(blocked) && !playing);
+      musicBtn.setAttribute('aria-pressed', String(Boolean(playing)));
+      if (musicLabelEl) {
+        if (blocked && !playing) {
+          musicLabelEl.textContent = 'Tap to play';
+        } else if (playing) {
+          musicLabelEl.textContent = 'Music: On';
+        } else {
+          musicLabelEl.textContent = 'Music: Off';
+        }
+      }
+      if (musicIcon) musicIcon.textContent = playing ? '♫' : '♪';
+      if (playing) {
+        musicBtn.setAttribute('aria-label', `Pause background music: ${MUSIC_TRACK.title}`);
+        musicBtn.title = `${MUSIC_TRACK.title} — pause background music`;
+      } else if (blocked) {
+        musicBtn.setAttribute('aria-label', `Tap to play background music: ${MUSIC_TRACK.title}`);
+        musicBtn.title = `Tap to play ${MUSIC_TRACK.title}`;
+      } else {
+        musicBtn.setAttribute('aria-label', `Play background music: ${MUSIC_TRACK.title}`);
+        musicBtn.title = `${MUSIC_TRACK.title} — play background music`;
+      }
+    };
+
+    const disarmMusicGesture = () => {
+      if (!musicGestureArmed) return;
+      musicGestureArmed = false;
+      document.removeEventListener('pointerdown', startOnMusicGesture, true);
+      document.removeEventListener('keydown', startOnMusicGesture, true);
+      document.removeEventListener('touchstart', startOnMusicGesture, true);
+    };
+
+    const armMusicGesture = () => {
+      if (musicGestureArmed) return;
+      musicGestureArmed = true;
+      document.addEventListener('pointerdown', startOnMusicGesture, true);
+      document.addEventListener('keydown', startOnMusicGesture, true);
+      document.addEventListener('touchstart', startOnMusicGesture, true);
+    };
+
+    const attemptMusicPlay = () => {
+      bgMusic.muted = false;
+      bgMusic.volume = MUSIC_VOLUME;
+      let attempt;
+      try {
+        attempt = bgMusic.play();
+      } catch (err) {
+        attempt = null;
+      }
+      if (attempt && typeof attempt.then === 'function') {
+        return attempt
+          .then(() => {
+            syncMusicUi(true, false);
+            disarmMusicGesture();
+            return true;
+          })
+          .catch((err) => {
+            if (!musicIntended || (err && err.name === 'AbortError')) {
+              syncMusicUi(false, false);
+              return false;
+            }
+            syncMusicUi(false, true);
+            armMusicGesture();
+            return false;
+          });
+      }
+      const playing = !bgMusic.paused;
+      syncMusicUi(playing, !playing);
+      if (playing) {
+        disarmMusicGesture();
+      } else {
+        armMusicGesture();
+      }
+      return Promise.resolve(playing);
+    };
+
+    const startMusicPlayback = () => {
+      musicIntended = true;
+      if (!bgMusic.getAttribute('src')) {
+        bgMusic.src = MUSIC_TRACK.src;
+        bgMusic.load();
+      }
+      return attemptMusicPlay();
+    };
+
+    function startOnMusicGesture(evt) {
+      if (evt && evt.target && musicBtn.contains(evt.target)) return;
+      startMusicPlayback();
+    }
+
+    musicBtn.addEventListener('click', () => {
+      if (bgMusic.paused) {
+        startMusicPlayback().then((started) => {
+          if (started) {
+            try { window.localStorage.setItem(MUSIC_PREF_KEY, 'on'); } catch (e) {}
+          }
+        });
+      } else {
+        musicIntended = false;
+        bgMusic.pause();
+        syncMusicUi(false, false);
+        try { window.localStorage.setItem(MUSIC_PREF_KEY, 'off'); } catch (e) {}
+      }
+    });
+
+    bgMusic.addEventListener('play', () => {
+      musicIntended = true;
+      syncMusicUi(true, false);
+    });
+    bgMusic.addEventListener('pause', () => {
+      syncMusicUi(false, false);
+    });
+    bgMusic.addEventListener('error', () => {
+      if (!musicIntended || !bgMusic.getAttribute('src')) return;
+      musicIntended = false;
+      syncMusicUi(false, false);
+    });
+
+    window.addEventListener('pagehide', () => {
+      musicIntended = false;
+      try { bgMusic.pause(); } catch (e) {}
+    });
+
+    let savedMusicPref = null;
+    try { savedMusicPref = window.localStorage.getItem(MUSIC_PREF_KEY); } catch (e) {}
+
+    if (savedMusicPref !== 'off') {
+      startMusicPlayback();
+    } else {
+      syncMusicUi(false, false);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
      Keep one page visible on resize (safety) & preload the first page
      ------------------------------------------------------------------------ */
   window.addEventListener('resize', () => {

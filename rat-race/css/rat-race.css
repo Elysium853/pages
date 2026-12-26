@@ -190,7 +190,27 @@ button {
   line-height: 1;
 }
 
-@media (max-width: 640px) {
+/* Background music states */
+.tool-btn.is-blocked {
+  border-color: var(--amber-bright);
+}
+.tool-btn.is-playing .tool-icon,
+.tool-btn.is-blocked .tool-icon {
+  animation: music-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes music-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.14);
+  }
+}
+
+@media (max-width: 760px) {
   .tool-label {
     display: none;
   }

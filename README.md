@@ -45,6 +45,7 @@ pages/
 ├── rat-race/               # Self-contained The Rat Race comic reader (/pages/rat-race/)
 │   ├── index.html
 │   ├── assets/
+│   │   ├── audio/
 │   │   ├── panels/
 │   │   └── og_banner.jpg
 │   ├── css/
