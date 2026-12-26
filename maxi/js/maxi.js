@@ -328,7 +328,159 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Scroll Reveal Observer
+     6. Background Music — "To The Max"
+     ------------------------------------------------------------------------ */
+  const bgMusic = document.getElementById('bg-music');
+  const musicToggle = document.getElementById('music-toggle');
+
+  if (bgMusic && musicToggle) {
+    const PREF_KEY = 'maxi-bg-music';
+    const VOLUME = 0.9;
+    const TRACK = { title: 'To The Max', src: './assets/audio/to-the-max.mp3' };
+    const musicLabel = musicToggle.querySelector('.music-label');
+    let gestureArmed = false;
+    let intendedPlaying = false;
+
+    bgMusic.muted = false;
+    bgMusic.volume = VOLUME;
+    bgMusic.loop = true;
+
+    const syncMusicUi = (playing, blocked) => {
+      musicToggle.classList.toggle('is-playing', Boolean(playing));
+      musicToggle.classList.toggle('is-blocked', Boolean(blocked) && !playing);
+      if (musicLabel) {
+        if (blocked && !playing) {
+          musicLabel.textContent = 'Tap to play';
+        } else if (playing) {
+          musicLabel.textContent = TRACK.title;
+        } else {
+          musicLabel.textContent = 'Play music';
+        }
+      }
+      musicToggle.setAttribute('aria-pressed', String(Boolean(playing)));
+      if (playing) {
+        musicToggle.setAttribute('aria-label', 'Pause background music');
+        musicToggle.title = `${TRACK.title} — pause background music`;
+      } else if (blocked) {
+        musicToggle.setAttribute('aria-label', 'Play background music');
+        musicToggle.title = 'Tap to play background music';
+      } else {
+        musicToggle.setAttribute('aria-label', 'Play background music');
+        musicToggle.title = `${TRACK.title} — play background music`;
+      }
+    };
+
+    const disarmGesture = () => {
+      if (!gestureArmed) return;
+      gestureArmed = false;
+      document.removeEventListener('pointerdown', startOnGesture, true);
+      document.removeEventListener('keydown', startOnGesture, true);
+      document.removeEventListener('touchstart', startOnGesture, true);
+    };
+
+    const armGesture = () => {
+      if (gestureArmed) return;
+      gestureArmed = true;
+      document.addEventListener('pointerdown', startOnGesture, true);
+      document.addEventListener('keydown', startOnGesture, true);
+      document.addEventListener('touchstart', startOnGesture, true);
+    };
+
+    const attemptPlay = () => {
+      bgMusic.muted = false;
+      bgMusic.volume = VOLUME;
+      let attempt;
+      try {
+        attempt = bgMusic.play();
+      } catch (err) {
+        attempt = null;
+      }
+      if (attempt && typeof attempt.then === 'function') {
+        return attempt
+          .then(() => {
+            syncMusicUi(true, false);
+            disarmGesture();
+            return true;
+          })
+          .catch((err) => {
+            if (!intendedPlaying || (err && err.name === 'AbortError')) {
+              syncMusicUi(false, false);
+              return false;
+            }
+            syncMusicUi(false, true);
+            armGesture();
+            return false;
+          });
+      }
+      const playing = !bgMusic.paused;
+      syncMusicUi(playing, !playing);
+      if (playing) {
+        disarmGesture();
+      } else {
+        armGesture();
+      }
+      return Promise.resolve(playing);
+    };
+
+    const startPlayback = () => {
+      intendedPlaying = true;
+      if (!bgMusic.getAttribute('src')) {
+        bgMusic.src = TRACK.src;
+        bgMusic.load();
+      }
+      return attemptPlay();
+    };
+
+    function startOnGesture(evt) {
+      if (evt && evt.target && musicToggle.contains(evt.target)) return;
+      startPlayback();
+    }
+
+    musicToggle.addEventListener('click', () => {
+      if (bgMusic.paused) {
+        startPlayback().then((started) => {
+          if (started) {
+            try { window.localStorage.setItem(PREF_KEY, 'on'); } catch (e) {}
+          }
+        });
+      } else {
+        intendedPlaying = false;
+        bgMusic.pause();
+        syncMusicUi(false, false);
+        try { window.localStorage.setItem(PREF_KEY, 'off'); } catch (e) {}
+      }
+    });
+
+    bgMusic.addEventListener('play', () => {
+      intendedPlaying = true;
+      syncMusicUi(true, false);
+    });
+    bgMusic.addEventListener('pause', () => {
+      syncMusicUi(false, false);
+    });
+    bgMusic.addEventListener('error', () => {
+      if (!intendedPlaying || !bgMusic.getAttribute('src')) return;
+      intendedPlaying = false;
+      syncMusicUi(false, false);
+    });
+
+    window.addEventListener('pagehide', () => {
+      intendedPlaying = false;
+      try { bgMusic.pause(); } catch (e) {}
+    });
+
+    let savedPref = null;
+    try { savedPref = window.localStorage.getItem(PREF_KEY); } catch (e) {}
+
+    if (savedPref !== 'off') {
+      startPlayback();
+    } else {
+      syncMusicUi(false, false);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     7. Scroll Reveal Observer
      ------------------------------------------------------------------------ */
   const revealEls = Array.from(document.querySelectorAll('.reveal'));
   if ('IntersectionObserver' in window && !reducedMotion) {

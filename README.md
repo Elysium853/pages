@@ -28,6 +28,7 @@ pages/
 ├── maxi/                   # Self-contained Maxi website (/pages/maxi/)
 │   ├── index.html
 │   ├── assets/
+│   │   ├── audio/
 │   │   ├── stickers/
 │   │   └── emojis/
 │   ├── css/
