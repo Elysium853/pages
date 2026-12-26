@@ -54,6 +54,7 @@ pages/
 ├── full-tilt/              # Self-contained Full Tilt community showcase (/pages/full-tilt/)
 │   ├── index.html
 │   ├── assets/
+│   │   ├── audio/
 │   │   ├── emojis/
 │   │   └── og_banner.jpg
 │   ├── css/
