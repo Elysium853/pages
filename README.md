@@ -66,6 +66,7 @@ pages/
 ├── mega-city/              # Self-contained Mega City One community showcase (/pages/mega-city/)
 │   ├── index.html
 │   ├── assets/
+│   │   ├── audio/
 │   │   ├── avatars/
 │   │   ├── emojis/
 │   │   └── og_banner.jpg
