@@ -308,10 +308,11 @@
   }
 
   /* ------------------------------------------------------------------------
-     7. Scroll reveal
+     7. Scroll glide (content is always visible; this only adds a short
+     entrance animation when a block first scrolls into view)
      ------------------------------------------------------------------------ */
   const revealEls = Array.from(document.querySelectorAll('.reveal'));
-  if ('IntersectionObserver' in window && !reducedMotion) {
+  if ('IntersectionObserver' in window && !reducedMotion && revealEls.length) {
     const revealObs = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -321,10 +322,8 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
     );
     revealEls.forEach((el) => revealObs.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add('is-visible'));
   }
 })();

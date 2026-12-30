@@ -83,6 +83,7 @@
           <h1 id="hero-heading" class="hero-title">
             <span class="title-main">BEACON</span>
             <span class="title-sub">The Lighthouse Arcade</span>
+            <span class="sr-only"> — how to play Beacon's dwallet LTC tip games, Fun Play arcade, and daily lottery</span>
           </h1>
 
           <p class="hero-lead">
@@ -176,12 +177,15 @@
               <span class="bot-card-status">Online · status: /bea help</span>
             </div>
             <div class="bot-card-head">
-              <img src="./assets/avatar.webp" alt="" width="64" height="64" loading="lazy">
+              <img src="./assets/avatar.webp" alt="" width="64" height="64" decoding="async">
               <div>
                 <h3 class="bot-card-name">Beacon</h3>
                 <span class="bot-card-handle">Beacon#0520 · Discord bot</span>
               </div>
             </div>
+            <p class="bot-card-desc">
+              A Lighthouse for your LTC: five micro-stake tip games, a free Fun Play arcade, boost nights, and one lottery ticket a day — all settled through dwallet.
+            </p>
             <ul class="bot-card-list">
               <li><strong>Tip partner:</strong> dwallet (Discord wallet &amp; tip bot)</li>
               <li><strong>Game currency:</strong> LTC, stakes priced in USD</li>
@@ -276,6 +280,11 @@
             <p>
               dwallet posts a tip confirmation in the channel. Beacon matches it against the dwallet API, plays the round, then pays any win straight back to your Discord wallet as a dwallet API tip — or refunds the stake if something was off.
             </p>
+            <ul class="step-outcomes">
+              <li><strong>Win:</strong> payout sent to your wallet, with the dwallet TX shown in the result embed</li>
+              <li><strong>Loss:</strong> the round outcome is posted in the games channel</li>
+              <li><strong>Refund:</strong> exact stake returned if the amount or coin was off</li>
+            </ul>
           </li>
         </ol>
 
@@ -1038,7 +1047,7 @@
     <section class="section details-section" id="details" aria-labelledby="details-heading">
       <div class="container">
         <div class="details-card reveal">
-          <img src="./assets/avatar.webp" alt="" class="details-emblem" width="84" height="84" loading="lazy">
+          <img src="./assets/avatar.webp" alt="" class="details-emblem" width="84" height="84" decoding="async">
           <p class="eyebrow">✦ The Facts</p>
           <h2 id="details-heading" class="details-title">Beacon at a Glance</h2>
           <p class="details-message">
@@ -1092,7 +1101,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="./assets/avatar.webp" alt="" width="28" height="28" loading="lazy">
+        <img src="./assets/avatar.webp" alt="" width="28" height="28" decoding="async">
         <span><strong>BEACON</strong> · The Lighthouse Arcade</span>
       </div>
       <p class="footer-note">
