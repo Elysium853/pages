@@ -15,6 +15,7 @@ The repository root (`index.html`) serves a clean **Sites Directory** listing ev
 | **The Rat Race** | `rat-race/` | https://elysium853.github.io/pages/rat-race/ |
 | **Full Tilt** | `full-tilt/` | https://elysium853.github.io/pages/full-tilt/ |
 | **Mega City One** | `mega-city/` | https://elysium853.github.io/pages/mega-city/ |
+| **Beacon** | `beacon/` | https://elysium853.github.io/pages/beacon/ |
 
 ---
 
@@ -74,6 +75,18 @@ pages/
 │   │   └── mega-city.css
 │   └── js/
 │       └── mega-city.js
+├── beacon/                 # Self-contained Beacon Discord games & lottery guide (/pages/beacon/)
+│   ├── index.html
+│   ├── assets/
+│   │   ├── avatar.png
+│   │   ├── avatar.webp
+│   │   ├── banner.webp
+│   │   ├── hero.webp
+│   │   └── og_banner.jpg
+│   ├── css/
+│   │   └── beacon.css
+│   └── js/
+│       └── beacon.js
 └── README.md
 ```
 
@@ -110,3 +123,4 @@ python -m http.server 8080
 - The Rat Race: `http://localhost:8080/rat-race/`
 - Full Tilt: `http://localhost:8080/full-tilt/`
 - Mega City One: `http://localhost:8080/mega-city/`
+- Beacon: `http://localhost:8080/beacon/`

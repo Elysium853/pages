@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beacon — The Lighthouse Arcade · dwallet Games, Fun Play &amp; Daily Lottery</title>
+  <meta name="description" content="How to play Beacon's dwallet-powered LTC tip games, the free Fun Play arcade, 2x/4x payout boosts, and the daily 23:00 UTC lottery — one $0.06 ticket per member per draw.">
+  <meta name="theme-color" content="#0c0820">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elysium853.github.io/pages/beacon/">
+  <meta property="og:title" content="Beacon — The Lighthouse Arcade">
+  <meta property="og:description" content="Play Beacon's dwallet LTC tip games, the free Fun Play arcade, and the daily 23:00 UTC lottery. One $0.06 ticket per member per draw takes the whole pool.">
+  <meta property="og:image" content="https://elysium853.github.io/pages/beacon/assets/og_banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Beacon — The Lighthouse Arcade">
+  <meta name="twitter:description" content="Play Beacon's dwallet LTC tip games, the free Fun Play arcade, and the daily 23:00 UTC lottery. One $0.06 ticket per member per draw takes the whole pool.">
+  <meta name="twitter:image" content="https://elysium853.github.io/pages/beacon/assets/og_banner.jpg">
+
+  <link rel="canonical" href="https://elysium853.github.io/pages/beacon/">
+  <link rel="icon" type="image/png" href="./assets/avatar.png">
+  <link rel="apple-touch-icon" href="./assets/avatar.png">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/beacon.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Beacon Home">
+        <img src="./assets/avatar.webp" alt="" class="brand-crest" width="38" height="38">
+        <span class="brand-wordmark">BEACON</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#dwallet">How to Play</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#lottery">Lottery</a></li>
+        <li><a href="#fun-play">Fun Play</a></li>
+        <li><a href="#boosts">Boosts</a></li>
+        <li><a href="#safety">Safety</a></li>
+        <li><a href="#commands">Commands</a></li>
+        <li><a href="#details" class="nav-pill">The Facts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="./assets/hero.webp" alt="" class="hero-banner-img" fetchpriority="high">
+        <div class="hero-vignette"></div>
+        <div class="hero-beam"></div>
+        <div class="hero-mote-layer" id="hero-motes"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="star-mark" aria-hidden="true">✦</span>
+            <span>DISCORD BOT · DWALLET LTC MINI-GAMES · DAILY LOTTERY</span>
+            <span class="star-mark" aria-hidden="true">✦</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            <span class="title-main">BEACON</span>
+            <span class="title-sub">The Lighthouse Arcade</span>
+          </h1>
+
+          <p class="hero-lead">
+            Beacon is Elysium's Discord games bot — five micro-stake <strong>LTC tip games</strong> settled through the <strong>dwallet</strong> API, a free <strong>Fun Play</strong> arcade with virtual Fun Credits, timed <strong>2x / 4x payout boosts</strong>, and a <strong>daily lottery</strong> drawn at 23:00 UTC where one $0.06 ticket per member takes the whole pool.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#dwallet" class="btn btn-sun">
+              <span>How to Play with dwallet</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#lottery" class="btn btn-glass">
+              How the Lottery Works
+            </a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Beacon highlights">
+            <div class="stat-chip">
+              <dt>Tip games</dt>
+              <dd>5 + Daily Lottery</dd>
+            </div>
+            <div class="stat-chip">
+              <dt>Fun Play</dt>
+              <dd>10 free plays / 24h</dd>
+            </div>
+            <div class="stat-chip">
+              <dt>Lottery</dt>
+              <dd>1 ticket per member</dd>
+            </div>
+            <div class="stat-chip">
+              <dt>Draw</dt>
+              <dd>Daily · 23:00 UTC</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="crest-stage">
+            <div class="crest-halo" aria-hidden="true"></div>
+            <img
+              src="./assets/avatar.webp"
+              alt="Beacon avatar — a lighthouse and sun with a ribbon reading Sunshine"
+              class="crest-art"
+              width="256"
+              height="256"
+            >
+            <span class="crest-chip crest-chip-1" aria-hidden="true">☀</span>
+            <span class="crest-chip crest-chip-2" aria-hidden="true">✦</span>
+            <span class="crest-chip crest-chip-3" aria-hidden="true">◆</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down to About">
+        <span>Follow the light</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">✦ About</p>
+          <h2 id="about-heading" class="section-title">One Bot, Two Ways to Play</h2>
+          <p class="section-subtitle">
+            Real-money rounds are tiny and settled in LTC through dwallet. Fun Play is completely free and virtual, scored on Fun Credits.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-panel reveal">
+            <h3 class="panel-title">A small-stakes arcade with a lighthouse at the door</h3>
+            <p>
+              Beacon is an official Discord bot (<strong>discord.js v14</strong>) running as an unprivileged <code>systemd --user</code> service. Its games are intentionally micro-stakes: the smallest wager is <strong>$0.01</strong>, and the largest tip is <strong>$0.06</strong> for a Daily Lottery ticket.
+            </p>
+            <p>
+              Tip games live in the <strong>games channel</strong> — <code>#beacon</code> on the Elysium server — where members send exact LTC tips to <code>@Beacon</code> with <strong>dwallet</strong>. Beacon watches for dwallet's confirmation, verifies the tip against the dwallet REST API, plays the round, then pays wins or issues refunds through the same API.
+            </p>
+            <p>
+              Meanwhile <code>/bea-play</code> opens a free arcade: <strong>10 plays every rolling 24 hours</strong> that award virtual <strong>Fun Credits (FC)</strong> toward streaks, stats, and the server leaderboard. Fun Play never wagers money and never pays out real funds.
+            </p>
+            <blockquote class="pullquote">
+              “Follow the light: exact stake, one round, instant settle.”
+            </blockquote>
+          </div>
+
+          <aside class="bot-card reveal" aria-label="Beacon bot card">
+            <div class="bot-card-top">
+              <span class="bot-card-tag">Bot Card</span>
+              <span class="bot-card-status">Online · status: /bea help</span>
+            </div>
+            <div class="bot-card-head">
+              <img src="./assets/avatar.webp" alt="" width="64" height="64" loading="lazy">
+              <div>
+                <h3 class="bot-card-name">Beacon</h3>
+                <span class="bot-card-handle">Beacon#0520 · Discord bot</span>
+              </div>
+            </div>
+            <ul class="bot-card-list">
+              <li><strong>Tip partner:</strong> dwallet (Discord wallet &amp; tip bot)</li>
+              <li><strong>Game currency:</strong> LTC, stakes priced in USD</li>
+              <li><strong>Games channel:</strong> #beacon on Elysium</li>
+              <li><strong>Audit log:</strong> #beacon-logs on Elysium</li>
+              <li><strong>Stack:</strong> Node.js v26 · discord.js v14 · node-cron</li>
+              <li><strong>Servers:</strong> Elysium · Maxi (allowlist only)</li>
+              <li><strong>Bot ID:</strong> <code>1587184820877004972</code></li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="mode-grid reveal">
+          <article class="mode-card mode-card-money">
+            <span class="mode-badge">LTC · dwallet</span>
+            <h3 class="mode-title">Tip Games + Daily Lottery</h3>
+            <p>Five micro-stake games from <strong>$0.01 to $0.05</strong> and a <strong>$0.06</strong> lottery ticket. Send an exact LTC tip to <code>@Beacon</code> in the games channel — the amount you send picks the game.</p>
+            <ul class="mode-list">
+              <li>Stakes: $0.01 – $0.06 per tip</li>
+              <li>Payouts: 1.6x – 6x, boostable 2x / 4x</li>
+              <li>Currency: LTC only, moved by dwallet</li>
+            </ul>
+          </article>
+          <article class="mode-card mode-card-fun">
+            <span class="mode-badge">Free · virtual</span>
+            <h3 class="mode-title">Fun Play Arcade</h3>
+            <p>Ten free plays per rolling 24 hours on five games with <code>/bea-play</code>. Wins add virtual <strong>Fun Credits (FC)</strong> toward streaks, stats, and the leaderboard.</p>
+            <ul class="mode-list">
+              <li>Quota: 10 plays / rolling 24h</li>
+              <li>Rewards: +19 FC to +300 FC</li>
+              <li>Cost: $0 — no real payout</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DWALLET HOW TO PLAY -->
+    <section class="section dwallet-section" id="dwallet" aria-labelledby="dwallet-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">✦ How to Play</p>
+          <h2 id="dwallet-heading" class="section-title">Play with dwallet in Four Steps</h2>
+          <p class="section-subtitle">
+            <a href="https://dwallet.bot/" target="_blank" rel="noopener noreferrer">dwallet</a> is the Discord wallet and tip bot that moves every LTC stake, payout, and refund for Beacon. Here is the whole loop.
+          </p>
+        </div>
+
+        <div class="need-strip reveal">
+          <h3 class="need-title">Before your first tip</h3>
+          <ul class="need-list">
+            <li><span class="need-check" aria-hidden="true">✓</span> A Discord account in an allowlisted server (Elysium or Maxi)</li>
+            <li><span class="need-check" aria-hidden="true">✓</span> A dwallet account linked to your Discord, holding a little LTC</li>
+            <li><span class="need-check" aria-hidden="true">✓</span> Access to the games channel (#beacon on Elysium)</li>
+            <li><span class="need-check" aria-hidden="true">✓</span> The exact stake for the game you want: $0.01 – $0.06</li>
+          </ul>
+        </div>
+
+        <ol class="step-grid reveal">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Open a dwallet wallet</h3>
+            <p>
+              Head to <a href="https://dwallet.bot/" target="_blank" rel="noopener noreferrer">dwallet.bot</a> and link your Discord account to a dwallet. Load it with <strong>LTC</strong> — the only coin Beacon's games accept. The <a href="https://api.dwallet.bot/docs/" target="_blank" rel="noopener noreferrer">dwallet API docs</a> are there for the curious.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3 class="step-title">Go to the games channel</h3>
+            <p>
+              Beacon only counts tips sent in a server's games channel: <code>#beacon</code> on <strong>Elysium</strong>, or Maxi's configured games channel if you play there. Tips anywhere else are ignored.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3 class="step-title">Tip @Beacon the exact stake</h3>
+            <p>
+              Mention dwallet (or use its slash command), give the exact USD amount and the <code>ltc</code> asset, and aim it at <code>@Beacon</code>. The amount is the game selector.
+            </p>
+            <div class="code-block">
+              <code>@dwallet tip $0.01 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="@dwallet tip $0.01 ltc @Beacon" aria-label="Copy the dwallet mention tip command">Copy</button>
+            </div>
+            <div class="code-block">
+              <code>/tip $0.01 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="/tip $0.01 ltc @Beacon" aria-label="Copy the dwallet slash tip command">Copy</button>
+            </div>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3 class="step-title">Watch Beacon settle it</h3>
+            <p>
+              dwallet posts a tip confirmation in the channel. Beacon matches it against the dwallet API, plays the round, then pays any win straight back to your Discord wallet as a dwallet API tip — or refunds the stake if something was off.
+            </p>
+          </li>
+        </ol>
+
+        <div class="pipeline reveal" aria-label="How a tip becomes a result">
+          <div class="pipe-step">
+            <span class="pipe-icon" aria-hidden="true">①</span>
+            <strong>You tip</strong>
+            <span>Exact LTC stake to @Beacon</span>
+          </div>
+          <span class="pipe-arrow" aria-hidden="true">→</span>
+          <div class="pipe-step">
+            <span class="pipe-icon" aria-hidden="true">②</span>
+            <strong>dwallet confirms</strong>
+            <span>Tip notice appears in channel</span>
+          </div>
+          <span class="pipe-arrow" aria-hidden="true">→</span>
+          <div class="pipe-step">
+            <span class="pipe-icon" aria-hidden="true">③</span>
+            <strong>Beacon verifies</strong>
+            <span>Matched once by tip_id via dwallet API</span>
+          </div>
+          <span class="pipe-arrow" aria-hidden="true">→</span>
+          <div class="pipe-step">
+            <span class="pipe-icon" aria-hidden="true">④</span>
+            <strong>Payout or refund</strong>
+            <span>Sent straight to your wallet</span>
+          </div>
+        </div>
+
+        <div class="tip-table-card reveal">
+          <div class="table-head">
+            <h3 class="table-title">The amount is the game</h3>
+            <span class="table-mono">exact USD · LTC only</span>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">You tip</th>
+                  <th scope="col">Game</th>
+                  <th scope="col">What plays</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>$0.01</code></td>
+                  <td><strong>Heads / Tails</strong></td>
+                  <td>Coin flip — you are always HEADS</td>
+                </tr>
+                <tr>
+                  <td><code>$0.02</code></td>
+                  <td><strong>Dice (Odd / Even)</strong></td>
+                  <td>One 6-sided die — you are always EVEN</td>
+                </tr>
+                <tr>
+                  <td><code>$0.03</code></td>
+                  <td><strong>Cards (Red / Black)</strong></td>
+                  <td>52-card draw — you are always BLACK</td>
+                </tr>
+                <tr>
+                  <td><code>$0.04</code></td>
+                  <td><strong>Doubles</strong></td>
+                  <td>Two 6-sided dice — both must match</td>
+                </tr>
+                <tr>
+                  <td><code>$0.05</code></td>
+                  <td><strong>Payday</strong></td>
+                  <td>Roll 0–100 — 60 or higher pays</td>
+                </tr>
+                <tr class="row-highlight">
+                  <td><code>$0.06</code></td>
+                  <td><strong>Daily Lottery</strong></td>
+                  <td>One ticket in today's draw — max 1 per member</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="callout-row reveal">
+          <div class="callout callout-warn">
+            <strong>Wrong amount or coin?</strong> Refunded automatically through the dwallet API in the exact crypto amount you sent.
+          </div>
+          <div class="callout callout-info">
+            <strong>Give it 3 seconds.</strong> Game rounds are limited to one every 3 seconds per player — faster tips are refunded automatically.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIP GAMES SECTION -->
+    <section class="section games-section" id="games" aria-labelledby="games-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">◆ The Tip Games</p>
+          <h2 id="games-heading" class="section-title">Five Micro-Stake LTC Games</h2>
+          <p class="section-subtitle">
+            One tip, one round, instant settle. Your side is fixed by the game, so the only choice is which stake you send.
+          </p>
+        </div>
+
+        <div class="boost-switch reveal" role="group" aria-label="Preview payouts by boost state">
+          <span class="boost-switch-label">Preview payouts:</span>
+          <button type="button" class="boost-btn is-active" data-multiplier="1" aria-pressed="true">Base 1x</button>
+          <button type="button" class="boost-btn" data-multiplier="2" aria-pressed="false">Double 2x</button>
+          <button type="button" class="boost-btn" data-multiplier="4" aria-pressed="false">Quadruple 4x</button>
+          <span class="boost-switch-note" id="boost-switch-note" aria-live="polite">Showing base payouts</span>
+        </div>
+
+        <div class="game-grid reveal">
+          <article class="game-card">
+            <div class="game-head">
+              <span class="game-icon" aria-hidden="true">🪙</span>
+              <div>
+                <h3 class="game-name">Heads / Tails</h3>
+                <span class="game-cost">$0.01 tip</span>
+              </div>
+              <span class="game-mult">1.9x</span>
+            </div>
+            <p class="game-desc">A coin flip. You are always assigned <strong>HEADS</strong> — if the coin lands heads, you win.</p>
+            <dl class="game-stats">
+              <div><dt>Win chance</dt><dd>50%</dd></div>
+              <div><dt>Payout <span class="payout-mode-tag" data-payout-mode>base</span></dt><dd class="payout-value" data-base-mc="1900">$0.019</dd></div>
+            </dl>
+            <div class="code-block">
+              <code>@dwallet tip $0.01 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="@dwallet tip $0.01 ltc @Beacon" aria-label="Copy Heads / Tails dwallet command">Copy</button>
+            </div>
+            <p class="game-alt">Slash form: <code>/tip $0.01 ltc @Beacon</code></p>
+          </article>
+
+          <article class="game-card">
+            <div class="game-head">
+              <span class="game-icon" aria-hidden="true">🎲</span>
+              <div>
+                <h3 class="game-name">Dice (Odd / Even)</h3>
+                <span class="game-cost">$0.02 tip</span>
+              </div>
+              <span class="game-mult">1.9x</span>
+            </div>
+            <p class="game-desc">One 6-sided die rolls. You are always assigned <strong>EVEN</strong> — a 2, 4, or 6 wins.</p>
+            <dl class="game-stats">
+              <div><dt>Win chance</dt><dd>50%</dd></div>
+              <div><dt>Payout <span class="payout-mode-tag" data-payout-mode>base</span></dt><dd class="payout-value" data-base-mc="3800">$0.038</dd></div>
+            </dl>
+            <div class="code-block">
+              <code>@dwallet tip $0.02 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="@dwallet tip $0.02 ltc @Beacon" aria-label="Copy Dice dwallet command">Copy</button>
+            </div>
+            <p class="game-alt">Slash form: <code>/tip $0.02 ltc @Beacon</code></p>
+          </article>
+
+          <article class="game-card">
+            <div class="game-head">
+              <span class="game-icon" aria-hidden="true">🃏</span>
+              <div>
+                <h3 class="game-name">Cards (Red / Black)</h3>
+                <span class="game-cost">$0.03 tip</span>
+              </div>
+              <span class="game-mult">1.9x</span>
+            </div>
+            <p class="game-desc">A card is drawn from a shuffled 52-card deck. You are always assigned <strong>BLACK</strong> — a spade or club wins.</p>
+            <dl class="game-stats">
+              <div><dt>Win chance</dt><dd>50%</dd></div>
+              <div><dt>Payout <span class="payout-mode-tag" data-payout-mode>base</span></dt><dd class="payout-value" data-base-mc="5700">$0.057</dd></div>
+            </dl>
+            <div class="code-block">
+              <code>@dwallet tip $0.03 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="@dwallet tip $0.03 ltc @Beacon" aria-label="Copy Cards dwallet command">Copy</button>
+            </div>
+            <p class="game-alt">Slash form: <code>/tip $0.03 ltc @Beacon</code></p>
+          </article>
+
+          <article class="game-card">
+            <div class="game-head">
+              <span class="game-icon" aria-hidden="true">🎲</span>
+              <div>
+                <h3 class="game-name">Doubles</h3>
+                <span class="game-cost">$0.04 tip</span>
+              </div>
+              <span class="game-mult">5.7x</span>
+            </div>
+            <p class="game-desc">Two 6-sided dice are rolled. Win if both dice show the same number — any double from 1-1 to 6-6.</p>
+            <dl class="game-stats">
+              <div><dt>Win chance</dt><dd>1 in 6 · 16.7%</dd></div>
+              <div><dt>Payout <span class="payout-mode-tag" data-payout-mode>base</span></dt><dd class="payout-value" data-base-mc="22800">$0.228</dd></div>
+            </dl>
+            <div class="code-block">
+              <code>@dwallet tip $0.04 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="@dwallet tip $0.04 ltc @Beacon" aria-label="Copy Doubles dwallet command">Copy</button>
+            </div>
+            <p class="game-alt">Slash form: <code>/tip $0.04 ltc @Beacon</code></p>
+          </article>
+
+          <article class="game-card">
+            <div class="game-head">
+              <span class="game-icon" aria-hidden="true">💵</span>
+              <div>
+                <h3 class="game-name">Payday</h3>
+                <span class="game-cost">$0.05 tip</span>
+              </div>
+              <span class="game-mult">1.6x–6x</span>
+            </div>
+            <p class="game-desc">Roll a number from <strong>0 to 100</strong>. Anything from <strong>60 up</strong> pays, climbing in tiers to a 6x jackpot on 100.</p>
+            <dl class="game-stats">
+              <div><dt>Win chance</dt><dd>41 / 101 · 40.6%</dd></div>
+              <div><dt>Payout <span class="payout-mode-tag" data-payout-mode>base</span></dt><dd class="payout-value payout-range" data-base-mc="8000" data-base-max-mc="30000">$0.08 – $0.30</dd></div>
+            </dl>
+            <div class="code-block">
+              <code>@dwallet tip $0.05 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="@dwallet tip $0.05 ltc @Beacon" aria-label="Copy Payday dwallet command">Copy</button>
+            </div>
+            <p class="game-alt">Slash form: <code>/tip $0.05 ltc @Beacon</code></p>
+          </article>
+        </div>
+
+        <div class="payday-card reveal">
+          <div class="table-head">
+            <h3 class="table-title">💵 Payday tiers — roll 0 to 100</h3>
+            <span class="table-mono">$0.05 tip · 40.6% chance to win something</span>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Roll</th>
+                  <th scope="col">Result</th>
+                  <th scope="col">Multiplier</th>
+                  <th scope="col">Payout</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>0 – 59</td>
+                  <td>No pay</td>
+                  <td>—</td>
+                  <td class="payout-zero">$0.00</td>
+                </tr>
+                <tr>
+                  <td>60 – 69</td>
+                  <td>Paid</td>
+                  <td>1.6x</td>
+                  <td class="payout-value" data-base-mc="8000">$0.08</td>
+                </tr>
+                <tr>
+                  <td>70 – 79</td>
+                  <td>Paid</td>
+                  <td>2x</td>
+                  <td class="payout-value" data-base-mc="10000">$0.10</td>
+                </tr>
+                <tr>
+                  <td>80 – 89</td>
+                  <td>Paid</td>
+                  <td>2.4x</td>
+                  <td class="payout-value" data-base-mc="12000">$0.12</td>
+                </tr>
+                <tr>
+                  <td>90 – 99</td>
+                  <td>Paid</td>
+                  <td>3x</td>
+                  <td class="payout-value" data-base-mc="15000">$0.15</td>
+                </tr>
+                <tr class="row-highlight">
+                  <td>100</td>
+                  <td>Jackpot</td>
+                  <td>6x</td>
+                  <td class="payout-value" data-base-mc="30000">$0.30</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="games-note reveal">
+          Use the boost switch above to preview 2x and 4x sessions. Boosted wins are still clamped by the <strong>$5.00 single-payout cap</strong> and the <strong>$25.00 daily payout cap</strong>. The lottery pays its whole pool, shown in the next section.
+        </p>
+      </div>
+    </section>
+
+    <!-- LOTTERY SECTION -->
+    <section class="section lottery-section" id="lottery" aria-labelledby="lottery-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">🎟️ The Daily Lottery</p>
+          <h2 id="lottery-heading" class="section-title">One Ticket, Whole Pool, Drawn at 23:00 UTC</h2>
+          <p class="section-subtitle">
+            Every day at 23:00 UTC, Beacon draws one winner at random from the day's tickets. Each member gets exactly one entry per draw.
+          </p>
+        </div>
+
+        <div class="lottery-grid">
+          <div class="lottery-card lottery-card-main reveal">
+            <span class="lottery-tag">How to enter</span>
+            <h3 class="lottery-title">Send one $0.06 LTC tip</h3>
+            <p>
+              In the games channel, send a single <strong>$0.06 LTC</strong> tip to <code>@Beacon</code> through dwallet. That is your ticket for today's draw.
+            </p>
+            <div class="code-block">
+              <code>@dwallet tip $0.06 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="@dwallet tip $0.06 ltc @Beacon" aria-label="Copy Daily Lottery dwallet command">Copy</button>
+            </div>
+            <div class="code-block">
+              <code>/tip $0.06 ltc @Beacon</code>
+              <button type="button" class="copy-btn" data-copy="/tip $0.06 ltc @Beacon" aria-label="Copy Daily Lottery slash tip command">Copy</button>
+            </div>
+            <p class="lottery-mini">
+              Beacon replies <strong>🎟️ Lottery Entry Confirmed</strong> with the draw number (today's UTC date, e.g. <code>#20261230</code>). Keep that message as your receipt.
+            </p>
+          </div>
+
+          <div class="lottery-card lottery-card-answer reveal">
+            <span class="lottery-tag">The rule everyone asks about</span>
+            <h3 class="lottery-title">1 entry per member per draw</h3>
+            <p class="lottery-big" aria-hidden="true">1</p>
+            <p class="lottery-big-label">ticket per player · per draw</p>
+            <ul class="lottery-list">
+              <li>Your ticket is tied to your Discord account, so one member can never hold two entries.</li>
+              <li>A second $0.06 tip in the same draw is <strong>refunded automatically</strong> through the dwallet API ("Already Entered — Refund Issued").</li>
+              <li>Tickets reset after each draw, so you can enter again in every new daily draw.</li>
+            </ul>
+          </div>
+        </div>
+
+        <dl class="lottery-facts reveal" aria-label="Daily Lottery facts">
+          <div class="fact-tile">
+            <dt>Ticket</dt>
+            <dd>$0.06 in LTC</dd>
+          </div>
+          <div class="fact-tile">
+            <dt>Entries per member</dt>
+            <dd>1 per draw</dd>
+          </div>
+          <div class="fact-tile">
+            <dt>Draw time</dt>
+            <dd>Daily · 23:00 UTC</dd>
+          </div>
+          <div class="fact-tile">
+            <dt>Winner's prize</dt>
+            <dd>$0.06 × entries (whole pool)</dd>
+          </div>
+          <div class="fact-tile">
+            <dt>Win odds</dt>
+            <dd>1 in N — equal for every entry</dd>
+          </div>
+          <div class="fact-tile">
+            <dt>Pool scope</dt>
+            <dd>Shared across Elysium &amp; Maxi</dd>
+          </div>
+        </dl>
+
+        <div class="lottery-how reveal">
+          <h3 class="how-title">How the draw is pulled</h3>
+          <ol class="how-steps">
+            <li class="how-step">
+              <span class="how-num">1</span>
+              <div>
+                <strong>Tickets collect in the pool.</strong>
+                <p>Every $0.06 ticket adds one entry. With N entries, the prize pool is <code>$0.06 × N</code> — ten tickets make a $0.60 pool, twenty-five make $1.50.</p>
+              </div>
+            </li>
+            <li class="how-step">
+              <span class="how-num">2</span>
+              <div>
+                <strong>23:00 UTC: entries lock.</strong>
+                <p>The scheduled draw starts and locks the pool. Any lottery tip that lands while a draw is in progress is refunded, so it can neither miss the draw nor count twice.</p>
+              </div>
+            </li>
+            <li class="how-step">
+              <span class="how-num">3</span>
+              <div>
+                <strong>One winner is picked at random.</strong>
+                <p>Beacon picks one entry uniformly at random from the N entries — every entry has the same 1-in-N chance. Because each member holds one ticket, that member's chance is 1 in N too.</p>
+              </div>
+            </li>
+            <li class="how-step">
+              <span class="how-num">4</span>
+              <div>
+                <strong>The whole pool is paid via dwallet.</strong>
+                <p>The full pool goes to the winner's Discord wallet as an LTC tip through the dwallet API. A paginated result embed posts the winner, prize pool, and every participant (with the server they entered from) in the games channel.</p>
+              </div>
+            </li>
+            <li class="how-step">
+              <span class="how-num">5</span>
+              <div>
+                <strong>The next draw opens.</strong>
+                <p>Entries are cleared, the draw number rolls to the next UTC date, and Beacon posts the next announcement with a Discord relative timestamp. If nobody entered, no prize is paid — the bot simply announces the next draw.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="lottery-calc reveal" aria-labelledby="calc-title">
+          <div class="calc-copy">
+            <h3 class="how-title" id="calc-title">Pool &amp; odds calculator</h3>
+            <p>
+              Move the entry count to see what the winner takes home and what a single ticket's chance is. Since each member can add only one entry per draw, entries equal members.
+            </p>
+            <div class="calc-presets" role="group" aria-label="Preset entry counts">
+              <button type="button" class="calc-preset" data-entries="5">5 entries</button>
+              <button type="button" class="calc-preset" data-entries="10">10 entries</button>
+              <button type="button" class="calc-preset" data-entries="25">25 entries</button>
+              <button type="button" class="calc-preset" data-entries="50">50 entries</button>
+            </div>
+          </div>
+          <div class="calc-panel">
+            <label class="calc-label" for="pool-entries">Entries in the draw</label>
+            <div class="calc-input-row">
+              <input type="range" id="pool-entries-range" min="1" max="100" value="10" step="1" aria-label="Entries in the draw slider">
+              <input type="number" id="pool-entries" min="1" max="1000" value="10" step="1" inputmode="numeric">
+            </div>
+            <div class="calc-results" aria-live="polite">
+              <div class="calc-result">
+                <span class="calc-result-label">Prize pool (whole pot)</span>
+                <strong class="calc-result-value" id="pool-prize">$0.60</strong>
+              </div>
+              <div class="calc-result">
+                <span class="calc-result-label">Your chance with 1 entry</span>
+                <strong class="calc-result-value" id="pool-chance">10%</strong>
+              </div>
+              <div class="calc-result">
+                <span class="calc-result-label">Odds</span>
+                <strong class="calc-result-value" id="pool-odds">1 in 10</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pool-table-card reveal">
+          <div class="table-head">
+            <h3 class="table-title">Example draws</h3>
+            <span class="table-mono">$0.06 per ticket · 1 ticket per member</span>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Entries (= members)</th>
+                  <th scope="col">Prize pool</th>
+                  <th scope="col">Chance per ticket</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>$0.06</td><td>100%</td></tr>
+                <tr><td>2</td><td>$0.12</td><td>50%</td></tr>
+                <tr><td>5</td><td>$0.30</td><td>20%</td></tr>
+                <tr><td>10</td><td>$0.60</td><td>10%</td></tr>
+                <tr><td>25</td><td>$1.50</td><td>4%</td></tr>
+                <tr><td>50</td><td>$3.00</td><td>2%</td></tr>
+                <tr><td>100</td><td>$6.00</td><td>1%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="callout-row reveal">
+          <div class="callout callout-info">
+            <strong>What if nobody enters?</strong> The draw is skipped with a "No entries were recorded" notice, no prize is paid, and the next day's draw opens right away.
+          </div>
+          <div class="callout callout-warn">
+            <strong>One draw per date.</strong> The draw is idempotent — restarts or duplicate triggers can never draw or pay the same date twice. The bot owner can draw early with <code>/bea-owner draw</code> and review past draws with <code>/bea-owner lottery_results date:YYYYMMDD</code>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUN PLAY SECTION -->
+    <section class="section fun-section" id="fun-play" aria-labelledby="fun-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">✦ Fun Play Arcade</p>
+          <h2 id="fun-heading" class="section-title">Ten Free Plays Every 24 Hours</h2>
+          <p class="section-subtitle">
+            No wallet, no stake, no payout — just slash-command mini-games that earn virtual Fun Credits (FC) for your stats and the leaderboard.
+          </p>
+        </div>
+
+        <div class="fun-grid reveal">
+          <article class="fun-card">
+            <span class="fun-cmd">/bea-play flip</span>
+            <h3 class="fun-name">🪙 Heads / Tails</h3>
+            <p>Pick <code>heads</code> or <code>tails</code> (default: heads).</p>
+            <span class="fun-reward">+19 FC · 1.9x</span>
+          </article>
+          <article class="fun-card">
+            <span class="fun-cmd">/bea-play dice</span>
+            <h3 class="fun-name">🎲 Dice (Odd / Even)</h3>
+            <p>Pick <code>even</code> or <code>odd</code> (default: even) on a 6-sided die.</p>
+            <span class="fun-reward">+38 FC · 1.9x</span>
+          </article>
+          <article class="fun-card">
+            <span class="fun-cmd">/bea-play cards</span>
+            <h3 class="fun-name">🃏 Cards (Red / Black)</h3>
+            <p>Pick <code>black</code> or <code>red</code> (default: black) from a 52-card deck.</p>
+            <span class="fun-reward">+57 FC · 1.9x</span>
+          </article>
+          <article class="fun-card">
+            <span class="fun-cmd">/bea-play doubles</span>
+            <h3 class="fun-name">🎲 Doubles</h3>
+            <p>Roll two 6-sided dice — both must match to win.</p>
+            <span class="fun-reward">+228 FC · 5.7x</span>
+          </article>
+          <article class="fun-card">
+            <span class="fun-cmd">/bea-play payday</span>
+            <h3 class="fun-name">💵 Payday</h3>
+            <p>Roll 0–100: 60–69 pays +80, 70–79 +100, 80–89 +120, 90–99 +150, 100 pays +300 FC.</p>
+            <span class="fun-reward">+80 to +300 FC · 1.6x–6x</span>
+          </article>
+        </div>
+
+        <div class="fun-rules reveal">
+          <article class="fun-rule-card">
+            <span class="fun-rule-icon" aria-hidden="true">⏳</span>
+            <h3>Rolling 24-hour quota</h3>
+            <p>Every member gets <strong>10 free plays per rolling 24 hours</strong>. Each play slot unlocks automatically 24 hours after it was used; when you are out, the limit notice shows your next unlock with a Discord relative timestamp.</p>
+          </article>
+          <article class="fun-rule-card">
+            <span class="fun-rule-icon" aria-hidden="true">✦</span>
+            <h3>Virtual Fun Credits only</h3>
+            <p>Wins award <strong>FC</strong>, a score for win rate, streaks, per-game stats, and the paginated <code>/bea-play leaderboard</code>. Fun Play never touches dwallet or LTC and never pays out real money.</p>
+          </article>
+          <article class="fun-rule-card">
+            <span class="fun-rule-icon" aria-hidden="true">⚡</span>
+            <h3>Boosts apply here too</h3>
+            <p>Active <strong>2x Double Payout</strong> and <strong>4x Quadruple Payout</strong> sessions multiply Fun Play FC rewards as well as tip-game payouts.</p>
+          </article>
+          <article class="fun-rule-card">
+            <span class="fun-rule-icon" aria-hidden="true">📍</span>
+            <h3>Where to run it</h3>
+            <p>Play subcommands (<code>flip</code>, <code>dice</code>, <code>cards</code>, <code>doubles</code>, <code>payday</code>) must run in the games channel. <code>/bea-play stats</code>, <code>/bea-play leaderboard</code>, and <code>/bea-play help</code> work anywhere.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOSTS SECTION -->
+    <section class="section boosts-section" id="boosts" aria-labelledby="boosts-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">⚡ Payout Boosts</p>
+          <h2 id="boosts-heading" class="section-title">Double and Quadruple Payout Sessions</h2>
+          <p class="section-subtitle">
+            Occasionally the lighthouse burns brighter: every winning tip-game payout and Fun Play reward is multiplied for a few minutes.
+          </p>
+        </div>
+
+        <div class="boost-grid reveal">
+          <article class="boost-card boost-card-2x">
+            <div class="boost-top">
+              <span class="boost-badge">Automatic drop</span>
+              <span class="boost-times">2x</span>
+            </div>
+            <h3 class="boost-title">Double Payout</h3>
+            <p>
+              Every 10 minutes Beacon rolls a <strong>1-in-201 chance</strong>. Hit it and a <strong>3-minute</strong> Double Payout session starts in every games channel: all winning tip-game payouts and Fun Play FC rewards are multiplied by 2.
+            </p>
+            <ul class="boost-facts">
+              <li><strong>Trigger:</strong> random roll every 10 minutes</li>
+              <li><strong>Length:</strong> 3 minutes</li>
+              <li><strong>Owner shortcut:</strong> <code>/bea-owner double-payout</code></li>
+              <li><strong>Notice:</strong> "🎉 Double Payout Active!" then an expiry embed</li>
+            </ul>
+          </article>
+
+          <article class="boost-card boost-card-4x">
+            <div class="boost-top">
+              <span class="boost-badge">Owner triggered</span>
+              <span class="boost-times">4x</span>
+            </div>
+            <h3 class="boost-title">Quadruple Payout</h3>
+            <p>
+              The bot owner can launch a <strong>15-minute</strong> Quadruple Payout session at any time with <code>/bea-owner quadruple-payout</code>. Every winning tip game and Fun Play reward is multiplied by 4 while it runs.
+            </p>
+            <ul class="boost-facts">
+              <li><strong>Trigger:</strong> <code>/bea-owner quadruple-payout</code></li>
+              <li><strong>Length:</strong> 15 minutes</li>
+              <li><strong>Applies to:</strong> tip-game wins and Fun Play FC</li>
+              <li><strong>Notice:</strong> "🚀 Quadruple Payout Active!" then an expiry embed</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="boost-rules reveal">
+          <div class="boost-rule">
+            <h3>Highest boost wins — never stacks</h3>
+            <p>2x and 4x never combine into 8x. Beacon always applies the highest active boost, and a lower boost will not cut a higher one short.</p>
+          </div>
+          <div class="boost-rule">
+            <h3>Example: $0.04 Doubles</h3>
+            <p>Base payout <strong>$0.228</strong> → 2x <strong>$0.456</strong> → 4x <strong>$0.912</strong>. Payday's 100 jackpot climbs from $0.30 to $0.60 (2x) and $1.20 (4x).</p>
+          </div>
+          <div class="boost-rule">
+            <h3>Caps still hold</h3>
+            <p>Boosted wins remain subject to the $5.00 single-payout cap and the $25.00 daily payout cap, and the cooldown still applies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAFETY SECTION -->
+    <section class="section safety-section" id="safety" aria-labelledby="safety-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">◆ Guardrails</p>
+          <h2 id="safety-heading" class="section-title">How Beacon Keeps Games Fair and Small</h2>
+          <p class="section-subtitle">
+            Micro-stakes plus strict limits: every round, refund, payout, and draw is validated, capped, and logged.
+          </p>
+        </div>
+
+        <div class="safety-grid reveal">
+          <article class="safety-card">
+            <span class="safety-icon" aria-hidden="true">⏱</span>
+            <h3>3-second cooldown</h3>
+            <p>A player can settle one real-money round every 3 seconds. Faster tips are refunded automatically with the wait time.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-icon" aria-hidden="true">🛑</span>
+            <h3>$5.00 single-payout cap</h3>
+            <p>No single real-money round can pay more than $5.00, even with a 4x boost active.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-icon" aria-hidden="true">📆</span>
+            <h3>$25.00 daily cap</h3>
+            <p>Once $25.00 in payouts has gone out in a UTC day, new wagers are refunded until the day resets at 00:00 UTC.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-icon" aria-hidden="true">↩️</span>
+            <h3>Exact stakes only</h3>
+            <p>Only exact USD amounts in LTC are accepted. Any other amount or coin is refunded automatically in the exact crypto sent.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-icon" aria-hidden="true">⏸️</span>
+            <h3>Emergency pause</h3>
+            <p>The bot owner can pause all real-money games and the lottery at any moment with <code>/bea-owner pause</code>. Incoming wagers are refunded; Fun Play stays available.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-icon" aria-hidden="true">🔒</span>
+            <h3>No double settlement</h3>
+            <p>Every dwallet <code>tip_id</code> is recorded and processed once, so restarts or overlapping confirmations can never pay the same tip twice.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-icon" aria-hidden="true">📒</span>
+            <h3>Audit trail</h3>
+            <p>Every round, refund, payout, entry, and draw is appended to a private JSONL ledger and posted as a structured embed in <code>#beacon-logs</code>.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-icon" aria-hidden="true">🛡️</span>
+            <h3>Allowlisted servers</h3>
+            <p>Beacon only operates in servers its owner has approved and automatically leaves any server that is not on the list.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMANDS SECTION -->
+    <section class="section commands-section" id="commands" aria-labelledby="commands-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">✦ Slash Commands</p>
+          <h2 id="commands-heading" class="section-title">The Full Command Deck</h2>
+          <p class="section-subtitle">
+            All commands are Discord slash commands. Tip games need no slash command — you play them by sending a dwallet tip in the games channel.
+          </p>
+        </div>
+
+        <div class="cmd-tabs-wrap reveal">
+          <div class="cmd-tabs" role="tablist" aria-label="Command groups">
+            <button type="button" class="cmd-tab is-active" role="tab" id="tab-player" aria-selected="true" aria-controls="panel-player" data-tab="player">
+              <span class="tab-symbol" aria-hidden="true">✦</span> Player Commands
+            </button>
+            <button type="button" class="cmd-tab" role="tab" id="tab-owner" aria-selected="false" aria-controls="panel-owner" data-tab="owner" tabindex="-1">
+              <span class="tab-symbol" aria-hidden="true">🔑</span> Bot Owner Commands
+            </button>
+          </div>
+
+          <div class="cmd-panel is-active" role="tabpanel" id="panel-player" aria-labelledby="tab-player">
+            <div class="cmd-group">
+              <h3 class="cmd-group-title">Beacon Guide</h3>
+              <ul class="cmd-list">
+                <li><code>/bea help</code><span>Paginated guide to the dwallet tip games, Payday tiers, Fun Play, and lottery.</span></li>
+                <li><code>/bea invite-link</code><span>Shows Beacon's Discord invite link for server admins.</span></li>
+              </ul>
+            </div>
+            <div class="cmd-group">
+              <h3 class="cmd-group-title">Fun Play</h3>
+              <ul class="cmd-list">
+                <li><code>/bea-play flip [choice]</code><span>Pick <code>heads</code> or <code>tails</code> (default: heads) — +19 FC.</span></li>
+                <li><code>/bea-play dice [choice]</code><span>Pick <code>even</code> or <code>odd</code> (default: even) — +38 FC.</span></li>
+                <li><code>/bea-play cards [choice]</code><span>Pick <code>black</code> or <code>red</code> (default: black) — +57 FC.</span></li>
+                <li><code>/bea-play doubles</code><span>Two dice must match — +228 FC.</span></li>
+                <li><code>/bea-play payday</code><span>Roll 0–100 for +80 to +300 FC across five tiers.</span></li>
+                <li><code>/bea-play stats [user]</code><span>Remaining 24h plays, Fun Credits, win rate, streaks, and per-game breakdown.</span></li>
+                <li><code>/bea-play leaderboard</code><span>Paginated server rankings by virtual Fun Credits.</span></li>
+                <li><code>/bea-play help</code><span>Full Fun Play guide, quota rules, and rewards.</span></li>
+              </ul>
+            </div>
+            <p class="cmd-note">
+              Tip games and the Daily Lottery are played with dwallet in the games channel: <code>@dwallet tip $&lt;amount&gt; ltc @Beacon</code> or <code>/tip $&lt;amount&gt; ltc @Beacon</code>.
+            </p>
+          </div>
+
+          <div class="cmd-panel" role="tabpanel" id="panel-owner" aria-labelledby="tab-owner" hidden>
+            <p class="cmd-owner-note">
+              🔑 The 21 <code>/bea-owner</code> subcommands are limited to the <strong>Bot Owner</strong>. Discord hides the command from non-administrators, and Beacon re-checks the owner's Discord ID at runtime before running any of them.
+            </p>
+            <div class="cmd-groups-grid">
+              <div class="cmd-group">
+                <h3 class="cmd-group-title">Runtime &amp; Safety</h3>
+                <ul class="cmd-list">
+                  <li><code>/bea-owner help</code><span>Owner command reference and runtime overview.</span></li>
+                  <li><code>/bea-owner status</code><span>Live status: pause state, active boost, daily payout total, cooldowns, lottery state and ticket holders.</span></li>
+                  <li><code>/bea-owner pause [reason]</code><span>Emergency kill-switch — pauses real-money games and refunds incoming wagers.</span></li>
+                  <li><code>/bea-owner resume</code><span>Resumes real-money games after a pause.</span></li>
+                </ul>
+              </div>
+              <div class="cmd-group">
+                <h3 class="cmd-group-title">dwallet &amp; Vault</h3>
+                <ul class="cmd-list">
+                  <li><code>/bea-owner balance [currency]</code><span>Beacon's live dwallet wallet balance (LTC, a ticker, or ALL).</span></li>
+                  <li><code>/bea-owner deposit [currency]</code><span>Beacon's dwallet deposit address to fund the vault.</span></li>
+                  <li><code>/bea-owner tip user:&lt;member&gt; amount:&lt;amt&gt; [currency] [note]</code><span>Direct dwallet API payout from the vault to a member.</span></li>
+                  <li><code>/bea-owner tips [direction:sent|received] [limit]</code><span>Recent dwallet API tips with tip_id and transaction ID.</span></li>
+                  <li><code>/bea-owner dwallet-status</code><span>Checks dwallet API connectivity, linked account, balance, and webhooks.</span></li>
+                  <li><code>/bea-owner webhooks action:&lt;list|register|delete&gt; [url] [id]</code><span>Lists, registers, or deletes dwallet tip_received webhooks.</span></li>
+                </ul>
+              </div>
+              <div class="cmd-group">
+                <h3 class="cmd-group-title">Payout Boosts</h3>
+                <ul class="cmd-list">
+                  <li><code>/bea-owner double-payout</code><span>Starts a 3-minute 2x payout session in the games channel.</span></li>
+                  <li><code>/bea-owner quadruple-payout</code><span>Starts a 15-minute 4x payout session in the games channel.</span></li>
+                </ul>
+              </div>
+              <div class="cmd-group">
+                <h3 class="cmd-group-title">Daily Lottery</h3>
+                <ul class="cmd-list">
+                  <li><code>/bea-owner draw</code><span>Runs the lottery draw immediately and pays the winner via the dwallet API.</span></li>
+                  <li><code>/bea-owner announce</code><span>Posts the next lottery draw announcement in the games channel.</span></li>
+                  <li><code>/bea-owner lottery_results date:&lt;YYYYMMDD&gt;</code><span>Winner and participant list for a past draw.</span></li>
+                  <li><code>/bea-owner lottery-enabled enabled:&lt;true|false&gt;</code><span>Turns the daily 23:00 UTC lottery and ticket entries on or off.</span></li>
+                  <li><code>/bea-owner announcement-role [role]</code><span>Sets or clears the role pinged for lottery announcements in this server.</span></li>
+                </ul>
+              </div>
+              <div class="cmd-group">
+                <h3 class="cmd-group-title">Servers &amp; Admin</h3>
+                <ul class="cmd-list">
+                  <li><code>/bea-owner transactions-log [channel]</code><span>Sets or clears the primary server's transactions audit channel.</span></li>
+                  <li><code>/bea-owner guild-add id:&lt;guildId&gt; announcement_role_id:&lt;roleId&gt; games_channel_id:&lt;channelId&gt;</code><span>Adds or updates an allowlisted server.</span></li>
+                  <li><code>/bea-owner guild-remove id:&lt;guildId&gt;</code><span>Removes a non-primary server and leaves it.</span></li>
+                  <li><code>/bea-owner funplay-reset user:&lt;member&gt; [reset_stats]</code><span>Resets a member's 24h Fun Play quota (optionally wipes their Fun Play stats).</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILS SECTION -->
+    <section class="section details-section" id="details" aria-labelledby="details-heading">
+      <div class="container">
+        <div class="details-card reveal">
+          <img src="./assets/avatar.webp" alt="" class="details-emblem" width="84" height="84" loading="lazy">
+          <p class="eyebrow">✦ The Facts</p>
+          <h2 id="details-heading" class="details-title">Beacon at a Glance</h2>
+          <p class="details-message">
+            Every number on this card is taken straight from Beacon's live configuration and game code.
+          </p>
+
+          <dl class="detail-grid">
+            <div class="detail-item"><dt>Bot</dt><dd>Beacon (Beacon#0520)</dd></div>
+            <div class="detail-item"><dt>Bot ID</dt><dd class="detail-id">1587184820877004972</dd></div>
+            <div class="detail-item"><dt>Tip partner</dt><dd>dwallet <span class="detail-id">1469605472293355593</span></dd></div>
+            <div class="detail-item"><dt>Game currency</dt><dd>LTC only</dd></div>
+            <div class="detail-item"><dt>Tip games</dt><dd>5</dd></div>
+            <div class="detail-item"><dt>Fun Play games</dt><dd>5</dd></div>
+            <div class="detail-item"><dt>Fun Play quota</dt><dd>10 plays / rolling 24h</dd></div>
+            <div class="detail-item"><dt>Lottery ticket</dt><dd>$0.06 in LTC</dd></div>
+            <div class="detail-item"><dt>Lottery entries</dt><dd>1 per member per draw</dd></div>
+            <div class="detail-item"><dt>Draw time</dt><dd>Daily · 23:00 UTC</dd></div>
+            <div class="detail-item"><dt>Boost sessions</dt><dd>2x · 3 min random / 4x · 15 min owner</dd></div>
+            <div class="detail-item"><dt>Cooldown</dt><dd>3 seconds</dd></div>
+            <div class="detail-item"><dt>Single payout cap</dt><dd>$5.00</dd></div>
+            <div class="detail-item"><dt>Daily payout cap</dt><dd>$25.00 (UTC day)</dd></div>
+            <div class="detail-item"><dt>Games channel</dt><dd>#beacon (Elysium)</dd></div>
+            <div class="detail-item"><dt>Audit log</dt><dd>#beacon-logs (Elysium)</dd></div>
+            <div class="detail-item"><dt>Servers</dt><dd>Elysium · Maxi</dd></div>
+            <div class="detail-item"><dt>Runtime</dt><dd>Node.js v26 · discord.js v14</dd></div>
+            <div class="detail-item"><dt>Service</dt><dd>systemd --user · unprivileged</dd></div>
+            <div class="detail-item"><dt>Status text</dt><dd class="detail-id">/bea help</dd></div>
+          </dl>
+
+          <ul class="feature-chips" aria-label="Beacon features">
+            <li>dwallet REST API</li>
+            <li>Auto refunds</li>
+            <li>tip_id deduplication</li>
+            <li>Append-only ledger</li>
+            <li>Audit embeds</li>
+            <li>Emergency pause</li>
+            <li>Boost stacking guard</li>
+            <li>Rolling 24h quota</li>
+            <li>Idempotent lottery draws</li>
+            <li>Server allowlist</li>
+            <li>Paginated embeds</li>
+            <li>node-cron schedules</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/avatar.webp" alt="" width="28" height="28" loading="lazy">
+        <span><strong>BEACON</strong> · The Lighthouse Arcade</span>
+      </div>
+      <p class="footer-note">
+        Powered by <a href="https://dwallet.bot/" target="_blank" rel="noopener noreferrer">dwallet</a> ·
+        <a href="https://api.dwallet.bot/docs/" target="_blank" rel="noopener noreferrer">API docs</a> ·
+        <a href="../">All Sites</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="./js/beacon.js" defer></script>
+</body>
+</html>
