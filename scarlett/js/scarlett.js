@@ -275,7 +275,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Full Live Command Deck (6 suites · 279 callable slash actions)
+     6. Full Live Command Deck (6 suites · 276 callable slash actions)
      ------------------------------------------------------------------------ */
   const COMMAND_CATALOG = [
     // --- /scar (Members, 22 options / 59 actions) ---
@@ -302,7 +302,7 @@
     { suite: 'scar', tier: 'member', scope: 'Guild · Maxi', cmd: '/scar trials', desc: 'Shared five-region survival RPG where every action costs life.', subs: ['join', 'act', 'look', 'sheet', 'inventory', 'leaderboard', 'deaths', 'regions', 'abandon'] },
     { suite: 'scar', tier: 'member', scope: 'Guild · Maxi', cmd: '/scar userinfo', desc: 'Inspect Discord profile, server roles, activity, and voice details.' },
 
-    // --- /scar-admin (Server Admins, 25 options / 79 actions) ---
+    // --- /scar-admin (Server Admins, 25 options / 76 actions) ---
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin analytics', desc: 'Generate server activity analytics from the unified SQLite archive.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin automod', desc: 'Per-guild banned words, live enforcement toggle, testing, and history.', subs: ['banned-word-add', 'banned-word-remove', 'banned-word-list', 'enable', 'disable', 'status', 'test', 'history'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin autorole', desc: 'Automatically assign a welcome role to joining members.', subs: ['view', 'set', 'clear'] },
@@ -312,12 +312,12 @@
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin close-ticket', desc: 'Close and archive the active support ticket channel.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin kick', desc: 'Remove a member from the server with an audit reason.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin list', desc: 'Export rosters of members, bots, administrators, activity, or role holders.', subs: ['members', 'bots', 'administrator', 'activity', 'role'] },
-    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin message-log', desc: 'Manage logged channels and search, fetch, or query unified SQLite archives.', subs: ['add', 'remove', 'list', 'search', 'stats', 'fetch', 'query'] },
+    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin message-log', desc: 'Search, inspect, fetch, and run SQL analytics against the unified SQLite archive (all channels logged automatically).', subs: ['search', 'stats', 'fetch', 'query'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin notifiers', desc: 'Follow media, RSS, and stream feeds with live status and manual triggers.', subs: ['status', 'trigger', 'add', 'delete', 'list', 'feeds-list'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin pick', desc: 'Fairly pick random server members or role holders for giveaways.', subs: ['random-member', 'random-role'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin poll', desc: 'Create a one-final-vote poll with scheduled automatic result tallying.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin purge', desc: 'Bulk-delete recent messages cleanly from a channel.' },
-    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin riddle', desc: 'Start, inspect, or stop live rounds from the 86-riddle vault.', subs: ['start', 'status', 'stop'] },
+    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin riddle', desc: 'Start, inspect, or stop live rounds from the 88-riddle vault.', subs: ['start', 'status', 'stop'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin role', desc: 'Assign, remove, inspect, rename, list, or delete server roles.', subs: ['add', 'remove', 'list', 'info', 'rename', 'delete'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin rolemenu', desc: 'Deploy an interactive self-assignable role button menu.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin server', desc: 'Rename the server, display icon/banner artwork, or inspect recent audit logs.', subs: ['rename', 'icon', 'banner', 'audit'] },
