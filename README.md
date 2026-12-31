@@ -14,7 +14,6 @@ The repository root (`index.html`) serves a clean **Sites Directory** listing ev
 | **Elysium** | `ely/` | https://elysium853.github.io/pages/ely/ |
 | **The Rat Race** | `rat-race/` | https://elysium853.github.io/pages/rat-race/ |
 | **Full Tilt** | `full-tilt/` | https://elysium853.github.io/pages/full-tilt/ |
-| **Mega City One** | `mega-city/` | https://elysium853.github.io/pages/mega-city/ |
 | **Beacon** | `beacon/` | https://elysium853.github.io/pages/beacon/ |
 
 ---
@@ -64,17 +63,6 @@ pages/
 │   │   └── full-tilt.css
 │   └── js/
 │       └── full-tilt.js
-├── mega-city/              # Self-contained Mega City One community showcase (/pages/mega-city/)
-│   ├── index.html
-│   ├── assets/
-│   │   ├── audio/
-│   │   ├── avatars/
-│   │   ├── emojis/
-│   │   └── og_banner.jpg
-│   ├── css/
-│   │   └── mega-city.css
-│   └── js/
-│       └── mega-city.js
 ├── beacon/                 # Self-contained Beacon Discord games & lottery guide (/pages/beacon/)
 │   ├── index.html
 │   ├── assets/
@@ -122,5 +110,4 @@ python -m http.server 8080
 - Elysium: `http://localhost:8080/ely/`
 - The Rat Race: `http://localhost:8080/rat-race/`
 - Full Tilt: `http://localhost:8080/full-tilt/`
-- Mega City One: `http://localhost:8080/mega-city/`
 - Beacon: `http://localhost:8080/beacon/`
