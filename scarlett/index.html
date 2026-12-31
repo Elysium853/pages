@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scarlett Velvet — The Velvet Lounge · AI Hostess, Games, Economy &amp; Server Suite</title>
+  <meta name="description" content="Meet Scarlett Velvet — custom Go Discord bot for the Maxi Lounge combining a sassy velvet-lounge AI hostess, games, Roses economy, XRPL wallet, 12 AI &amp; media engines, and full server operations across 6 slash suites.">
+  <meta name="theme-color" content="#140b20">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elysium853.github.io/pages/scarlett/">
+  <meta property="og:title" content="Scarlett Velvet — The Velvet Lounge">
+  <meta property="og:description" content="Custom Go Discord bot for the Maxi Lounge — AI hostess, Riddles, The Trials, Fallen Star, Love Ledger, Roses economy, XRPL Coffer, 12 AI studios, and server governance.">
+  <meta property="og:image" content="https://elysium853.github.io/pages/scarlett/assets/og_banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scarlett Velvet — The Velvet Lounge">
+  <meta name="twitter:description" content="Custom Go Discord bot for the Maxi Lounge — AI hostess, games, Roses economy, XRPL Coffer, 12 AI studios, and full server ops.">
+  <meta name="twitter:image" content="https://elysium853.github.io/pages/scarlett/assets/og_banner.jpg">
+
+  <link rel="canonical" href="https://elysium853.github.io/pages/scarlett/">
+  <link rel="icon" type="image/png" href="./assets/avatar.png">
+  <link rel="apple-touch-icon" href="./assets/avatar.png">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/scarlett.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Scarlett Velvet Home">
+        <img src="./assets/avatar.webp" alt="" class="brand-crest" width="38" height="38">
+        <span class="brand-wordmark">SCARLETT</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#about">Hostess</a></li>
+        <li><a href="#lounge">Lounge</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#economy">Roses &amp; XRP</a></li>
+        <li><a href="#studios">AI Studios</a></li>
+        <li><a href="#ops">Server Ops</a></li>
+        <li><a href="#commands">Commands</a></li>
+        <li><a href="#details" class="nav-pill">The Facts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="./assets/hero.webp" alt="" class="hero-banner-img" fetchpriority="high">
+        <div class="hero-vignette"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-mote-layer" id="hero-motes"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="star-mark" aria-hidden="true">✦</span>
+            <span>MAXI LOUNGE · GO DISCORD BOT · AI HOSTESS &amp; COMMAND SUITE</span>
+            <span class="star-mark" aria-hidden="true">✦</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            <span class="title-main">SCARLETT VELVET</span>
+            <span class="title-sub">The Velvet Lounge</span>
+            <span class="sr-only"> — custom Go Discord bot for the Maxi Lounge featuring AI hospitality, games, Roses economy, XRPL wallet, AI studios, and server governance</span>
+          </h1>
+
+          <p class="hero-lead">
+            Born for the <strong>Maxi Lounge</strong> (<em>“ALL IN, EACH OTHER, U”</em>), Scarlett Velvet pairs glamorous, sharp-witted AI hospitality with <strong>276 slash actions</strong> across six clean suites — games, the <strong>Roses</strong> play currency, an <strong>XRPL Coffer</strong>, twelve <strong>AI &amp; media engines</strong>, and full server operations in one unified Go binary.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-crimson" href="#commands">Explore Command Deck</a>
+            <a class="btn btn-glass" href="#lounge">Step Inside the Lounge</a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Scarlett Velvet highlights">
+            <div class="stat-chip">
+              <dt>Slash Suites</dt>
+              <dd>6 <span class="stat-note">(276 actions)</span></dd>
+            </div>
+            <div class="stat-chip">
+              <dt>AI &amp; Media Lab</dt>
+              <dd>12 <span class="stat-note">engines</span></dd>
+            </div>
+            <div class="stat-chip">
+              <dt>Original Riddles</dt>
+              <dd>78 <span class="stat-note">live rounds</span></dd>
+            </div>
+            <div class="stat-chip">
+              <dt>Rose Coins</dt>
+              <dd>8 <span class="stat-note">denominations</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="crest-stage">
+            <div class="crest-halo" aria-hidden="true"></div>
+            <img src="./assets/avatar.webp" alt="Scarlett Velvet — auburn-haired VIP lounge hostess in a crimson gown with a rose brooch and starlight earrings" class="crest-art" width="320" height="320">
+            <span class="crest-chip crest-chip-1">Crimson &amp; Rose-Gold</span>
+            <span class="crest-chip crest-chip-2">Go · SQLite WAL</span>
+            <span class="crest-chip crest-chip-3">276 Slash Actions</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to The Hostess">
+        <span>Enter the velvet booth</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ABOUT / HOSTESS SECTION -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">01 · THE HOSTESS</p>
+          <h2 id="about-heading" class="section-title">Glamour up front, serious engineering behind the curtain</h2>
+          <p class="section-subtitle">
+            One fast Go service hosting conversational AI, community games, economy, creative studios, and server governance — with zero bloat.
+          </p>
+        </header>
+
+        <div class="about-grid">
+          <article class="about-panel reveal">
+            <h3 class="panel-title">Champagne wit, twilight warmth</h3>
+            <p>
+              Mention <strong>@Scarlett</strong>, reply to her messages, or chat in an enabled lounge channel and she answers in character — warm, playful, fiercely protective of the Maxi community, and never robotic. Rolling per-channel memory lives in <strong>SQLite WAL</strong>, and members can opt into personal nickname or vibe notes anytime with <code>/scar remember-me</code> (and wipe them instantly with <code>/scar forget-me</code>).
+            </p>
+            <p>
+              Scarlett respects the room she is in. Standard channels stay PG-13 sassy and welcoming in honor of Maxi house rules, while spicier banter is strictly gated to explicitly whitelisted NSFW rooms. Late at night, an opt-in <strong>“Last Call &amp; Hydrate”</strong> check-in drops a gentle water-and-stretch nudge only when real humans are still chatting.
+            </p>
+            <blockquote class="pullquote">
+              “Velvet booths, champagne flutes, and a single SQLite archive underneath — every corner of the lounge stays crisp, searchable, and unmistakably Maxi.”
+            </blockquote>
+          </article>
+
+          <aside class="bot-card reveal" aria-label="Scarlett Velvet bot identity card">
+            <div class="bot-card-top">
+              <span class="bot-card-tag">Discord Bot · Go Single Binary</span>
+              <span class="bot-card-status"><span class="status-dot" aria-hidden="true"></span>Live</span>
+            </div>
+            <div class="bot-card-head">
+              <img src="./assets/avatar.webp" alt="Scarlett Velvet avatar" width="76" height="76">
+              <div>
+                <h3 class="bot-card-name">Scarlett Velvet</h3>
+                <p class="bot-card-sub">VIP Hostess of the Maxi Lounge</p>
+              </div>
+            </div>
+            <dl class="bot-meta-list">
+              <div>
+                <dt>Home Server</dt>
+                <dd><a href="../maxi/">Maxi Lounge</a></dd>
+              </div>
+              <div>
+                <dt>Motto</dt>
+                <dd>ALL IN, EACH OTHER, U</dd>
+              </div>
+              <div>
+                <dt>Palette</dt>
+                <dd>
+                  <span class="swatch-row">
+                    <span class="swatch" style="--c:#d92b75" title="Crimson Rose #d92b75"></span>
+                    <span class="swatch" style="--c:#f0be67" title="Champagne Gold #f0be67"></span>
+                    <span class="swatch" style="--c:#c7a6ff" title="Twilight Lavender #c7a6ff"></span>
+                    <span class="swatch" style="--c:#140b20" title="Velvet Plum #140b20"></span>
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Command Surface</dt>
+                <dd>4 Guild Suites · 2 Global Suites</dd>
+              </div>
+              <div>
+                <dt>Storage</dt>
+                <dd>Unified SQLite WAL + FTS5</dd>
+              </div>
+              <div>
+                <dt>Built By</dt>
+                <dd><a href="../ely/">Elysium</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE LOUNGE PREVIEW -->
+    <section class="section section-tinted" id="lounge" aria-labelledby="lounge-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">02 · INSIDE THE VELVET BOOTH</p>
+          <h2 id="lounge-heading" class="section-title">How Scarlett shows up in chat</h2>
+          <p class="section-subtitle">
+            Pick a member command to preview Scarlett’s velvet-lounge style and copy the slash command straight into Discord.
+          </p>
+        </header>
+
+        <div class="lounge-stage reveal">
+          <div class="lounge-selector" role="tablist" aria-label="Scarlett lounge command previews">
+            <button type="button" class="vibe-btn is-active" role="tab" aria-selected="true" data-vibe="roast">
+              <span class="vibe-cmd">/scar roast</span>
+              <span class="vibe-label">Comedy-club roast</span>
+            </button>
+            <button type="button" class="vibe-btn" role="tab" aria-selected="false" data-vibe="hype">
+              <span class="vibe-cmd">/scar hype</span>
+              <span class="vibe-label">Champagne win hype</span>
+            </button>
+            <button type="button" class="vibe-btn" role="tab" aria-selected="false" data-vibe="fortune">
+              <span class="vibe-cmd">/scar fortune</span>
+              <span class="vibe-label">Velvet fortune</span>
+            </button>
+            <button type="button" class="vibe-btn" role="tab" aria-selected="false" data-vibe="selfcare">
+              <span class="vibe-cmd">/scar selfcare</span>
+              <span class="vibe-label">Lavender reminder</span>
+            </button>
+            <button type="button" class="vibe-btn" role="tab" aria-selected="false" data-vibe="lyrics">
+              <span class="vibe-cmd">/scar lyrics</span>
+              <span class="vibe-label">Genius lyrics &amp; cache</span>
+            </button>
+            <button type="button" class="vibe-btn" role="tab" aria-selected="false" data-vibe="stake">
+              <span class="vibe-cmd">/scar stake</span>
+              <span class="vibe-label">Stake VIP &amp; boost math</span>
+            </button>
+          </div>
+
+          <div class="discord-preview" aria-live="polite">
+            <div class="discord-msg-head">
+              <img src="./assets/avatar.webp" alt="" class="discord-avatar" width="44" height="44">
+              <div>
+                <div class="discord-author-row">
+                  <span class="discord-author">Scarlett Velvet</span>
+                  <span class="discord-app-tag">APP</span>
+                  <span class="discord-time">Today at 23:14</span>
+                </div>
+                <p class="discord-slash-echo" id="preview-echo">used <code>/scar roast</code></p>
+              </div>
+            </div>
+
+            <div class="discord-embed" id="preview-embed" style="--embed-accent:#d92b75">
+              <div class="discord-embed-title" id="preview-title">Velvet Roast — Microphone Warm</div>
+              <p class="discord-embed-body" id="preview-body">
+                Oh darling, you walked into the VIP booth with high-roller energy and a pocket full of lint — lucky for you, charm is still free in Maxi and I’ve got champagne chilling for your comeback.
+              </p>
+              <div class="discord-embed-footer" id="preview-footer">Scarlett Velvet · Maxi Lounge · PG-13 Sassy Register</div>
+            </div>
+
+            <div class="preview-copy-bar">
+              <code id="preview-copy-cmd">/scar roast</code>
+              <button type="button" class="copy-btn" id="preview-copy-btn" data-copy="/scar roast">Copy command</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAMES & SOCIAL SECTION -->
+    <section class="section" id="games" aria-labelledby="games-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">03 · GAMES, LORE &amp; UTILITIES</p>
+          <h2 id="games-heading" class="section-title">Play, survive, confess, or calculate — all inside <code>/scar</code></h2>
+          <p class="section-subtitle">
+            From 78 original channel riddles to a shared five-region survival RPG and an entire Internet Archive browser.
+          </p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="card-kicker">Channel Game · 78 Originals</div>
+            <h3>Velvet Riddles</h3>
+            <p>
+              Server Admins launch live riddle rounds with <code>/scar-admin riddle start</code> from a growing handcrafted vault of <strong>78 original riddles</strong>. Stuck on a clue? Spend one point with <code>/scar riddle-hint</code> to reveal letter count and word initials without spoiling the answer.
+            </p>
+            <div class="card-cmd-row">
+              <code>/scar riddle-hint</code>
+              <button type="button" class="copy-btn" data-copy="/scar riddle-hint">Copy</button>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-kicker">Shared Survival RPG · 9 Commands</div>
+            <h3>The Trials</h3>
+            <p>
+              Step into a shared survival world across five distinct regions where every action costs a sliver of your life. Inspect rooms for free (<code>look</code>), track gear (<code>sheet</code>, <code>inventory</code>), climb the living renown <code>leaderboard</code>, or memorialize the fallen in <code>deaths</code>.
+            </p>
+            <div class="card-cmd-row">
+              <code>/scar trials join</code>
+              <button type="button" class="copy-btn" data-copy="/scar trials join">Copy</button>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-kicker">Dark Fantasy CYOA · Persistent State</div>
+            <h3>Fallen Star</h3>
+            <p>
+              A branching dark-fantasy Choose-Your-Own-Adventure text game played right inside Discord. Launch a new journey with <code>/scar fallen-star start</code> and resume or check your chapter progress anytime via <code>status</code>.
+            </p>
+            <div class="card-cmd-row">
+              <code>/scar fallen-star start</code>
+              <button type="button" class="copy-btn" data-copy="/scar fallen-star start">Copy</button>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-kicker">Social Ledger · 15 Commands</div>
+            <h3>Love Ledger</h3>
+            <p>
+              Unions, vows, lineage, and infidelity — recorded without comment in SQLite. Build devotion with <code>flirt</code>, check <code>compatibility</code>, <code>propose</code>, write <code>vows</code>, trace <code>lineage</code>, or dare to <code>cheat</code>, <code>investigate</code>, <code>confess</code>, and <code>forgive</code>.
+            </p>
+            <div class="card-cmd-row">
+              <code>/scar love registry</code>
+              <button type="button" class="copy-btn" data-copy="/scar love registry">Copy</button>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-kicker">Arena &amp; Odds · 10M-Roll Engine</div>
+            <h3>Sweet Battle &amp; Dice Simulator</h3>
+            <p>
+              Host open arena clashes with <code>/scar-admin battle start</code> and <code>join</code>, or test exact probability with <code>/scar dice</code> — running a <strong>10,000,000-roll</strong> Monte Carlo simulation comparing your win chance against 0–100 rolls.
+            </p>
+            <div class="card-cmd-row">
+              <code>/scar dice</code>
+              <button type="button" class="copy-btn" data-copy="/scar dice">Copy</button>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="card-kicker">Everyday Utilities · Member Suite</div>
+            <h3>Archive, Lyrics, Stake &amp; More</h3>
+            <p>
+              Explore the <strong>Internet Archive</strong> &amp; Wayback Machine (<code>/scar ia</code>), download or paginate cached <strong>Genius lyrics</strong> (<code>/scar lyrics</code>), estimate <strong>Stake.com / Stake.us</strong> VIP progress &amp; bonuses, translate text, set personal reminders, pull news dispatches, or grab member cards.
+            </p>
+            <div class="card-cmd-row">
+              <code>/scar help</code>
+              <button type="button" class="copy-btn" data-copy="/scar help">Copy</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROSES ECONOMY & XRPL COFFER -->
+    <section class="section section-tinted" id="economy" aria-labelledby="economy-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">04 · ROSES ECONOMY &amp; XRPL COFFER</p>
+          <h2 id="economy-heading" class="section-title">Play currency for the lounge, real XRP for global tipping</h2>
+          <p class="section-subtitle">
+            Tip Roses inside Maxi with an 8-coin denomination ladder, or use Scarlett’s global <code>/xrp-wallet</code> coffer across any server.
+          </p>
+        </header>
+
+        <div class="economy-grid">
+          <!-- Roses Card + Interactive Breakdown -->
+          <div class="economy-panel reveal">
+            <div class="panel-head-row">
+              <div>
+                <span class="pill-badge pill-crimson">🌹 Maxi Play Currency · /scar currency</span>
+                <h3>Roses Denomination Ladder</h3>
+              </div>
+              <span class="mono-tag">1 Rose = 100 petals</span>
+            </div>
+            <p class="panel-desc">
+              Check wallets (<code>balance</code>), send coins (<code>tip</code>), inspect the top ten (<code>rich</code>), or review the latest <code>ledger</code> entries. Every denomination is stored cleanly in SQLite and customizable in config.
+            </p>
+
+            <div class="denom-grid" aria-label="Roses currency denominations">
+              <div class="denom-tile"><strong>Petal</strong><span>1 petal</span><em>Smallest coin</em></div>
+              <div class="denom-tile"><strong>Bud</strong><span>5 petals</span><em>Five petals</em></div>
+              <div class="denom-tile"><strong>Bloom</strong><span>10 petals</span><em>Two buds</em></div>
+              <div class="denom-tile"><strong>Bouquet</strong><span>25 petals</span><em>Quarter rose</em></div>
+              <div class="denom-tile is-featured"><strong>Rose 🌹</strong><span>100 petals</span><em>1.00 Rose</em></div>
+              <div class="denom-tile"><strong>Champagne</strong><span>500 petals</span><em>5 Roses</em></div>
+              <div class="denom-tile"><strong>Velvet</strong><span>1,000 petals</span><em>10 Roses</em></div>
+              <div class="denom-tile is-gold"><strong>Crown</strong><span>10,000 petals</span><em>100 Roses</em></div>
+            </div>
+
+            <!-- Interactive Roses Coin Breakdown -->
+            <div class="roses-calc" aria-label="Interactive Roses coin converter">
+              <div class="roses-calc-head">
+                <label for="roses-input">Try the coin breakdown (in Roses):</label>
+                <div class="roses-input-wrap">
+                  <input id="roses-input" type="number" min="0.01" max="1000000" step="0.01" value="137.41" inputmode="decimal">
+                  <span class="roses-unit">Roses</span>
+                </div>
+              </div>
+              <div class="roses-presets" aria-label="Quick amount presets">
+                <button type="button" class="preset-btn" data-roses="1.25">1.25</button>
+                <button type="button" class="preset-btn" data-roses="16.40">16.40</button>
+                <button type="button" class="preset-btn" data-roses="137.41">137.41</button>
+                <button type="button" class="preset-btn" data-roses="515.86">515.86</button>
+              </div>
+              <p class="roses-result" id="roses-result" aria-live="polite">
+                <strong>13,741 petals</strong> = 1 crown · 3 velvets · 1 champagne · 2 roses · 1 bouquet · 1 bloom · 1 bud · 1 petal
+              </p>
+            </div>
+          </div>
+
+          <!-- XRPL Wallet Card -->
+          <div class="economy-panel reveal">
+            <div class="panel-head-row">
+              <div>
+                <span class="pill-badge pill-gold">Global Suite · /xrp-wallet</span>
+                <h3>The XRPL Coffer</h3>
+              </div>
+              <span class="mono-tag">Global Slash Command</span>
+            </div>
+            <p class="panel-desc">
+              Available globally wherever Scarlett runs, the Coffer manages member XRP balances with unique destination tags, instant zero-fee Discord tipping, on-chain withdrawals, and transparent ledger audits.
+            </p>
+
+            <ul class="coffer-steps">
+              <li>
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Deposit with your destination tag</strong>
+                  <p>Run <code>/xrp-wallet deposit</code> to retrieve the Coffer address and your personal destination tag so incoming XRP credits straight to your balance.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Check balance &amp; tip instantly</strong>
+                  <p>Use <code>/xrp-wallet balance</code> anytime and send zero-fee, off-chain instant tips to fellow members with <code>/xrp-wallet tip</code>.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>
+                  <strong>Withdraw on-chain &amp; audit</strong>
+                  <p>Move XRP back out to any XRPL address via <code>/xrp-wallet withdraw</code>. Operators verify full solvency with <code>/xrp-wallet audit</code>, while owner-only <code>treasury</code> and <code>faucet-testnet</code> remain strictly locked to the Bot Owner.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="card-cmd-row">
+              <code>/xrp-wallet balance</code>
+              <button type="button" class="copy-btn" data-copy="/xrp-wallet balance">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI STUDIOS & MEDIA LAB -->
+    <section class="section" id="studios" aria-labelledby="studios-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">05 · AI STUDIOS &amp; MEDIA LAB</p>
+          <h2 id="studios-heading" class="section-title">Twelve AI &amp; media engines under one roof</h2>
+          <p class="section-subtitle">
+            Owner-gated creative and inference workflows spanning <code>/scar-ai</code> (11 suites) and <code>/scar-owner</code> (Venice AI, A2E Studio &amp; Emoji.gg).
+          </p>
+        </header>
+
+        <div class="studio-grid">
+          <article class="studio-card reveal">
+            <div class="studio-top">
+              <h3>OpenRouter &amp; ORFM</h3>
+              <span class="studio-count">34 actions</span>
+            </div>
+            <p>
+              Full OpenRouter control (<code>models</code>, <code>deals</code>, <code>compare</code>, <code>route</code>, <code>fallback</code>, <code>think</code>, <code>online</code>, <code>usage</code>) paired with <strong>ORFM</strong> — a strict zero-cost free-models router with live catalog discovery, <code>doctor</code> health checks, and guardrail awareness.
+            </p>
+            <div class="studio-tags">
+              <span>/scar-ai openrouter</span>
+              <span>/scar-ai orfm</span>
+            </div>
+          </article>
+
+          <article class="studio-card reveal">
+            <div class="studio-top">
+              <h3>Venice AI &amp; A2E Studios</h3>
+              <span class="studio-count">23 actions</span>
+            </div>
+            <p>
+              End-to-end multimodal production: 1024×1024 image synthesis (<code>/scar-owner image</code>), Wan 3.0 video generation, music synthesis, custom voice cloning, TTS &amp; STT transcription, upscaling, web search/scrape, and account credit checks.
+            </p>
+            <div class="studio-tags">
+              <span>/scar-owner venice</span>
+              <span>/scar-ai a2e</span>
+              <span>/scar-owner image</span>
+            </div>
+          </article>
+
+          <article class="studio-card reveal">
+            <div class="studio-top">
+              <h3>High-Speed Inference Fleet</h3>
+              <span class="studio-count">13 actions</span>
+            </div>
+            <p>
+              Direct gateways to <strong>Cloudflare Workers AI</strong> (chat, image, embed, transcribe), <strong>Groq LPU</strong> (chat, speak, transcribe), <strong>Cohere</strong>, <strong>Mistral</strong>, and <strong>NVIDIA NIM</strong> for ultra-low-latency text and speech tasks.
+            </p>
+            <div class="studio-tags">
+              <span>cloudflare</span>
+              <span>groq</span>
+              <span>cohere</span>
+              <span>mistral</span>
+              <span>nvidia</span>
+            </div>
+          </article>
+
+          <article class="studio-card reveal">
+            <div class="studio-top">
+              <h3>Open &amp; Free Creative Pools</h3>
+              <span class="studio-count">7 actions</span>
+            </div>
+            <p>
+              Volunteer-powered <strong>AI Horde</strong> cluster status, image generation, and text workers alongside <strong>Pollinations</strong> for quick, zero-key creative ideation and visual prototyping.
+            </p>
+            <div class="studio-tags">
+              <span>/scar-ai horde</span>
+              <span>/scar-ai pollinations</span>
+            </div>
+          </article>
+
+          <article class="studio-card reveal">
+            <div class="studio-top">
+              <h3>FFmpeg Media Lab &amp; Emoji.gg</h3>
+              <span class="studio-count">9 actions</span>
+            </div>
+            <p>
+              Run <strong>FFmpeg</strong> transforms and named multi-effect presets, fetch audio/video streams via <strong>yt-dlp</strong>, and download, search, preview, and install custom Discord emojis straight from <strong>Emoji.gg</strong>.
+            </p>
+            <div class="studio-tags">
+              <span>/scar-ai media</span>
+              <span>/scar-owner emojigg</span>
+            </div>
+          </article>
+
+          <article class="studio-card reveal">
+            <div class="studio-top">
+              <h3>Hermes Agent &amp; Aether Relay</h3>
+              <span class="studio-count">8 actions</span>
+            </div>
+            <p>
+              Bind a dedicated owner-only <strong>Hermes Agent</strong> channel with persistent session memory, or link channels across realms through the <strong>Chorus of the Aether</strong> relay network.
+            </p>
+            <div class="studio-tags">
+              <span>/scar-owner hermes</span>
+              <span>/scar-owner aether</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVER OPS & GOVERNANCE -->
+    <section class="section section-tinted" id="ops" aria-labelledby="ops-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">06 · SERVER OPS &amp; GOVERNANCE</p>
+          <h2 id="ops-heading" class="section-title">Calm, disciplined administration without a dozen single-purpose bots</h2>
+          <p class="section-subtitle">
+            Strict role separation: Server Administrators operate <code>/scar-admin</code>; Bot Owner controls stay exclusively behind <code>/scar-owner</code> and <code>/subscriptions</code>.
+          </p>
+        </header>
+
+        <div class="ops-grid">
+          <article class="ops-card reveal">
+            <span class="pill-badge pill-lavender">Server Administrators · /scar-admin</span>
+            <h3>Moderation, Community &amp; Analytics</h3>
+            <ul class="ops-list">
+              <li><strong>Moderation &amp; AutoMod:</strong> per-guild banned-word filters, live rule testing, violation history, warnings, kicks, bans, timeouts (<code>minutes: 0</code> unmutes), private mod notes, and bulk message purges.</li>
+              <li><strong>Tickets, Role Menus &amp; Polls:</strong> interactive ticket panels with staff role pings, chat transcript exports, button-driven reaction role menus, AutoRole on join, and one-final-vote scheduled polls.</li>
+              <li><strong>Unified Archive &amp; Insights:</strong> single-database SQLite message archive powering <code>message-log</code> search/stats/query, <code>analytics</code>, and merged <code>serverstats</code>.</li>
+              <li><strong>Feeds &amp; Server Tools:</strong> channel lock/slowmode/topic controls, role management, member/activity rosters, media &amp; stream notifiers, and fair random member/role pickers.</li>
+            </ul>
+          </article>
+
+          <article class="ops-card reveal">
+            <span class="pill-badge pill-crimson">Bot Owner Only · /scar-owner &amp; /subscriptions</span>
+            <h3>Resilience, Backups &amp; Watchtower</h3>
+            <ul class="ops-list">
+              <li><strong>Weekly Structure Backups:</strong> automatic 7-day snapshots of guild settings, roles, channels, overwrites, emojis, stickers, and AutoMod rules — with non-destructive <code>backup restore</code>.</li>
+              <li><strong>Watchtower &amp; Subscriptions:</strong> monitor GitHub/GitLab repositories into <code>#git-repo-logging</code>, and track recurring bills with burn-rate stats and DM renewal alerts via global <code>/subscriptions</code>.</li>
+              <li><strong>Live Health &amp; Maintenance:</strong> hot-reload config, gateway latency &amp; WAL diagnostics, host telemetry, SHA-256 duplicate media cleanup, log pruning, and graceful restart/back-online embeds.</li>
+              <li><strong>Security Policy Built In:</strong> non-overridable prompt-injection guardrails, <code>0600</code> secret isolation, owner-only policy locks, and redacted error responses.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE COMMAND DECK -->
+    <section class="section" id="commands" aria-labelledby="commands-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">07 · LIVE COMMAND DECK</p>
+          <h2 id="commands-heading" class="section-title">Every registered slash command, searchable &amp; copy-ready</h2>
+          <p class="section-subtitle">
+            Browse by access tier or filter across all <strong>6 command suites</strong> and <strong>276 live actions</strong>. Click any command to copy it.
+          </p>
+        </header>
+
+        <div class="deck-shell reveal">
+          <div class="deck-toolbar">
+            <div class="deck-tabs" role="tablist" aria-label="Command suites">
+              <button type="button" class="deck-tab is-active" role="tab" aria-selected="true" data-suite="scar">
+                Members <span>/scar</span>
+              </button>
+              <button type="button" class="deck-tab" role="tab" aria-selected="false" data-suite="scar-admin">
+                Admin <span>/scar-admin</span>
+              </button>
+              <button type="button" class="deck-tab" role="tab" aria-selected="false" data-suite="scar-ai">
+                AI Studios <span>/scar-ai</span>
+              </button>
+              <button type="button" class="deck-tab" role="tab" aria-selected="false" data-suite="scar-owner">
+                Owner <span>/scar-owner</span>
+              </button>
+              <button type="button" class="deck-tab" role="tab" aria-selected="false" data-suite="global">
+                Global <span>Wallet &amp; Subs</span>
+              </button>
+              <button type="button" class="deck-tab" role="tab" aria-selected="false" data-suite="all">
+                All Suites
+              </button>
+            </div>
+
+            <div class="deck-search-wrap">
+              <label class="sr-only" for="cmd-search">Search commands</label>
+              <input id="cmd-search" type="search" placeholder="Filter commands (e.g. riddle, venice, xrp, poll)..." autocomplete="off">
+            </div>
+          </div>
+
+          <div class="deck-meta-bar">
+            <p id="deck-count">Showing 22 entries in <code>/scar</code></p>
+            <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+
+          <div class="deck-list" id="deck-list" aria-live="polite">
+            <!-- Hydrated & filterable via scarlett.js; static fallback for no-JS visitors below -->
+            <noscript>
+              <p class="deck-noscript">
+                Enable JavaScript to browse and search all 6 interactive command suites: <code>/scar</code> (22 member options), <code>/scar-admin</code> (25 admin options), <code>/scar-ai</code> (11 AI &amp; media suites), <code>/scar-owner</code> (25 owner controls), <code>/xrp-wallet</code> (7 XRP coffer commands), and <code>/subscriptions</code> (8 renewal tracker commands).
+              </p>
+            </noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE FACTS / TECHNICAL PROFILE -->
+    <section class="section section-tinted" id="details" aria-labelledby="details-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">08 · THE FACTS</p>
+          <h2 id="details-heading" class="section-title">Under the velvet hood</h2>
+        </header>
+
+        <div class="facts-card reveal">
+          <dl class="facts-grid">
+            <div>
+              <dt>Display Name</dt>
+              <dd>Scarlett Velvet</dd>
+            </div>
+            <div>
+              <dt>Runtime</dt>
+              <dd>Single compiled Go binary (<code>discordgo</code>)</dd>
+            </div>
+            <div>
+              <dt>Primary Database</dt>
+              <dd>Unified SQLite WAL + FTS5 full-text message search</dd>
+            </div>
+            <div>
+              <dt>Slash Commands</dt>
+              <dd>4 Guild Suites (<code>/scar</code>, <code>/scar-admin</code>, <code>/scar-ai</code>, <code>/scar-owner</code>) + 2 Global Suites (<code>/xrp-wallet</code>, <code>/subscriptions</code>)</dd>
+            </div>
+            <div>
+              <dt>Callable Actions</dt>
+              <dd>276 total slash subcommands across all 6 suites</dd>
+            </div>
+            <div>
+              <dt>Games &amp; Social</dt>
+              <dd>78 Original Riddles · The Trials (5 regions) · Fallen Star CYOA · Love Ledger · Sweet Battle · 10M-Roll Dice</dd>
+            </div>
+            <div>
+              <dt>Currencies</dt>
+              <dd>Roses 🌹 (8-coin Maxi play currency) · XRP Coffer (global on-chain &amp; instant tips)</dd>
+            </div>
+            <div>
+              <dt>Home &amp; Ecosystem</dt>
+              <dd><a href="../maxi/">Maxi Lounge</a> · Built by <a href="../ely/">Elysium</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/avatar.webp" alt="" width="34" height="34">
+        <span><strong>Scarlett Velvet</strong> — The Velvet Lounge</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../">← Sites Directory</a>
+        <a href="../maxi/">Maxi Lounge</a>
+        <a href="../ely/">Elysium</a>
+        <a href="https://github.com/Elysium853/pages" rel="noopener noreferrer">Elysium853/pages</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./js/scarlett.js" defer></script>
+</body>
+</html>

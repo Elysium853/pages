@@ -15,6 +15,7 @@ The repository root (`index.html`) serves a clean **Sites Directory** listing ev
 | **The Rat Race** | `rat-race/` | https://elysium853.github.io/pages/rat-race/ |
 | **Full Tilt** | `full-tilt/` | https://elysium853.github.io/pages/full-tilt/ |
 | **Beacon** | `beacon/` | https://elysium853.github.io/pages/beacon/ |
+| **Scarlett Velvet** | `scarlett/` | https://elysium853.github.io/pages/scarlett/ |
 
 ---
 
@@ -75,6 +76,18 @@ pages/
 │   │   └── beacon.css
 │   └── js/
 │       └── beacon.js
+├── scarlett/               # Self-contained Scarlett Velvet bot showcase (/pages/scarlett/)
+│   ├── index.html
+│   ├── assets/
+│   │   ├── avatar.png
+│   │   ├── avatar.webp
+│   │   ├── banner.webp
+│   │   ├── hero.webp
+│   │   └── og_banner.jpg
+│   ├── css/
+│   │   └── scarlett.css
+│   └── js/
+│       └── scarlett.js
 └── README.md
 ```
 
@@ -111,3 +124,4 @@ python -m http.server 8080
 - The Rat Race: `http://localhost:8080/rat-race/`
 - Full Tilt: `http://localhost:8080/full-tilt/`
 - Beacon: `http://localhost:8080/beacon/`
+- Scarlett Velvet: `http://localhost:8080/scarlett/`
