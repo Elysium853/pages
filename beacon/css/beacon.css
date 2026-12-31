@@ -1609,6 +1609,15 @@ code,
   border-color: var(--border-sun);
   color: var(--sun-bright);
 }
+.calc-preset.is-active {
+  background: linear-gradient(135deg, #ffe39a, var(--sun));
+  border-color: transparent;
+  color: var(--bg-deep);
+  font-weight: 700;
+}
+.calc-preset.is-active:hover {
+  color: var(--bg-deep);
+}
 .calc-panel {
   padding: 20px;
   border-radius: var(--radius-md);
@@ -1648,6 +1657,24 @@ code,
   font-size: 0.95rem;
   font-weight: 600;
   text-align: center;
+}
+.calc-input-row input[type="number"]:hover {
+  border-color: var(--sun);
+}
+.calc-input-row input[type="number"]:focus {
+  outline: 2px solid var(--sun);
+  outline-offset: 2px;
+  background: rgba(8, 5, 24, 1);
+}
+.calc-input-row input[type="number"]::-webkit-inner-spin-button,
+.calc-input-row input[type="number"]::-webkit-outer-spin-button {
+  opacity: 0.55;
+}
+.calc-hint {
+  margin: -6px 0 14px;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--text-muted);
 }
 .calc-results {
   display: grid;

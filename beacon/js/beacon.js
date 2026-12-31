@@ -246,6 +246,8 @@
      6. Daily Lottery pool & odds calculator
      ------------------------------------------------------------------------ */
   const TICKET_MILLICENTS = 6000; // $0.06
+  const MIN_ENTRIES = 1;
+  const MAX_ENTRIES = 1000;
   const poolRange = document.getElementById('pool-entries-range');
   const poolNumber = document.getElementById('pool-entries');
   const poolPrize = document.getElementById('pool-prize');
@@ -253,10 +255,19 @@
   const poolOdds = document.getElementById('pool-odds');
   const poolPresets = Array.from(document.querySelectorAll('.calc-preset'));
 
+  const parseEntries = (rawValue) => {
+    const text = String(rawValue == null ? '' : rawValue).trim();
+    if (text === '') return null;
+    const n = Math.round(Number(text));
+    if (!Number.isFinite(n)) return null;
+    return n;
+  };
+
   const clampEntries = (value) => {
-    const n = Math.round(Number(value));
-    if (!Number.isFinite(n) || n < 1) return 1;
-    if (n > 1000) return 1000;
+    const n = parseEntries(value);
+    if (n === null) return MIN_ENTRIES;
+    if (n < MIN_ENTRIES) return MIN_ENTRIES;
+    if (n > MAX_ENTRIES) return MAX_ENTRIES;
     return n;
   };
 
@@ -267,17 +278,15 @@
     return `${pct.toFixed(2).replace(/0$/, '')}%`;
   };
 
-  const updatePool = (rawValue, source) => {
-    const entries = clampEntries(rawValue);
+  const syncPresetState = (entries) => {
+    poolPresets.forEach((preset) => {
+      const active = Number(preset.getAttribute('data-entries')) === entries;
+      preset.classList.toggle('is-active', active);
+      preset.setAttribute('aria-pressed', String(active));
+    });
+  };
 
-    if (poolRange) {
-      const rangeMax = Number(poolRange.max) || 100;
-      poolRange.value = String(Math.min(entries, rangeMax));
-    }
-    // Keep the number field showing the clamped value once the user commits it.
-    if (poolNumber && source !== 'number') {
-      poolNumber.value = String(entries);
-    }
+  const renderPool = (entries) => {
     if (poolPrize) {
       poolPrize.textContent = formatMillicents(TICKET_MILLICENTS * entries);
     }
@@ -287,24 +296,70 @@
     if (poolOdds) {
       poolOdds.textContent = entries === 1 ? 'Certain (1 in 1)' : `1 in ${entries}`;
     }
+    if (poolRange) {
+      const rangeMax = Number(poolRange.max) || 100;
+      poolRange.value = String(Math.min(entries, rangeMax));
+    }
+    syncPresetState(entries);
+  };
+
+  // Commit a value: clamp it, write it into both controls, and render.
+  const commitEntries = (rawValue) => {
+    const entries = clampEntries(rawValue);
+    if (poolNumber) {
+      poolNumber.value = String(entries);
+    }
+    renderPool(entries);
+    return entries;
   };
 
   if (poolRange && poolNumber) {
-    poolRange.addEventListener('input', () => updatePool(poolRange.value, 'range'));
-    // While typing, allow partial values; clamp and rewrite the field on commit.
-    poolNumber.addEventListener('input', () => updatePool(poolNumber.value, 'number'));
-    poolNumber.addEventListener('blur', () => updatePool(poolNumber.value, 'commit'));
-    poolNumber.addEventListener('change', () => updatePool(poolNumber.value, 'commit'));
+    // Clicking or tabbing into the number box selects its contents, so typing
+    // replaces the current count instead of appending to it (10 + "25" != 1025).
+    poolNumber.addEventListener('focus', () => {
+      try {
+        poolNumber.select();
+      } catch (err) { /* ignore browsers that disallow programmatic selection */ }
+    });
+    poolNumber.addEventListener('pointerdown', () => {
+      if (document.activeElement === poolNumber) return;
+      window.setTimeout(() => {
+        try {
+          poolNumber.select();
+        } catch (err) { /* ignore */ }
+      }, 0);
+    });
+
+    poolRange.addEventListener('input', () => {
+      commitEntries(poolRange.value);
+    });
+
+    // Live update while a valid number is typed; leave the field alone so the
+    // partial value (e.g. "1" on the way to "25") can still be edited.
+    poolNumber.addEventListener('input', () => {
+      const parsed = parseEntries(poolNumber.value);
+      if (parsed === null) return;
+      const clamped = Math.min(MAX_ENTRIES, Math.max(MIN_ENTRIES, parsed));
+      renderPool(clamped);
+    });
+
+    const onCommit = () => commitEntries(poolNumber.value);
+    poolNumber.addEventListener('blur', onCommit);
+    poolNumber.addEventListener('change', onCommit);
+    poolNumber.addEventListener('keydown', (evt) => {
+      if (evt.key === 'Enter') {
+        evt.preventDefault();
+        commitEntries(poolNumber.value);
+      }
+    });
 
     poolPresets.forEach((preset) => {
       preset.addEventListener('click', () => {
-        const entries = clampEntries(preset.getAttribute('data-entries'));
-        poolNumber.value = String(entries);
-        updatePool(entries, 'preset');
+        commitEntries(preset.getAttribute('data-entries'));
       });
     });
 
-    updatePool(poolNumber.value, 'init');
+    commitEntries(poolNumber.value);
   }
 
   /* ------------------------------------------------------------------------

@@ -683,18 +683,19 @@
               Move the entry count to see what the winner takes home and what a single ticket's chance is. Since each member can add only one entry per draw, entries equal members.
             </p>
             <div class="calc-presets" role="group" aria-label="Preset entry counts">
-              <button type="button" class="calc-preset" data-entries="5">5 entries</button>
-              <button type="button" class="calc-preset" data-entries="10">10 entries</button>
-              <button type="button" class="calc-preset" data-entries="25">25 entries</button>
-              <button type="button" class="calc-preset" data-entries="50">50 entries</button>
+              <button type="button" class="calc-preset" data-entries="5" aria-pressed="false">5 entries</button>
+              <button type="button" class="calc-preset" data-entries="10" aria-pressed="false">10 entries</button>
+              <button type="button" class="calc-preset" data-entries="25" aria-pressed="false">25 entries</button>
+              <button type="button" class="calc-preset" data-entries="50" aria-pressed="false">50 entries</button>
             </div>
           </div>
           <div class="calc-panel">
             <label class="calc-label" for="pool-entries">Entries in the draw</label>
             <div class="calc-input-row">
               <input type="range" id="pool-entries-range" min="1" max="100" value="10" step="1" aria-label="Entries in the draw slider">
-              <input type="number" id="pool-entries" min="1" max="1000" value="10" step="1" inputmode="numeric">
+              <input type="number" id="pool-entries" min="1" max="1000" value="10" step="1" inputmode="numeric" aria-describedby="calc-hint">
             </div>
+            <p class="calc-hint" id="calc-hint">Drag the slider (1–100), or click the box and type any count up to 1000.</p>
             <div class="calc-results" aria-live="polite">
               <div class="calc-result">
                 <span class="calc-result-label">Prize pool (whole pot)</span>
