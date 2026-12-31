@@ -1569,144 +1569,6 @@ code,
   color: var(--text-secondary);
 }
 
-.lottery-calc {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: 22px;
-  align-items: center;
-  padding: clamp(22px, 3vw, 32px);
-  margin-bottom: 22px;
-  border-radius: var(--radius-lg);
-  background:
-    radial-gradient(circle at 88% 14%, rgba(255, 196, 92, 0.13), transparent 48%),
-    var(--bg-glass);
-  border: 1px solid var(--border-sun);
-  box-shadow: var(--shadow-card);
-}
-.calc-copy p {
-  margin: 0 0 14px;
-  font-size: 0.94rem;
-  color: var(--text-secondary);
-}
-.calc-presets {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.calc-preset {
-  padding: 6px 13px;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--border-subtle);
-  background: rgba(12, 8, 32, 0.6);
-  color: var(--text-secondary);
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-}
-.calc-preset:hover {
-  border-color: var(--border-sun);
-  color: var(--sun-bright);
-}
-.calc-preset.is-active {
-  background: linear-gradient(135deg, #ffe39a, var(--sun));
-  border-color: transparent;
-  color: var(--bg-deep);
-  font-weight: 700;
-}
-.calc-preset.is-active:hover {
-  color: var(--bg-deep);
-}
-.calc-panel {
-  padding: 20px;
-  border-radius: var(--radius-md);
-  background: rgba(12, 8, 32, 0.58);
-  border: 1px solid var(--border-subtle);
-}
-.calc-label {
-  display: block;
-  margin-bottom: 8px;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--sun);
-}
-.calc-input-row {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 16px;
-}
-.calc-input-row input[type="range"] {
-  flex: 1 1 0;
-  min-width: 0;
-  accent-color: var(--sun);
-  height: 26px;
-  cursor: pointer;
-}
-.calc-input-row input[type="number"] {
-  width: 96px;
-  padding: 8px 10px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-sun);
-  background: rgba(8, 5, 24, 0.85);
-  color: var(--sun-bright);
-  font-family: var(--font-mono);
-  font-size: 0.95rem;
-  font-weight: 600;
-  text-align: center;
-}
-.calc-input-row input[type="number"]:hover {
-  border-color: var(--sun);
-}
-.calc-input-row input[type="number"]:focus {
-  outline: 2px solid var(--sun);
-  outline-offset: 2px;
-  background: rgba(8, 5, 24, 1);
-}
-.calc-input-row input[type="number"]::-webkit-inner-spin-button,
-.calc-input-row input[type="number"]::-webkit-outer-spin-button {
-  opacity: 0.55;
-}
-.calc-hint {
-  margin: -6px 0 14px;
-  font-size: 0.72rem;
-  line-height: 1.45;
-  color: var(--text-muted);
-}
-.calc-results {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-}
-.calc-result {
-  padding: 12px 10px;
-  border-radius: var(--radius-sm);
-  background: rgba(18, 12, 44, 0.72);
-  border: 1px solid var(--border-subtle);
-  text-align: center;
-}
-.calc-result-label {
-  display: block;
-  font-size: 0.58rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  line-height: 1.35;
-}
-.calc-result-value {
-  display: block;
-  margin-top: 4px;
-  font-family: var(--font-display);
-  font-weight: 900;
-  font-size: 1.35rem;
-  color: var(--sun-bright);
-  font-variant-numeric: tabular-nums;
-}
-
 /* ==========================================================================
    Fun Play
    ========================================================================== */
@@ -2316,8 +2178,7 @@ code,
 @media (max-width: 860px) {
   .hero-grid,
   .about-grid,
-  .lottery-grid,
-  .lottery-calc {
+  .lottery-grid {
     grid-template-columns: minmax(0, 1fr);
   }
   .hero-copy {
@@ -2363,9 +2224,6 @@ code,
     transform: rotate(90deg);
     align-self: center;
   }
-  .calc-results {
-    grid-template-columns: 1fr;
-  }
   .cmd-list li {
     grid-template-columns: 1fr;
   }
@@ -2401,19 +2259,6 @@ code,
   }
   .code-block code {
     font-size: 0.76rem;
-  }
-}
-
-@media (max-width: 420px) {
-  .calc-input-row {
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-  .calc-input-row input[type="range"] {
-    flex: 1 1 100%;
-  }
-  .calc-input-row input[type="number"] {
-    width: 100%;
   }
 }
 

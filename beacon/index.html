@@ -676,43 +676,6 @@
           </ol>
         </div>
 
-        <div class="lottery-calc reveal" aria-labelledby="calc-title">
-          <div class="calc-copy">
-            <h3 class="how-title" id="calc-title">Pool &amp; odds calculator</h3>
-            <p>
-              Move the entry count to see what the winner takes home and what a single ticket's chance is. Since each member can add only one entry per draw, entries equal members.
-            </p>
-            <div class="calc-presets" role="group" aria-label="Preset entry counts">
-              <button type="button" class="calc-preset" data-entries="5" aria-pressed="false">5 entries</button>
-              <button type="button" class="calc-preset" data-entries="10" aria-pressed="false">10 entries</button>
-              <button type="button" class="calc-preset" data-entries="25" aria-pressed="false">25 entries</button>
-              <button type="button" class="calc-preset" data-entries="50" aria-pressed="false">50 entries</button>
-            </div>
-          </div>
-          <div class="calc-panel">
-            <label class="calc-label" for="pool-entries">Entries in the draw</label>
-            <div class="calc-input-row">
-              <input type="range" id="pool-entries-range" min="1" max="100" value="10" step="1" aria-label="Entries in the draw slider">
-              <input type="number" id="pool-entries" min="1" max="1000" value="10" step="1" inputmode="numeric" aria-describedby="calc-hint">
-            </div>
-            <p class="calc-hint" id="calc-hint">Drag the slider (1–100), or click the box and type any count up to 1000.</p>
-            <div class="calc-results" aria-live="polite">
-              <div class="calc-result">
-                <span class="calc-result-label">Prize pool (whole pot)</span>
-                <strong class="calc-result-value" id="pool-prize">$0.60</strong>
-              </div>
-              <div class="calc-result">
-                <span class="calc-result-label">Your chance with 1 entry</span>
-                <strong class="calc-result-value" id="pool-chance">10%</strong>
-              </div>
-              <div class="calc-result">
-                <span class="calc-result-label">Odds</span>
-                <strong class="calc-result-value" id="pool-odds">1 in 10</strong>
-              </div>
-            </div>
-          </div>
-        </div>
-
         <div class="pool-table-card reveal">
           <div class="table-head">
             <h3 class="table-title">Example draws</h3>
