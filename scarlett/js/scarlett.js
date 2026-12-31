@@ -275,7 +275,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Full Live Command Deck (6 suites · 277 callable slash actions)
+     6. Full Live Command Deck (6 suites · 279 callable slash actions)
      ------------------------------------------------------------------------ */
   const COMMAND_CATALOG = [
     // --- /scar (Members, 22 options / 59 actions) ---
@@ -317,7 +317,7 @@
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin pick', desc: 'Fairly pick random server members or role holders for giveaways.', subs: ['random-member', 'random-role'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin poll', desc: 'Create a one-final-vote poll with scheduled automatic result tallying.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin purge', desc: 'Bulk-delete recent messages cleanly from a channel.' },
-    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin riddle', desc: 'Start, inspect, or stop live rounds from the 84-riddle vault.', subs: ['start', 'status', 'stop'] },
+    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin riddle', desc: 'Start, inspect, or stop live rounds from the 86-riddle vault.', subs: ['start', 'status', 'stop'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin role', desc: 'Assign, remove, inspect, rename, list, or delete server roles.', subs: ['add', 'remove', 'list', 'info', 'rename', 'delete'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin rolemenu', desc: 'Deploy an interactive self-assignable role button menu.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin server', desc: 'Rename the server, display icon/banner artwork, or inspect recent audit logs.', subs: ['rename', 'icon', 'banner', 'audit'] },
@@ -342,7 +342,7 @@
     { suite: 'scar-ai', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-ai orfm', desc: 'Strict zero-cost OpenRouter Free Models router with live discovery and doctor checks.', subs: ['models', 'inspect', 'ask', 'embed', 'rerank', 'media', 'recommend', 'doctor', 'tool-demo'] },
     { suite: 'scar-ai', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-ai pollinations', desc: 'Free Pollinations image and text generation.', subs: ['image', 'text', 'models'] },
 
-    // --- /scar-owner (Bot Owner Ops, 25 options / 58 actions) ---
+    // --- /scar-owner (Bot Owner Ops, 25 options / 60 actions) ---
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner status', desc: 'Display Scarlett runtime status, active AI model, and core stats.' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner health', desc: 'Inspect gateway latency, AI activity, background daemons, and SQLite WAL size.' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner toggle-channel', desc: 'Enable or disable Scarlett’s automatic AI replies in the current channel.' },
@@ -364,7 +364,7 @@
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner metrics', desc: 'View live daemon ticks, notifier counts, health checks, and REST error totals.' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner prunelogs', desc: 'Run automated message and media archive retention pruning.' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner sysinfo', desc: 'Display live host CPU, memory, disk, and process uptime telemetry.' },
-    { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner aether', desc: 'Bind channels into the Chorus of the Aether cross-channel relay network.', subs: ['link', 'unlink', 'status', 'networks'] },
+    { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner aether', desc: 'Bind channels into the Chorus of the Aether cross-channel relay network.', subs: ['link', 'unlink', 'status', 'networks', 'channels', 'delete-network'] },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner emojigg', desc: 'Download, browse, preview, and install Emoji.gg packs straight into the server.', subs: ['download', 'search', 'list', 'random', 'preview', 'add'] },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner venice', desc: 'Complete Venice AI suite: chat, image, music, video, TTS, voice clone, STT, upscale, search, scrape, embed, and balance.', subs: ['chat', 'image', 'tts', 'voice-clone', 'voices', 'balance', 'models', 'music', 'stt', 'search', 'scrape', 'video', 'embed', 'characters', 'upscale'] },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner watchtower', desc: 'Monitor GitHub and GitLab repositories and stream live activity into #git-repo-logging.', subs: ['setup', 'add-repo', 'delete-repo', 'list-repos', 'repo-status', 'watch-events'] },
