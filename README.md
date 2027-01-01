@@ -14,7 +14,6 @@ The repository root (`index.html`) serves a clean **Sites Directory** listing ev
 | **Elysium** | `ely/` | https://elysium853.github.io/pages/ely/ |
 | **The Rat Race** | `rat-race/` | https://elysium853.github.io/pages/rat-race/ |
 | **Full Tilt** | `full-tilt/` | https://elysium853.github.io/pages/full-tilt/ |
-| **Beacon** | `beacon/` | https://elysium853.github.io/pages/beacon/ |
 | **Scarlett Velvet** | `scarlett/` | https://elysium853.github.io/pages/scarlett/ |
 
 ---
@@ -64,18 +63,6 @@ pages/
 │   │   └── full-tilt.css
 │   └── js/
 │       └── full-tilt.js
-├── beacon/                 # Self-contained Beacon Discord games & lottery guide (/pages/beacon/)
-│   ├── index.html
-│   ├── assets/
-│   │   ├── avatar.png
-│   │   ├── avatar.webp
-│   │   ├── banner.webp
-│   │   ├── hero.webp
-│   │   └── og_banner.jpg
-│   ├── css/
-│   │   └── beacon.css
-│   └── js/
-│       └── beacon.js
 ├── scarlett/               # Self-contained Scarlett Velvet bot showcase (/pages/scarlett/)
 │   ├── index.html
 │   ├── assets/
@@ -123,5 +110,4 @@ python -m http.server 8080
 - Elysium: `http://localhost:8080/ely/`
 - The Rat Race: `http://localhost:8080/rat-race/`
 - Full Tilt: `http://localhost:8080/full-tilt/`
-- Beacon: `http://localhost:8080/beacon/`
 - Scarlett Velvet: `http://localhost:8080/scarlett/`
