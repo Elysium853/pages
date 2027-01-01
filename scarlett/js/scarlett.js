@@ -317,7 +317,7 @@
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin pick', desc: 'Fairly pick random server members or role holders for giveaways.', subs: ['random-member', 'random-role'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin poll', desc: 'Create a one-final-vote poll with scheduled automatic result tallying.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin purge', desc: 'Bulk-delete recent messages cleanly from a channel.' },
-    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin riddle', desc: 'Start, inspect, or stop live rounds from the 92-riddle vault.', subs: ['start', 'status', 'stop'] },
+    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin riddle', desc: 'Start, inspect, or stop live rounds from the 94-riddle vault.', subs: ['start', 'status', 'stop'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin role', desc: 'Assign, remove, inspect, rename, list, or delete server roles.', subs: ['add', 'remove', 'list', 'info', 'rename', 'delete'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin rolemenu', desc: 'Deploy an interactive self-assignable role button menu.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin server', desc: 'Rename the server, display icon/banner artwork, or inspect recent audit logs.', subs: ['rename', 'icon', 'banner', 'audit'] },
