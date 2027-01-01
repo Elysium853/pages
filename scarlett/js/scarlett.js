@@ -275,7 +275,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Full Live Command Deck (6 suites · 276 callable slash actions)
+     6. Full Live Command Deck (7 suites · 275 callable slash actions)
      ------------------------------------------------------------------------ */
   const COMMAND_CATALOG = [
     // --- /scar (Members, 22 options / 59 actions) ---
@@ -312,12 +312,11 @@
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin close-ticket', desc: 'Close and archive the active support ticket channel.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin kick', desc: 'Remove a member from the server with an audit reason.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin list', desc: 'Export rosters of members, bots, administrators, activity, or role holders.', subs: ['members', 'bots', 'administrator', 'activity', 'role'] },
-    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin message-log', desc: 'Search, inspect, fetch, and run SQL analytics against the unified SQLite archive (all channels logged automatically).', subs: ['search', 'stats', 'fetch', 'query'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin notifiers', desc: 'Follow media, RSS, and stream feeds with live status and manual triggers.', subs: ['status', 'trigger', 'add', 'delete', 'list', 'feeds-list'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin pick', desc: 'Fairly pick random server members or role holders for giveaways.', subs: ['random-member', 'random-role'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin poll', desc: 'Create a one-final-vote poll with scheduled automatic result tallying.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin purge', desc: 'Bulk-delete recent messages cleanly from a channel.' },
-    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin riddle', desc: 'Start, inspect, or stop live rounds from the 94-riddle vault.', subs: ['start', 'status', 'stop'] },
+    { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin riddle', desc: 'Start, inspect, or stop live rounds from the 96-riddle vault.', subs: ['start', 'status', 'stop'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin role', desc: 'Assign, remove, inspect, rename, list, or delete server roles.', subs: ['add', 'remove', 'list', 'info', 'rename', 'delete'] },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin rolemenu', desc: 'Deploy an interactive self-assignable role button menu.' },
     { suite: 'scar-admin', tier: 'admin', scope: 'Guild · Admin', cmd: '/scar-admin server', desc: 'Rename the server, display icon/banner artwork, or inspect recent audit logs.', subs: ['rename', 'icon', 'banner', 'audit'] },
@@ -342,7 +341,7 @@
     { suite: 'scar-ai', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-ai orfm', desc: 'Strict zero-cost OpenRouter Free Models router with live discovery and doctor checks.', subs: ['models', 'inspect', 'ask', 'embed', 'rerank', 'media', 'recommend', 'doctor', 'tool-demo'] },
     { suite: 'scar-ai', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-ai pollinations', desc: 'Free Pollinations image and text generation.', subs: ['image', 'text', 'models'] },
 
-    // --- /scar-owner (Bot Owner Ops, 25 options / 60 actions) ---
+    // --- /scar-owner & /scar-owner-message (Bot Owner Ops, 24 + 4 options / 63 actions) ---
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner status', desc: 'Display Scarlett runtime status, active AI model, and core stats.' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner health', desc: 'Inspect gateway latency, AI activity, background daemons, and SQLite WAL size.' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner toggle-channel', desc: 'Enable or disable Scarlett’s automatic AI replies in the current channel.' },
@@ -354,7 +353,6 @@
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner toggle-checkin', desc: 'Enable or disable the scheduled late-night “Last Call & Hydrate” check-in.' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner toggle-maintenance', desc: 'Toggle restart and back-in-the-lounge maintenance announcement embeds.' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner commands-used', desc: 'Inspect slash command usage analytics logged to SQLite.' },
-    { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner search-messages', desc: 'Full-text FTS5 search across archived server messages (by phrase, member, channel, attachments, or deleted state).' },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner backup', desc: 'List weekly server structure snapshots and non-destructively restore missing roles/channels.', subs: ['list', 'restore'] },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner currency', desc: 'Move Roses between the issuer vault and Bot Owner wallet.', subs: ['vault-deposit', 'vault-withdraw'] },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner config-check', desc: 'Validate config files, 0600 permissions, host binaries, and live API probes.' },
@@ -368,6 +366,7 @@
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner emojigg', desc: 'Download, browse, preview, and install Emoji.gg packs straight into the server.', subs: ['download', 'search', 'list', 'random', 'preview', 'add'] },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner venice', desc: 'Complete Venice AI suite: chat, image, music, video, TTS, voice clone, STT, upscale, search, scrape, embed, and balance.', subs: ['chat', 'image', 'tts', 'voice-clone', 'voices', 'balance', 'models', 'music', 'stt', 'search', 'scrape', 'video', 'embed', 'characters', 'upscale'] },
     { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner watchtower', desc: 'Monitor GitHub and GitLab repositories and stream live activity into #git-repo-logging.', subs: ['setup', 'add-repo', 'delete-repo', 'list-repos', 'repo-status', 'watch-events'] },
+    { suite: 'scar-owner', tier: 'owner', scope: 'Guild · Bot Owner', cmd: '/scar-owner-message', desc: 'Bot Owner-only search, stats, Markdown fetch, and SQL analytics across the automatic SQLite message archive.', subs: ['search', 'stats', 'fetch', 'query'] },
 
     // --- Global Commands (/xrp-wallet + /subscriptions, 15 options / 17 actions) ---
     { suite: 'global', tier: 'member', scope: 'Global · XRP Coffer', cmd: '/xrp-wallet balance', desc: 'Display the XRP currently held in your Coffer.' },
@@ -414,10 +413,12 @@
 
     const totalActions = filtered.reduce((acc, item) => acc + (item.subs ? item.subs.length : 1), 0);
     const suiteLabel = activeSuite === 'all'
-      ? 'all 6 suites'
+      ? 'all 7 suites'
       : activeSuite === 'global'
         ? 'global suites (/xrp-wallet & /subscriptions)'
-        : `/${activeSuite}`;
+        : activeSuite === 'scar-owner'
+          ? '/scar-owner & /scar-owner-message'
+          : `/${activeSuite}`;
 
     deckCount.innerHTML = `Showing <strong>${filtered.length}</strong> ${filtered.length === 1 ? 'entry' : 'entries'} (${totalActions} callable ${totalActions === 1 ? 'action' : 'actions'}) in <code>${escapeHtml(suiteLabel)}</code>${query ? ` matching “${escapeHtml(query)}”` : ''}`;
 
